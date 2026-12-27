@@ -6,7 +6,7 @@ import type { ParkState } from './state.ts';
  * Goes up whenever the saved form of a park changes. `migrate.ts` brings older saves up to date.
  * CONTRIBUTING.md explains what else has to change with it.
  */
-export const SAVE_VERSION = 6;
+export const SAVE_VERSION = 7;
 export const OLDEST_VERSION = 1;
 
 /** A short number that changes if any part of the text does, so damage is noticed. */

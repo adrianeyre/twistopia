@@ -1,5 +1,5 @@
 import { sceneryDefinition } from '../content/catalogue.ts';
-import { DIRECTIONS, PARK_TILES, beside, directionTo, tileAt, tileKey, tileOf } from '../grid.ts';
+import { DIRECTIONS, WORLD, beside, directionTo, tileAt, tileKey, tileOf } from '../grid.ts';
 import type { Spot, Tile } from '../grid.ts';
 import { facing } from './ground.ts';
 import { counterOf, doorwaysOf, groundTiles, isAttraction } from './objects.ts';
@@ -18,7 +18,7 @@ export const isQueueDecoration = (object: PlacedObject): object is PlacedScenery
 
 /** One number for each edge. Both of the tiles that share an edge give the same one. */
 export function edgeKey({ x, z }: Tile, direction: number): number {
-  const across = PARK_TILES + 1;
+  const across = WORLD.tiles * 2;
   if (direction === 0) return (z * across + x) * 2;
   if (direction === 2) return ((z + 1) * across + x) * 2;
   return (z * across + x + (direction === 1 ? 1 : 0)) * 2 + 1;

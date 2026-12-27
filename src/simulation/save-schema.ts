@@ -5,7 +5,8 @@ import type { CoasterStyleName } from './coaster/styles.ts';
 import { trackPieceSchema } from './content/schema.ts';
 import { HIGHEST_LAND, LOWEST_LAND } from './building/land.ts';
 import { UNDO_STEPS } from './building/edits.ts';
-import { PARK_TILES } from './grid.ts';
+import { ALL_PLOTS } from './building/plots.ts';
+import { PARK_TILES, TILE_KEYS } from './grid.ts';
 import { MODES } from './modes.ts';
 import type { Mode } from './modes.ts';
 import { INCOME, SPENDING } from './money.ts';
@@ -49,10 +50,7 @@ const along = z
   .int()
   .min(-PARK_TILES)
   .max(PARK_TILES * 2);
-const tileNumber = z
-  .int()
-  .min(-PARK_TILES)
-  .max(PARK_TILES * (PARK_TILES + 1));
+const tileNumber = z.int().min(-PARK_TILES).max(TILE_KEYS);
 const tile = z.strictObject({ x: along, z: along });
 const vector = z.strictObject({ x: number, y: number, z: number });
 /** The keys of a list that is looked up by number. JSON always writes them as text. */
@@ -103,6 +101,7 @@ const object = z.discriminatedUnion('kind', [
     name,
     style: names(Object.keys(COASTER_STYLES) as CoasterStyleName[]),
     theme: id,
+    station: z.exactOptional(id),
     pieces: z.array(trackPieceSchema).max(500),
     test: z
       .strictObject({
@@ -347,6 +346,14 @@ export const parkSchema = z.strictObject({
   paths: byNumber(pathTile),
   land: byNumber(landTile),
   zones: byNumber(id),
+  plots: z
+    .array(
+      z
+        .int()
+        .min(0)
+        .max(ALL_PLOTS.length - 1),
+    )
+    .max(ALL_PLOTS.length),
   history: z.strictObject({
     undo: z.array(edit).max(UNDO_STEPS),
     redo: z.array(edit).max(UNDO_STEPS),

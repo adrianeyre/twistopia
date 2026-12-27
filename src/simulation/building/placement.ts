@@ -1,4 +1,4 @@
-import { GATE, LEVEL_HEIGHT, MAX_LEVEL, PARK_EDGE, isInPark, tileKey, tileOf } from '../grid.ts';
+import { GATE, LEVEL_HEIGHT, MAX_LEVEL, tileAt, tileKey, tileOf } from '../grid.ts';
 import { routeProblem } from '../rides/transport.ts';
 import { isOnGround, wayOf, wayTiles } from '../rides/way.ts';
 import type { Tile } from '../grid.ts';
@@ -9,13 +9,23 @@ import { LIMITS } from '../coaster/limits.ts';
 import { sceneryDefinition } from '../content/catalogue.ts';
 import { fenceAcrossDoor, fenceProblem, isQueueDecoration } from './edges.ts';
 import { COVER, groundProblem, landRange } from './ground.ts';
-import { LAKE_DEPTH, around, isWet, landLevel, landLevelOf, withChanges } from './land.ts';
+import {
+  LAKE_DEPTH,
+  NOT_YOURS,
+  around,
+  isWet,
+  landLevel,
+  landLevelOf,
+  withChanges,
+} from './land.ts';
 import type { Land, LandChanges } from './land.ts';
 import { doorwaysOf, groundTiles, isAttraction, nameOf, trackOf } from './objects.ts';
 import type { PlacedCoaster, PlacedObject } from './objects.ts';
 import { pathVolumes, volumesOf } from './occupancy.ts';
 import type { Occupancy } from './occupancy.ts';
 import type { PathTile, Paths } from './paths.ts';
+import { owns } from './plots.ts';
+import type { Plots } from './plots.ts';
 
 /**
  * The rules for where things can go. The page uses them for its preview, and the Worker uses them
@@ -29,7 +39,9 @@ export const DEEPEST_PATH = 6;
 /** Room to leave under whatever hangs from a cable or straddles a beam, in metres. */
 const OVER_LAND = 0.15;
 
-const OUTSIDE = 'That is outside the park.';
+/** True if everything within `reach` metres of a point is on land that the park owns. */
+const isOwned = (plots: Plots, { x, z }: { x: number; z: number }, reach: number): boolean =>
+  [-reach, reach].every((dx) => [-reach, reach].every((dz) => owns(plots, tileAt(x + dx, z + dz))));
 const isGate = ({ x, z }: Tile) => x === GATE.x && z === GATE.z;
 /** Heights are chosen from the ground up, so that things follow the shape of the land. */
 const heightProblem = (above: number, least: number): Refusal =>
@@ -38,33 +50,34 @@ const heightProblem = (above: number, least: number): Refusal =>
     : `Choose a height from ${least === 0 ? 0 : `${least} below the ground`} to ${MAX_LEVEL}.`;
 
 /** Checks that a Coaster's track stays inside the park, out of lakes and within its limits. */
-export function checkTrackBounds(coaster: PlacedCoaster, land: Land): Refusal {
-  const edge = PARK_EDGE - LIMITS.trainHalfWidth;
+export function checkTrackBounds(coaster: PlacedCoaster, land: Land, plots: Plots): Refusal {
   for (const frame of trackOf(coaster).frames) {
-    const { x, z } = frame.position;
-    if (Math.abs(x) > edge || Math.abs(z) > edge) return 'The track would leave the park.';
+    if (!isOwned(plots, frame.position, LIMITS.trainHalfWidth)) {
+      return 'The track would leave the park.';
+    }
     const refusal = groundProblem(land, frame, spaceOf(coaster.style));
     if (refusal) return refusal;
   }
   for (const key of sceneTiles(coaster)) {
-    if (key < 0) return 'The scenery beside the track would leave the park.';
+    if (!owns(plots, tileOf(key))) return 'The scenery beside the track would leave the park.';
     if (isWet(land, key)) return 'The scenery beside the track would be in a lake.';
   }
   for (const key of shedOf(coaster)?.tiles ?? []) {
     if (key === tileKey(GATE)) return 'The park gate must stay clear.';
+    if (!owns(plots, tileOf(key))) return 'The building over the track would leave the park.';
     if (isWet(land, key)) return 'The building over the track would be in a lake.';
   }
   return undefined;
 }
 
 /** Checks that a Ride's route is allowed, stays inside the park and suits the land. */
-export function checkRoute(ride: PlacedObject, land: Land): Refusal {
+export function checkRoute(ride: PlacedObject, land: Land, plots: Plots): Refusal {
   const way = wayOf(ride);
   if (!way) return undefined;
   const refusal = routeProblem(way.definition);
   if (refusal) return refusal;
-  const edge = PARK_EDGE - way.definition.motion.track.halfWidth - 0.1;
-  if (way.frames.some(({ position: { x, z } }) => Math.abs(x) > edge || Math.abs(z) > edge)) {
+  const reach = way.definition.motion.track.halfWidth + 0.1;
+  if (way.frames.some(({ position }) => !isOwned(plots, position, reach))) {
     return 'The route would leave the park.';
   }
   const tiles = wayTiles(way);
@@ -117,8 +130,8 @@ function decorationRefusal(object: PlacedObject, { built }: Occupancy): Refusal 
 
 /** `occupancy` must leave out the object itself, so that it can be moved a short way. */
 export function checkPlacement(object: PlacedObject, occupancy: Occupancy): Refusal {
-  const { land, objects, paths } = occupancy.built;
-  if (!isInPark(object)) return OUTSIDE;
+  const { land, objects, paths, plots } = occupancy.built;
+  if (!owns(plots, object)) return NOT_YOURS;
   if (object.kind === 'scenery') {
     const { placing } = sceneryDefinition(object.definition);
     if (placing === 'edge') {
@@ -130,12 +143,14 @@ export function checkPlacement(object: PlacedObject, occupancy: Occupancy): Refu
   }
   const tiles = groundTiles(object);
   for (const tile of tiles) {
-    if (!isInPark(tile)) return OUTSIDE;
+    if (!owns(plots, tile)) return NOT_YOURS;
     if (isGate(tile)) return 'The park gate must stay clear.';
   }
   const refusal =
     groundRefusal(tiles, object.level, land) ??
-    (object.kind === 'coaster' ? checkTrackBounds(object, land) : checkRoute(object, land));
+    (object.kind === 'coaster'
+      ? checkTrackBounds(object, land, plots)
+      : checkRoute(object, land, plots));
   if (refusal) return refusal;
   for (const volume of volumesOf(object, land)) {
     const blocker = occupancy.blocker(volume);
@@ -149,8 +164,8 @@ export function checkPlacement(object: PlacedObject, occupancy: Occupancy): Refu
 }
 
 export function checkPathTile(tile: Tile, level: number, occupancy: Occupancy): Refusal {
-  if (!isInPark(tile)) return OUTSIDE;
-  const { land } = occupancy.built;
+  const { land, plots } = occupancy.built;
+  if (!owns(plots, tile)) return NOT_YOURS;
   const key = tileKey(tile);
   const ground = landLevelOf(land, key);
   const refusal = heightProblem(level - ground, DEEPEST_PATH);

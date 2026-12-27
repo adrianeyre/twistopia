@@ -2,9 +2,9 @@ import type { Vector } from './vector.ts';
 
 /** The width of one grid square, in metres. */
 export const TILE = 3;
-/** The park is a square of this many tiles on each side. */
+/** A new park is a square of this many tiles on each side. */
 export const PARK_TILES = 64;
-/** The edge of the park, measured from its middle, in metres. */
+/** The edge of a new park, measured from its middle, in metres. */
 export const PARK_EDGE = (PARK_TILES * TILE) / 2;
 /** The height of one step up, in metres. */
 export const LEVEL_HEIGHT = 1;
@@ -21,19 +21,47 @@ export type Rotation = 0 | 1 | 2 | 3;
 /** The one path tile that is always there, where Visitors come in and go home. */
 export const GATE: Tile = { x: PARK_TILES / 2, z: PARK_TILES - 1 };
 
-/** One number for each tile, which is how tiles are named in park state. */
-export const tileKey = ({ x, z }: Tile): number => z * PARK_TILES + x;
-export const tileOf = (key: number): Tile => ({
-  x: key % PARK_TILES,
-  z: Math.floor(key / PARK_TILES),
-});
+/**
+ * All the land there is, whether or not the park owns it yet. The gate stays on its southern edge,
+ * so a park grows to the west, the north and the east. `plots.ts` says which parts are owned.
+ */
+export const WORLD = { x: -PARK_TILES / 2, z: -PARK_TILES, tiles: PARK_TILES * 2 } as const;
+
+/** True for a tile that a park could ever reach. */
 export const isInPark = ({ x, z }: Tile): boolean =>
   Number.isInteger(x) &&
   Number.isInteger(z) &&
-  x >= 0 &&
-  z >= 0 &&
-  x < PARK_TILES &&
-  z < PARK_TILES;
+  x >= WORLD.x &&
+  z >= WORLD.z &&
+  x < WORLD.x + WORLD.tiles &&
+  z < WORLD.z + WORLD.tiles;
+
+const FIRST_TILES = PARK_TILES * PARK_TILES;
+/** The key of every tile that is not in the world. */
+export const NO_TILE = -1;
+const NOWHERE: Tile = { x: -1e6, z: -1e6 };
+
+/**
+ * One number for each tile, which is how tiles are named in park state. The tiles of a new park
+ * have the lowest numbers, as they did before a park could grow.
+ */
+export const tileKey = (tile: Tile): number => {
+  const { x, z } = tile;
+  if (x >= 0 && z >= 0 && x < PARK_TILES && z < PARK_TILES) return z * PARK_TILES + x;
+  if (!isInPark(tile)) return NO_TILE;
+  return FIRST_TILES + (z - WORLD.z) * WORLD.tiles + (x - WORLD.x);
+};
+export const tileOf = (key: number): Tile => {
+  if (key < 0) return NOWHERE;
+  if (key < FIRST_TILES) return { x: key % PARK_TILES, z: Math.floor(key / PARK_TILES) };
+  const place = key - FIRST_TILES;
+  return {
+    x: WORLD.x + (place % WORLD.tiles),
+    z: WORLD.z + Math.floor(place / WORLD.tiles),
+  };
+};
+/** One more than the highest key. */
+export const TILE_KEYS = FIRST_TILES + WORLD.tiles * WORLD.tiles;
 
 export const tileMiddle = ({ x, z }: Tile) => ({
   x: (x + 0.5) * TILE - PARK_EDGE,

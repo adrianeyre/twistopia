@@ -1,6 +1,7 @@
 import { definitionOf } from '../simulation/building/objects.ts';
 import type { PlacedRide } from '../simulation/building/objects.ts';
-import { LEVEL_HEIGHT, PARK_EDGE, rotateFlat, toPark } from '../simulation/grid.ts';
+import { ALL_PLOTS, parkBounds } from '../simulation/building/plots.ts';
+import { LEVEL_HEIGHT, rotateFlat, toPark } from '../simulation/grid.ts';
 import type { Wall } from '../simulation/rides/engine.ts';
 import { motionFor } from '../simulation/rides/placed.ts';
 import type { Vector } from '../simulation/vector.ts';
@@ -40,6 +41,8 @@ function wallsInPark(object: PlacedRide, walls: readonly Wall[]): Collider[] {
   });
 }
 
+/** Walls keep the Avatar in, so the edge of the park does not matter. */
+const EVERYWHERE = parkBounds(ALL_PLOTS);
 const NO_WALLS: readonly Collider[] = [];
 const knownWalls = new WeakMap<PlacedRide, readonly Collider[]>();
 /** What a camera that follows a rider must keep in front of. */
@@ -61,7 +64,7 @@ function build(object: PlacedRide): InsideRide | undefined {
   const forward = rotateFlat(inside.forward.x, inside.forward.z, object.rotation);
   const back = ((4 - object.rotation) % 4) as 0 | 1 | 2 | 3;
   return {
-    bounds: { minX: -PARK_EDGE, maxX: PARK_EDGE, minZ: -PARK_EDGE, maxZ: PARK_EDGE },
+    bounds: EVERYWHERE,
     colliders: wallsInPark(object, inside.walls),
     start: at(inside.start),
     facing: Math.atan2(-forward.x, -forward.z),

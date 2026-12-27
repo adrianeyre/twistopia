@@ -13,7 +13,6 @@ import {
   DIRECTIONS,
   GATE,
   LEVEL_HEIGHT,
-  PARK_EDGE,
   TILE,
   tileKey,
   tileMiddle,
@@ -25,6 +24,16 @@ import type { Land } from '../../simulation/building/land.ts';
 import type { Zones } from '../../simulation/building/zones.ts';
 import { THEMES, themeOf } from '../../simulation/content/catalogue.ts';
 import type { Paving, Theme } from '../../simulation/content/schema.ts';
+import {
+  ALL_PLOTS,
+  HOME_PLOTS,
+  PLOT_TILES,
+  owns,
+  parkBounds,
+  plotBounds,
+  plotCorner,
+} from '../../simulation/building/plots.ts';
+import type { Bounds, Plots } from '../../simulation/building/plots.ts';
 import { edgeSteps, pathHeight } from '../../simulation/building/paths.ts';
 import type { Paths } from '../../simulation/building/paths.ts';
 import { tilesOverTrack } from '../../simulation/building/occupancy.ts';
@@ -41,11 +50,11 @@ function grass(): MeshStandardMaterial {
     shader.vertexShader = shader.vertexShader
       .replace(
         '#include <common>',
-        '#include <common>\nattribute float soil;\nvarying float vSoil;\nvarying vec3 vPlace;',
+        '#include <common>\nattribute float soil;\nattribute float mown;\nvarying float vSoil;\nvarying float vMown;\nvarying vec3 vPlace;',
       )
       .replace(
         '#include <begin_vertex>',
-        '#include <begin_vertex>\nvSoil = soil;\nvPlace = (modelMatrix * vec4(position, 1.0)).xyz;',
+        '#include <begin_vertex>\nvSoil = soil;\nvMown = mown;\nvPlace = (modelMatrix * vec4(position, 1.0)).xyz;',
       );
     shader.fragmentShader = shader.fragmentShader
       .replace(
@@ -53,6 +62,7 @@ function grass(): MeshStandardMaterial {
         /* glsl */ `#include <common>
         varying vec3 vPlace;
         varying float vSoil;
+        varying float vMown;
         float hashG(vec2 p) { return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5453); }
         float noiseG(vec2 p) {
           vec2 i = floor(p); vec2 f = fract(p); f = f * f * (3.0 - 2.0 * f);
@@ -68,7 +78,7 @@ function grass(): MeshStandardMaterial {
         float tufts = noiseG(p * 1.7) * 0.5 + noiseG(p * 5.3) * 0.5;
         float blades = noiseG(p * vec2(38.0, 17.0)) * 0.55 + noiseG(p * vec2(19.0, 43.0)) * 0.45;
         // Mown stripes inside the park, and rough meadow outside.
-        float inside = step(max(abs(p.x), abs(p.y)), ${PARK_EDGE.toFixed(1)});
+        float inside = step(0.5, vMown);
         float mown = smoothstep(-0.12, 0.12, sin(p.x * ${(Math.PI / 6).toFixed(5)})) * 2.0 - 1.0;
         vec3 colour = mix(vec3(0.085, 0.19, 0.03), vec3(0.17, 0.29, 0.05), broad);
         colour *= 0.86 + tufts * 0.28 * (1.0 - smoothstep(0.1, 0.8, pixel));
@@ -125,23 +135,91 @@ const WALL: Paving = {
 };
 
 const NO_LAND: Land = {};
+/** From the edge of the land to the fence, in metres. */
+const FENCE_OUT = 0.4;
+/** Lengths of fence along one side of a plot. */
+const POSTS = 26;
 
-/** The fields round the park, which are always level. */
-function meadow(material: Material): Mesh {
-  const shape = new Shape().absarc(0, 0, 900, 0, Math.PI * 2);
+/** Goes round a rectangle on the ground. A shape is drawn upright, so its Y is the other way. */
+function outline(path: Path, { minX, maxX, minZ, maxZ }: Bounds): void {
+  path.moveTo(minX, -maxZ);
+  path.lineTo(minX, -minZ);
+  path.lineTo(maxX, -minZ);
+  path.lineTo(maxX, -maxZ);
+  path.closePath();
+}
+
+/** The fields round the park and in between its plots, which are always level. */
+function meadow(material: Material, plots: Plots): Mesh {
+  const around = new Shape().absarc(0, 0, 900, 0, Math.PI * 2);
   const hole = new Path();
-  hole.moveTo(-PARK_EDGE, -PARK_EDGE);
-  hole.lineTo(-PARK_EDGE, PARK_EDGE);
-  hole.lineTo(PARK_EDGE, PARK_EDGE);
-  hole.lineTo(PARK_EDGE, -PARK_EDGE);
-  shape.holes.push(hole);
-  const geometry = new ShapeGeometry(shape, 96);
-  const count = geometry.getAttribute('position').count;
-  geometry.setAttribute('soil', new Float32BufferAttribute(new Float32Array(count), 1));
+  outline(hole, parkBounds(ALL_PLOTS));
+  around.holes.push(hole);
+  const fields = ALL_PLOTS.filter((plot) => !plots.includes(plot)).map((plot) => {
+    const field = new Shape();
+    outline(field, plotBounds(plot));
+    return field;
+  });
+  const geometry = new ShapeGeometry([around, ...fields], 96);
+  const { count } = geometry.getAttribute('position');
+  for (const name of ['soil', 'mown']) {
+    geometry.setAttribute(name, new Float32BufferAttribute(new Float32Array(count), 1));
+  }
   const field = new Mesh(geometry, material);
   field.rotation.x = -Math.PI / 2;
   field.receiveShadow = true;
   return field;
+}
+
+/** A fence along every side where the park's land ends, just outside it. */
+function boundaryFence(plots: Plots): Object3D {
+  const fence = new Timbers();
+  const gate = tileMiddle(GATE);
+  for (const plot of plots) {
+    const { minX, maxX, minZ, maxZ } = plotBounds(plot);
+    const corner = plotCorner(plot);
+    const [x, z] = [(minX + maxX) / 2, (minZ + maxZ) / 2];
+    const half = (maxX - minX) / 2;
+    for (const side of DIRECTIONS) {
+      const next = { x: corner.x + side.x * PLOT_TILES, z: corner.z + side.z * PLOT_TILES };
+      if (owns(plots, next)) continue;
+      const out = half + FENCE_OUT;
+      const at = (along: number, y: number) => ({
+        x: x + side.x * out - side.z * along,
+        y,
+        z: z + side.z * out + side.x * along,
+      });
+      // It goes on past the end of the plot, unless the next plot has a fence that comes to meet it.
+      const reach = (way: 1 | -1): number => {
+        const beyond = {
+          x: corner.x - side.z * way * PLOT_TILES,
+          z: corner.z + side.x * way * PLOT_TILES,
+        };
+        const outside = { x: beyond.x + side.x * PLOT_TILES, z: beyond.z + side.z * PLOT_TILES };
+        if (owns(plots, outside)) return half - FENCE_OUT;
+        return owns(plots, beyond) ? half : half + FENCE_OUT;
+      };
+      const [start, end] = [-reach(-1), reach(1)];
+      for (let post = 0; post < POSTS; post++) {
+        const from = start + ((end - start) * post) / POSTS;
+        const to = start + ((end - start) * (post + 1)) / POSTS;
+        const middle = at((from + to) / 2, 0);
+        // Leave room for the gate, on the side facing +Z.
+        const isGate = side.z === 1 && middle.z > gate.z && Math.abs(middle.x - gate.x) < 5;
+        if (isGate) continue;
+        fence.bar(at(from, 0), at(from, 1.25), 0.14, 0.14, '#7d5a38');
+        for (const y of [0.45, 0.95]) fence.bar(at(from, y), at(to, y), 0.05, 0.13, '#a07a50');
+      }
+    }
+  }
+  return fence.build('wood');
+}
+
+function empty(group: Group): void {
+  for (const child of [...group.children]) {
+    (child as Mesh<BufferGeometry, Material>).geometry.dispose();
+    group.remove(child);
+  }
 }
 
 /** Just enough to stop paths and grass from flickering through each other. */
@@ -155,42 +233,26 @@ export class Ground extends Group {
   readonly #paving = new Map<Paving, MeshStandardMaterial>();
   readonly #terrain = new Terrain(this.#grass, this.#wall);
   readonly #paths = new Group();
-  /** The fence all round the park. */
-  readonly boundary: Object3D;
+  /** The fence all round the park, and the fields outside it. */
+  readonly boundary = new Group();
+  readonly #fields = new Group();
+  #plots: Plots | undefined;
   #drawn: { paths: Paths; land: Land; zones: Zones; over: string } | undefined;
   #over: { version: number; tiles: ReadonlySet<number> } | undefined;
 
   constructor() {
     super();
-    this.add(meadow(this.#grass), this.#terrain, this.#paths);
-    const fence = new Timbers();
-    const edge = PARK_EDGE + 0.4;
-    const gate = tileMiddle(GATE).x;
-    for (let side = 0; side < 4; side++) {
-      const at = (along: number, y: number) => {
-        const [x, z] = [
-          [along, -edge],
-          [edge, along],
-          [-along, edge],
-          [-edge, -along],
-        ][side] as [number, number];
-        return { x, y, z };
-      };
-      const count = 52;
-      for (let post = 0; post < count; post++) {
-        const [from, to] = [
-          -edge + (post * edge * 2) / count,
-          -edge + ((post + 1) * edge * 2) / count,
-        ];
-        // Leave room for the gate, on the side facing +Z.
-        const middle = -(from + to) / 2;
-        if (side === 2 && Math.abs(middle - gate) < 5) continue;
-        fence.bar(at(from, 0), at(from, 1.25), 0.14, 0.14, '#7d5a38');
-        for (const y of [0.45, 0.95]) fence.bar(at(from, y), at(to, y), 0.05, 0.13, '#a07a50');
-      }
-    }
-    this.boundary = fence.build('wood');
-    this.add(this.boundary);
+    this.add(this.#fields, this.#terrain, this.#paths, this.boundary);
+  }
+
+  /** The fields and the fence, which only change when the Player buys land. */
+  #surround(plots: Plots): void {
+    if (this.#plots === plots) return;
+    this.#plots = plots;
+    empty(this.#fields);
+    empty(this.boundary);
+    this.#fields.add(meadow(this.#grass, plots));
+    this.boundary.add(boundaryFence(plots));
   }
 
   /** `rippleSeconds` moves the water on, and is 0 for a Player who asked for less motion. */
@@ -201,11 +263,13 @@ export class Ground extends Group {
     objects: readonly PlacedObject[],
     version: number,
     rippleSeconds: number,
+    plots: Plots = HOME_PLOTS,
   ): void {
-    this.#terrain.update(ground, version, rippleSeconds);
+    this.#surround(plots);
+    this.#terrain.update(ground, plots, version, rippleSeconds);
     const land = ground?.land ?? NO_LAND;
     if (this.#over?.version !== version) {
-      this.#over = { version, tiles: tilesOverTrack({ objects, paths, land }) };
+      this.#over = { version, tiles: tilesOverTrack({ objects, paths, land, plots }) };
     }
     const over = [...this.#over.tiles].join();
     const drawn = this.#drawn;
@@ -243,6 +307,8 @@ export class Ground extends Group {
 
   override dispose(): void {
     this.#clear();
+    empty(this.#fields);
+    empty(this.boundary);
     this.#terrain.dispose();
     this.#grass.dispose();
     for (const material of [this.#wall, ...this.#paving.values()]) {
@@ -252,10 +318,7 @@ export class Ground extends Group {
   }
 
   #clear(): void {
-    for (const child of [...this.#paths.children]) {
-      (child as Mesh<BufferGeometry, Material>).geometry.dispose();
-      this.#paths.remove(child);
-    }
+    empty(this.#paths);
   }
 }
 

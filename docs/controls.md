@@ -40,6 +40,9 @@ All the keys and gamepad buttons can be changed in the settings, where a warning
 | <kbd>M</kbd>, <kbd>Delete</kbd>                                  | Move or delete what is selected                    |
 | <kbd>Ctrl</kbd>+<kbd>Z</kbd>, <kbd>Ctrl</kbd>+<kbd>Y</kbd>       | Undo and redo                                      |
 | <kbd>Esc</kbd>                                                   | Put the tool down                                  |
+| Drag the person beside **Explore** onto the map                  | Choose where explore mode starts                   |
+
+To choose where explore mode starts from the keyboard, press the person beside **Explore**, aim with the arrow keys and press <kbd>Enter</kbd>.
 
 ## Explore mode
 

@@ -9,7 +9,7 @@ import {
 import type { Buildable, PlacedCoaster, PlacedObject } from '../../simulation/building/objects.ts';
 import type { Paths, PathTile } from '../../simulation/building/paths.ts';
 import type { Zones } from '../../simulation/building/zones.ts';
-import { THEMES } from '../../simulation/content/catalogue.ts';
+import { THEMES, blueprint } from '../../simulation/content/catalogue.ts';
 import { ACT_IDS } from '../../simulation/staff/acts.ts';
 import { PARK_TILES, TILE, tileKey } from '../../simulation/grid.ts';
 import type { Rotation, Tile } from '../../simulation/grid.ts';
@@ -168,11 +168,21 @@ function itemSet(item: Buildable): StudioSet {
   };
 }
 
+/** A station with a train in it, and no more track than that. */
+function stationSet(id: string): StudioSet {
+  const { style } = blueprint(id);
+  const set = itemSet({ kind: 'new-coaster', style });
+  const star: PlacedObject = { ...(set.star as PlacedCoaster), theme: id };
+  return { ...set, objects: [star], star };
+}
+
 /** Sets the stage for one picture. */
 export function setFor(subject: Subject): StudioSet {
   switch (subject.kind) {
     case 'land':
       return { ...EMPTY, earth: subject.action, camera: { turn: 32, tilt: 27 } };
+    case 'station':
+      return stationSet(subject.station);
     case 'zone':
       return zoneSet(subject.theme);
     case 'staff':

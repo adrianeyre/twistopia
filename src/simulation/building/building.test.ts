@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { applyCommand } from '../commands.ts';
 import { GATE, MAX_LEVEL, PARK_TILES, tileKey } from '../grid.ts';
+import { NOT_YOURS } from './land.ts';
 import { findObject, layoutOf } from '../state.ts';
 import {
   at,
@@ -60,7 +61,7 @@ describe('placing objects', () => {
     ['south', 10, PARK_TILES - 4],
   ])('keeps objects inside the %s edge', (_, x, z) => {
     expect(applyCommand(newPark(), { type: 'place', item: GALLOPERS, spot: at(x, z) })).toBe(
-      'That is outside the park.',
+      NOT_YOURS,
     );
   });
 

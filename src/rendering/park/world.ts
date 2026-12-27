@@ -169,7 +169,15 @@ export class World extends Group {
     surroundings.uDark.value = Math.max(conditions.darkness, conditions.indoors);
     paintLamps(objects);
     const zones = layout?.zones ?? NO_ZONES;
-    this.#ground.update(paths, zones, ground, objects, version, isStill ? 0 : seconds);
+    this.#ground.update(
+      paths,
+      zones,
+      ground,
+      objects,
+      version,
+      isStill ? 0 : seconds,
+      layout?.plots,
+    );
     if (ground) this.#updateTracks(objects, paths, ground, version);
     this.#models.showSheds(opened === undefined);
     for (const [id, { view: track }] of this.#tracks) {

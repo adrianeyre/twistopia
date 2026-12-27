@@ -1,5 +1,6 @@
 import { Euler, Quaternion, Vector3 } from 'three';
-import { PARK_EDGE } from '../simulation/grid.ts';
+import { HOME_BOUNDS } from '../simulation/building/plots.ts';
+import type { Bounds } from '../simulation/building/plots.ts';
 import type { Buried, Look } from './follow-camera.ts';
 import { lookDirection } from './follow-camera.ts';
 
@@ -28,8 +29,11 @@ const clamp = (value: number, low: number, high: number) => Math.min(high, Math.
 export class PhotoCamera {
   position: Vector3;
   fieldOfView: number;
+  readonly #bounds: Bounds;
 
-  constructor(position: Vector3, fieldOfView: number) {
+  /** `bounds` is the park's own land. */
+  constructor(position: Vector3, fieldOfView: number, bounds = HOME_BOUNDS) {
+    this.#bounds = bounds;
     this.position = position.clone();
     this.fieldOfView = clamp(fieldOfView, PHOTO.narrowest, PHOTO.widest);
   }
@@ -44,10 +48,10 @@ export class PhotoCamera {
       next.x += (ahead.x * forward + Math.cos(look.yaw) * right) * metres;
       next.y += (ahead.y * forward + up) * metres;
       next.z += (ahead.z * forward - Math.sin(look.yaw) * right) * metres;
-      const edge = PARK_EDGE + PHOTO.beyond;
-      next.x = clamp(next.x, -edge, edge);
+      const { minX, maxX, minZ, maxZ } = this.#bounds;
+      next.x = clamp(next.x, minX - PHOTO.beyond, maxX + PHOTO.beyond);
       next.y = Math.min(PHOTO.highest, next.y);
-      next.z = clamp(next.z, -edge, edge);
+      next.z = clamp(next.z, minZ - PHOTO.beyond, maxZ + PHOTO.beyond);
       // Hills push it up, one step at a time, so that it can never get stuck in one.
       for (let step = 0; step < 60 && isBuried(next, PHOTO.lowest); step++) next.y += 0.25;
       this.position = next;

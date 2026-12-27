@@ -71,6 +71,7 @@ const savedEntry = (saved: SavedBlueprint): Entry => {
     colour: blueprint(design.theme).colour,
     design,
     saved,
+    group: 'Your Blueprints',
   };
 };
 
@@ -128,14 +129,19 @@ const MENUS = {
   Land: () => LAND,
   Rides: () => RIDES.map(entry('ride')),
   Coasters: () => [
-    ...useBlueprints.getState().saved.map(savedEntry),
-    ...BLUEPRINTS.map((blueprint) => ({ ...entry('blueprint')(blueprint), design: blueprint })),
     ...styles.map(([style, { name, pennies }]): Entry => ({
       tool: { kind: 'place', item: { kind: 'new-coaster', style } },
+      group: 'Build your own',
       name: `New ${name}`,
-      description: 'Start with a station and build your own track, piece by piece.',
+      description: 'Choose a start building, then add track, turns and loops piece by piece.',
       price: `from ${formatMoney(pennies.train + pennies.station + pennies.perMetre * 18)}`,
       colour: '#c99a5b',
+    })),
+    ...useBlueprints.getState().saved.map(savedEntry),
+    ...BLUEPRINTS.map((blueprint) => ({
+      ...entry('blueprint')(blueprint),
+      design: blueprint,
+      group: 'Ready to build',
     })),
   ],
   Stalls: () => STALLS.map(entry('stall')),
@@ -379,6 +385,8 @@ function helpFor(tool: Tool): string {
       return tool.over === 'bridge'
         ? 'Drag from one side of a track to the other. The bridge makes its own slopes.'
         : 'Drag from one side of a track to the other. The underpass makes its own slopes.';
+    case 'avatar':
+      return 'Click where you want to start exploring.';
     case 'erase':
       return 'Drag over the paths to remove.';
     case 'move':
@@ -406,6 +414,7 @@ function helpFor(tool: Tool): string {
 function KeyboardHelp({ tool }: { readonly tool: Tool }) {
   const isSingle =
     tool.kind === 'move' ||
+    tool.kind === 'avatar' ||
     (tool.kind === 'place' && tool.item.kind !== 'scenery' && tool.item.kind !== 'facility');
   if (isSingle) {
     return (

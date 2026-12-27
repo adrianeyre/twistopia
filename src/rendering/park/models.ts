@@ -14,6 +14,7 @@ import {
   groundTiles,
   hasStation,
   coasterThemeOf,
+  stationModelOf,
   trackOf,
 } from '../../simulation/building/objects.ts';
 import type { PlacedCoaster, PlacedObject } from '../../simulation/building/objects.ts';
@@ -405,7 +406,7 @@ export class ParkModels extends Group {
       const drawn = this.#draw(
         {
           key: `${coaster.id} station`,
-          model: theme.station,
+          model: stationModelOf(coaster),
           matrix: root,
           fullDetail,
           parts: (put) => put('static', STILL),

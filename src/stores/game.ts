@@ -25,6 +25,8 @@ export type Tool =
   | { readonly kind: 'path'; readonly path: 'path' | 'queue' }
   /** Draws a bridge or an underpass from one side of a track to the other. */
   | { readonly kind: 'crossing'; readonly over: CrossingKind }
+  /** Chooses where the Avatar stands when explore mode starts. */
+  | { readonly kind: 'avatar' }
   | { readonly kind: 'erase' }
   | { readonly kind: 'land'; readonly action: LandAction | 'lake' | 'fill' }
   /** Marks ground as part of a theme's zone. No theme takes it out of any zone. */
@@ -72,7 +74,16 @@ export interface Notice {
 }
 
 export type DialogName =
-  'settings' | 'report' | 'visitors' | 'staff' | 'research' | 'loans' | 'news' | 'events' | 'game';
+  | 'settings'
+  | 'report'
+  | 'visitors'
+  | 'staff'
+  | 'research'
+  | 'loans'
+  | 'news'
+  | 'events'
+  | 'land'
+  | 'game';
 
 /** Interface state, plus the parts of the park that the interface shows. */
 interface GameState {

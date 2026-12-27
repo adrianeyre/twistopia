@@ -24,6 +24,7 @@ import {
   middleOf,
   nameOf,
 } from '../simulation/building/objects.ts';
+import { HOME_PLOTS, parkBounds } from '../simulation/building/plots.ts';
 import type { Buildable, PlacedObject, PlacedRide } from '../simulation/building/objects.ts';
 import type { Speed } from '../simulation/calendar.ts';
 import type { Command } from '../simulation/commands.ts';
@@ -343,7 +344,11 @@ export class ParkSession {
       speed: useGame.getState().live?.speed ?? 'normal',
     };
     this.controls.look = { yaw: y, pitch: x };
-    this.photo = new PhotoCamera(from.position, from.fieldOfView);
+    this.photo = new PhotoCamera(
+      from.position,
+      from.fieldOfView,
+      parkBounds(this.layout?.plots ?? HOME_PLOTS),
+    );
     this.#flight = undefined;
     this.build.cancelLine();
     useGame.setState({ photo: true });
@@ -509,6 +514,24 @@ export class ParkSession {
       this.controls.look = { yaw: this.avatar.facing, pitch: DOWNWARD };
     }
     useGame.setState({ view: 'explore', tool: { kind: 'select' }, editing: undefined });
+  }
+
+  /** True if there is room for the Avatar to stand at a point. */
+  canStandAt({ x, z }: { x: number; z: number }): boolean {
+    const park = this.#walkable;
+    return park !== undefined && park.isSafe({ x, z, y: park.heightAt(x, z) });
+  }
+
+  /** Puts the Avatar at a point, which is where explore mode will start. The view stays. */
+  startAt(place: { x: number; z: number }): void {
+    const { facing } = this.avatar;
+    const { status } = useGame.getState().live?.avatar ?? { status: 'walking' };
+    if (status === 'walking') this.#stand(place, facing);
+    else {
+      this.#destination = { place, facing };
+      void this.send({ type: status === 'riding' ? 'skipRide' : 'leaveQueue' });
+    }
+    tell('You will start exploring here.', 'news');
   }
 
   /** Puts the Avatar beside something and goes to explore view. */

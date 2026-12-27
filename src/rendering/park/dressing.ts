@@ -1,5 +1,6 @@
 import { isWet, landLevelOf } from '../../simulation/building/land.ts';
 import { Occupancy } from '../../simulation/building/occupancy.ts';
+import { owns } from '../../simulation/building/plots.ts';
 import type { Built } from '../../simulation/building/occupancy.ts';
 import {
   DIRECTIONS,
@@ -8,7 +9,6 @@ import {
   PARK_EDGE,
   TILE,
   beside,
-  isInPark,
   tileKey,
   tileMiddle,
   tileOf,
@@ -61,7 +61,7 @@ const rough = (key: number, salt: number): number => {
 };
 
 export function dressingOf(event: SeasonalEvent, built: Built): Dressing {
-  const { paths, land = {} } = built;
+  const { paths, land = {}, plots } = built;
   const occupancy = new Occupancy(built);
   const ornaments: Ornament[] = [];
   const garlands: Garland[] = [];
@@ -75,7 +75,7 @@ export function dressingOf(event: SeasonalEvent, built: Built): Dressing {
     DIRECTIONS.forEach((side, direction) => {
       const next = beside(tile, direction);
       const other = tileKey(next);
-      if (!isInPark(next) || paths[other] || isWet(land, other)) return;
+      if (!owns(plots, next) || paths[other] || isWet(land, other)) return;
       if (occupancy.on(other).length > 0 || landLevelOf(land, other) !== level) return;
       const y = level * LEVEL_HEIGHT;
       const at = (along: number, out: number): Vector => ({

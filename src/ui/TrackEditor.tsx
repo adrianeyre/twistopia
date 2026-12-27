@@ -11,6 +11,7 @@ import { formatMoney } from '../simulation/money.ts';
 import { lockReason, pieceId } from '../simulation/research.ts';
 import { LEVEL_TRACK, useGame } from '../stores/game.ts';
 import { TestRun } from './SelectionPanel.tsx';
+import { StartBuilding } from './StartBuilding.tsx';
 import { Choice, Figure, Slider } from './fields.tsx';
 import { Keys } from './Keys.tsx';
 
@@ -60,12 +61,13 @@ export function TrackEditor({ session }: { readonly session: ParkSession }) {
   const refusal = useGame((state) => state.refusal);
   const cost = useGame((state) => state.previewCost);
   const land = useGame(({ layout }) => layout?.land);
+  const plots = useGame(({ layout }) => layout?.plots);
   const mode = useGame(({ layout }) => layout?.mode ?? 'sandbox');
   const research = useGame(({ live }) => live?.research);
-  if (coaster?.kind !== 'coaster' || !land || !research) return null;
+  if (coaster?.kind !== 'coaster' || !land || !plots || !research) return null;
 
   const isClosed = coaster.pieces.at(-1)?.kind === 'close';
-  const canClose = !isClosed && typeof withClosedCircuit(coaster, land) !== 'string';
+  const canClose = !isClosed && typeof withClosedCircuit(coaster, land, plots) !== 'string';
   const {
     length,
     height,
@@ -95,6 +97,7 @@ export function TrackEditor({ session }: { readonly session: ParkSession }) {
         <Figure name="Price so far" value={formatMoney(total)} />
         <Figure name="Running cost" value={`${formatMoney(runningCost)} a day`} />
       </dl>
+      <StartBuilding session={session} coaster={coaster} />
       {isClosed ? (
         <>
           <p>The circuit is closed. Remove the last piece to change the track.</p>

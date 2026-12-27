@@ -10,6 +10,7 @@ import type { Land } from './land.ts';
 import { STATION_HEIGHT, definitionOf, groundTiles, stationTiles, trackOf } from './objects.ts';
 import type { PlacedObject } from './objects.ts';
 import type { Paths } from './paths.ts';
+import type { Plots } from './plots.ts';
 
 export type { Volume } from './ground.ts';
 
@@ -21,6 +22,7 @@ export interface Built {
   readonly objects: readonly PlacedObject[];
   readonly paths: Paths;
   readonly land: Land;
+  readonly plots: Plots;
 }
 
 /** Track that is not deep enough for a tunnel needs all the ground above it dug away. */

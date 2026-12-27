@@ -1,4 +1,5 @@
 import type { CoasterDesign } from '../simulation/building/objects.ts';
+import { suitsStyle } from '../simulation/coaster/stations.ts';
 import { COASTER_STYLES } from '../simulation/coaster/styles.ts';
 import { BLUEPRINTS as SUPPLIED } from '../simulation/content/catalogue.ts';
 import { BLUEPRINTS, StorageProblem, inStores } from './parks.ts';
@@ -22,7 +23,8 @@ const isReadable = (saved: Partial<SavedBlueprint>): saved is SavedBlueprint => 
     typeof design?.name === 'string' &&
     Array.isArray(design.pieces) &&
     SUPPLIED.some(({ id }) => id === design.theme) &&
-    Object.hasOwn(COASTER_STYLES, design.style)
+    Object.hasOwn(COASTER_STYLES, design.style) &&
+    (design.station === undefined || suitsStyle(design.station, design.style))
   );
 };
 

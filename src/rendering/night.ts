@@ -4,16 +4,20 @@ import { definitionOf, hasStation, trackOf } from '../simulation/building/object
 import type { PlacedObject } from '../simulation/building/objects.ts';
 import type { Light } from '../simulation/content/schema.ts';
 import { shedOf } from '../simulation/coaster/shed.ts';
-import { PARK_EDGE, spotMiddle, tileAt, tileKey } from '../simulation/grid.ts';
+import { ALL_PLOTS, parkBounds } from '../simulation/building/plots.ts';
+import { spotMiddle, tileAt, tileKey } from '../simulation/grid.ts';
 import { wayOf } from '../simulation/rides/way.ts';
 
 /**
  * Light from lamps and Rides after dark. Hundreds of real lights would be far too slow, so their
- * pools of light are painted on one picture of the whole park, seen from above. Every surface looks
+ * pools of light are painted on one picture of all the land, seen from above. Every surface looks
  * itself up there. The picture never flickers, and it fades in as the sky gets dark.
  */
 
-const PIXELS = 768;
+const PIXELS = 1536;
+/** All the land that a park could reach, in metres. */
+const WHOLE = parkBounds(ALL_PLOTS);
+const ACROSS = WHOLE.maxX - WHOLE.minX;
 
 const canvas = typeof document === 'undefined' ? undefined : document.createElement('canvas');
 if (canvas) canvas.width = canvas.height = PIXELS;
@@ -58,7 +62,7 @@ export function addLampLight(
       uniform float uAutumn;
       uniform sampler2D uLamps;
       vec3 lampLight() {
-        vec3 pool = texture2D(uLamps, vPark.xz / ${(PARK_EDGE * 2).toFixed(1)} + 0.5).rgb;
+        vec3 pool = texture2D(uLamps, (vPark.xz - vec2(${WHOLE.minX.toFixed(1)}, ${WHOLE.minZ.toFixed(1)})) / ${ACROSS.toFixed(1)}).rgb;
         return pool * uDark * 1.5 * (1.0 - smoothstep(6.0, 16.0, vPark.y));
       }`,
     )
@@ -127,15 +131,15 @@ export function paintLamps(objects: readonly PlacedObject[]): void {
   painted = signature;
   const context = canvas?.getContext('2d');
   if (!context) return;
-  const scale = PIXELS / (PARK_EDGE * 2);
+  const scale = PIXELS / ACROSS;
   context.globalCompositeOperation = 'source-over';
   context.fillStyle = '#000000';
   context.fillRect(0, 0, PIXELS, PIXELS);
   context.globalCompositeOperation = 'lighter';
   for (const { x, z, radius, colour } of pools) {
     const [across, down, reach] = [
-      (x + PARK_EDGE) * scale,
-      (z + PARK_EDGE) * scale,
+      (x - WHOLE.minX) * scale,
+      (z - WHOLE.minZ) * scale,
       radius * scale,
     ];
     const gradient = context.createRadialGradient(across, down, 0, across, down, reach);

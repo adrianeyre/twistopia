@@ -10,7 +10,7 @@ Leave **Show me how to play** ticked when you start, and the game guides you thr
 2. Choose **Rides**, pick one, and click to place it near the gate.
 3. Draw a **Path** from the gate to the Ride's exit, where the sign says **Out**, and a **Queue line** from the path to its entrance, where the sign says **In**.
 4. Select the Ride and open it, then open the park.
-5. Choose **Walk here** to queue and ride it yourself.
+5. Choose **Walk here** to queue and ride it yourself. To start somewhere else, drag the little person beside **Explore** onto the map.
 
 A Coaster also needs to pass a test run before it can open. The test run gives it its ratings. Start from one of the 50 supplied Blueprints or draw your own, then choose **Save as a Blueprint** to build it again in any park.
 
@@ -21,6 +21,17 @@ Some Rides give you more to do:
 - **Draw the route** of transport such as the Park Railway and the Chairlift. Select one, then choose **Edit route**.
 - **Play** Hook-a-Duck and the Shooting Gallery at their Stalls, for a score and a prize. **Gentle games** takes away the clock.
 - **Look at the pictures** of you that some moments of a ride take. You can save them when it ends, or turn them off in the settings.
+
+## Your own Coaster
+
+1. Choose **Coasters**, then one of the ten kinds under **Build your own**, and place it.
+2. Pick a **Start building**, such as a castle wall, a beehive or a crystal cave. You can change it later, and it is free.
+3. Add pieces one at a time: track, lift hills, brakes, launches, loops, corkscrews and barrel rolls. Track can turn, climb and bank as you like, and each piece is shown before you pay for it.
+4. When the end is near the start, choose **Close the circuit**, and then run the test.
+
+## A bigger park
+
+**Buy land** shows a map of all 16 plots. You start with the four round the gate, and can buy any that touches your own. Each one costs more than the last, and land cannot be sold again.
 
 **Bridge** and **Underpass** take a path across a Coaster's track. Drag from one side of the track to the other, and the game works out the height and the slopes.
 

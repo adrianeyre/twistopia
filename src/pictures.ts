@@ -2,6 +2,7 @@ import { addressOf } from './addresses.ts';
 import type { Buildable } from './simulation/building/objects.ts';
 import type { LandAction } from './simulation/building/land.ts';
 import { COASTER_STYLES } from './simulation/coaster/styles.ts';
+import { START_BUILDINGS } from './simulation/coaster/stations.ts';
 import type { CoasterStyleName } from './simulation/coaster/styles.ts';
 import {
   BLUEPRINTS,
@@ -22,6 +23,8 @@ export const PICTURE = { width: 800, height: 500 } as const;
 export type Subject =
   | { readonly kind: 'place'; readonly item: Buildable }
   | { readonly kind: 'land'; readonly action: LandAction | 'lake' | 'fill' }
+  /** The building that a Coaster starts from. */
+  | { readonly kind: 'station'; readonly station: string }
   | { readonly kind: 'zone'; readonly theme: string | null }
   | { readonly kind: 'staff'; readonly role: Role; readonly act: ActId | null };
 
@@ -30,6 +33,8 @@ export function pictureName(subject: Subject): string | undefined {
   switch (subject.kind) {
     case 'land':
       return `land-${subject.action}`;
+    case 'station':
+      return `station-${subject.station}`;
     case 'zone':
       return `zone-${subject.theme ?? 'none'}`;
     case 'staff':
@@ -68,6 +73,7 @@ export const everySubject = (): Subject[] => [
     kind: 'place',
     item: { kind: 'new-coaster', style },
   })),
+  ...START_BUILDINGS.map(({ id }): Subject => ({ kind: 'station', station: id })),
   ...STALLS.map(placed('stall')),
   ...FACILITIES.map(placed('facility')),
   ...SCENERY.map(placed('scenery')),

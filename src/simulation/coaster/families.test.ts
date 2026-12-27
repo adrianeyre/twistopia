@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { createObject, stationTile, trackOf } from '../building/objects.ts';
 import type { PlacedCoaster } from '../building/objects.ts';
 import { Ground, digsOf, volumesAt } from '../building/ground.ts';
+import { HOME_PLOTS } from '../building/plots.ts';
 import { withPiece } from '../commands.ts';
 import { BLUEPRINTS } from '../content/catalogue.ts';
 import type { Blueprint } from '../content/schema.ts';
@@ -165,7 +166,7 @@ it.each(['water', 'spinning'] as const)('never turns the riders of a %s Coaster 
   if (!first) throw new Error(`There is no ${style} Coaster`);
   const started = { ...first.coaster, pieces: first.coaster.pieces.slice(0, 1) };
   const loop = { kind: 'loop', length: 80, turn: 45, slope: 0, bank: 0 } as const;
-  expect(withPiece(started, loop, {})).toContain('has no pieces like that');
+  expect(withPiece(started, loop, {}, HOME_PLOTS)).toContain('has no pieces like that');
 });
 
 it.each(ofStyle('water'))('$name comes down into deep water', ({ coaster }) => {

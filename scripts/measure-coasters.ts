@@ -4,6 +4,7 @@ import type { PlacedCoaster } from '../src/simulation/building/objects.ts';
 
 type Objects = typeof import('../src/simulation/building/objects.ts');
 type OccupancyFile = typeof import('../src/simulation/building/occupancy.ts');
+type PlotsFile = typeof import('../src/simulation/building/plots.ts');
 type Styles = typeof import('../src/simulation/coaster/styles.ts');
 type Validation = typeof import('../src/simulation/coaster/validation.ts');
 type Grid = typeof import('../src/simulation/grid.ts');
@@ -27,6 +28,7 @@ const server = await createServer({
 const load = <T>(file: string) =>
   server.ssrLoadModule(`/src/simulation/${file}`) as unknown as Promise<T>;
 const { createObject, costOf, runningCostOf, trackOf } = await load<Objects>('building/objects.ts');
+const { HOME_PLOTS } = await load<PlotsFile>('building/plots.ts');
 const { Occupancy } = await load<OccupancyFile>('building/occupancy.ts');
 const { seatsPerTrain, styleOf } = await load<Styles>('coaster/styles.ts');
 const { testCoaster } = await load<Validation>('coaster/validation.ts');
@@ -56,7 +58,10 @@ for (const id of args.filter((arg) => !arg.startsWith('--'))) {
   console.log(
     `${id}: ${Math.round(layout.length)} m long, ${size.join(' by ')} m, from ${Math.min(...heights).toFixed(1)} to ${Math.max(...heights).toFixed(1)} m high`,
   );
-  const report = testCoaster(coaster, new Occupancy({ objects: [], paths: {}, land: {} }));
+  const report = testCoaster(
+    coaster,
+    new Occupancy({ objects: [], paths: {}, land: {}, plots: HOME_PLOTS }),
+  );
   if (!report.passed || !report.ratings) {
     for (const { rule, from, to, explanation } of report.problems) {
       const piece = layout.pieces.findIndex((stretch) => from <= stretch.to);

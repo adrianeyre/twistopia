@@ -206,6 +206,9 @@ const fromVersion5: Step = (old) => ({
   visitors: (old.visitors as Old[]).map((visitor) => ({ ...visitor, fastPass: false })),
 });
 
+/** In version 6 every park had the same land, which was these four plots. */
+const fromVersion6: Step = (old) => ({ ...old, plots: [9, 10, 13, 14] });
+
 /** The step at 0 takes a park from version 1 to version 2, and so on. */
 export const MIGRATIONS: readonly Step[] = [
   fromVersion1,
@@ -213,6 +216,7 @@ export const MIGRATIONS: readonly Step[] = [
   fromVersion3,
   fromVersion4,
   fromVersion5,
+  fromVersion6,
 ];
 
 /** Takes a park of an older version through every step up to this one. */

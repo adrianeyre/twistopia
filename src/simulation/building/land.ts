@@ -1,8 +1,8 @@
 import {
   DIRECTIONS,
   LEVEL_HEIGHT,
-  PARK_TILES,
   TILE,
+  TILE_KEYS,
   beside,
   isInPark,
   tileAt,
@@ -11,6 +11,8 @@ import {
   tileOf,
 } from '../grid.ts';
 import type { Tile } from '../grid.ts';
+import { owns } from './plots.ts';
+import type { Plots } from './plots.ts';
 
 /**
  * The shape of the ground. Each tile has a whole level, which is the height of its middle, and the
@@ -109,6 +111,9 @@ export const around = ({ x, z }: Tile): Tile[] =>
     [-1, 0, 1].flatMap((dz) => (dx === 0 && dz === 0 ? [] : [{ x: x + dx, z: z + dz }])),
   );
 
+/** The answer to anything that the Player tries to do on somebody else's land. */
+export const NOT_YOURS = 'That is outside the park. Choose Buy land to make it larger.';
+
 export type LandAction = 'raise' | 'lower' | 'flatten';
 /** Only the tiles that change. */
 export type LandChanges = ReadonlyMap<number, LandTile>;
@@ -119,11 +124,13 @@ export type LandChanges = ReadonlyMap<number, LandTile>;
  */
 export function shapeLand(
   land: Land,
+  plots: Plots,
   action: LandAction,
   keys: readonly number[],
 ): LandChanges | string {
   const first = keys[0];
   if (first === undefined) return 'Choose some ground first.';
+  if (keys.some((key) => !owns(plots, tileOf(key)))) return NOT_YOURS;
   const levels = new Map<number, number>();
   const levelOf = (key: number) => levels.get(key) ?? landLevelOf(land, key);
   for (const key of keys) {
@@ -142,7 +149,7 @@ export function shapeLand(
     for (let direction = 0; direction < DIRECTIONS.length; direction++) {
       const tile = beside(tileOf(key), direction);
       const wanted = (now: number) => Math.min(level + STEEPEST, Math.max(level - STEEPEST, now));
-      if (!isInPark(tile)) {
+      if (!owns(plots, tile)) {
         if (wanted(0) !== 0) return 'The land has to be lower or higher further from the fence.';
         continue;
       }
@@ -153,7 +160,7 @@ export function shapeLand(
       settled.delete(next);
       settled.add(next);
     }
-    if (settled.size > PARK_TILES * PARK_TILES) break;
+    if (settled.size > TILE_KEYS) break;
   }
   const changes = new Map<number, LandTile>();
   for (const [key, level] of levels) {
@@ -175,15 +182,20 @@ export function withChanges(land: Land, changes: LandChanges): Land {
 /** Checks that a lake can go on some tiles, or be filled in, and returns the tiles that change. */
 export function setWater(
   land: Land,
+  plots: Plots,
   water: boolean,
   keys: readonly number[],
 ): LandChanges | string {
+  if (keys.some((key) => !owns(plots, tileOf(key)))) return NOT_YOURS;
   const changes = new Map<number, LandTile>();
   for (const key of keys) {
     const tile = tileOf(key);
     const { level, water: before } = landTile(land, tile);
     if (before === water) continue;
-    if (water && around(tile).some((next) => isInPark(next) && landLevel(land, next) !== level)) {
+    if (
+      water &&
+      around(tile).some((next) => owns(plots, next) && landLevel(land, next) !== level)
+    ) {
       return 'A lake needs flat ground all round it. Flatten the land first.';
     }
     changes.set(key, { level, water });

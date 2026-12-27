@@ -1,5 +1,7 @@
-import { MAX_LEVEL, beside, directionTo, isInPark, tileKey, tileOf } from '../grid.ts';
-import { landLevelOf } from './land.ts';
+import { MAX_LEVEL, beside, directionTo, tileKey, tileOf } from '../grid.ts';
+import { NOT_YOURS, landLevelOf } from './land.ts';
+import { owns } from './plots.ts';
+import type { Plots } from './plots.ts';
 import type { Occupancy } from './occupancy.ts';
 import { DEEPEST_PATH, checkPathTile } from './placement.ts';
 
@@ -17,12 +19,12 @@ const LEAST = 4;
 export type Crossing = ReadonlyMap<number, number>;
 
 /** The tiles that carry a line straight on past one of its ends, until the edge of the park. */
-function onwards(end: number, before: number | undefined, most: number): number[] {
+function onwards(plots: Plots, end: number, before: number | undefined, most: number): number[] {
   const direction = before === undefined ? undefined : directionTo(tileOf(before), tileOf(end));
   const tiles: number[] = [];
   if (direction === undefined) return tiles;
   for (let tile = beside(tileOf(end), direction); tiles.length < most;) {
-    if (!isInPark(tile)) break;
+    if (!owns(plots, tile)) break;
     tiles.push(tileKey(tile));
     tile = beside(tile, direction);
   }
@@ -39,16 +41,16 @@ export function planCrossing(
   drawn: readonly number[],
   occupancy: Occupancy,
 ): Crossing | string {
-  const { paths, land } = occupancy.built;
+  const { paths, land, plots } = occupancy.built;
   const [first, last] = [drawn[0], drawn.at(-1)];
   if (first === undefined || last === undefined || first === last) {
     return `Drag from one side of the track to the other to build ${kind === 'bridge' ? 'a bridge' : 'an underpass'}.`;
   }
-  if (drawn.some((key) => key < 0 || !isInPark(tileOf(key)))) return 'That is outside the park.';
+  if (drawn.some((key) => !owns(plots, tileOf(key)))) return NOT_YOURS;
   const up = kind === 'bridge' ? 1 : -1;
   const most = kind === 'bridge' ? MAX_LEVEL : DEEPEST_PATH;
-  const before = paths[first] ? [] : onwards(first, drawn[1], most);
-  const after = paths[last] ? [] : onwards(last, drawn.at(-2), most);
+  const before = paths[first] ? [] : onwards(plots, first, drawn[1], most);
+  const after = paths[last] ? [] : onwards(plots, last, drawn.at(-2), most);
   const levelOf = (key: number) => paths[key]?.level ?? landLevelOf(land, key);
 
   const checked = new Map<string, string | undefined>();

@@ -9,14 +9,15 @@ import {
 import type { Material } from 'three';
 import { landLevelOf, waterHeight } from '../../simulation/building/land.ts';
 import type { Profile } from '../../simulation/building/land.ts';
+import { PLOT_TILES, plotCorner } from '../../simulation/building/plots.ts';
+import type { Plots } from '../../simulation/building/plots.ts';
 import type { Dig, Ground, TileShape } from '../../simulation/building/ground.ts';
 import {
   DIRECTIONS,
   LEVEL_HEIGHT,
-  PARK_TILES,
+  WORLD,
   TILE,
   beside,
-  isInPark,
   tileKey,
   tileMiddle,
   tileOf,
@@ -25,6 +26,15 @@ import { surroundings } from '../night.ts';
 import { RIPPLE_FUNCTION, ripples } from '../water.ts';
 
 const HALF = TILE / 2;
+
+/** The keys of all the tiles in a plot. */
+function tilesOf(plot: number): number[] {
+  const { x, z } = plotCorner(plot);
+  return Array.from({ length: PLOT_TILES * PLOT_TILES }, (_, index) =>
+    tileKey({ x: x + (index % PLOT_TILES), z: z + Math.floor(index / PLOT_TILES) }),
+  );
+}
+
 /** Heights nearer than this belong to one smooth surface. */
 const SAME = 0.01;
 const FLAT: TileShape = { middle: 0, edges: DIRECTIONS.map(() => [0, 0, 0]) };
@@ -78,13 +88,15 @@ class Surface {
     const geometry = new BufferGeometry();
     geometry.setAttribute('position', new Float32BufferAttribute(this.#positions, 3));
     geometry.setAttribute('soil', new Float32BufferAttribute(this.#soil, 1));
+    const mown = new Float32Array(this.#soil.length).fill(1);
+    geometry.setAttribute('mown', new Float32BufferAttribute(mown, 1));
     geometry.setIndex(this.#indices);
     geometry.computeVertexNormals();
     return geometry;
   }
 
   #point(column: number, row: number, height: number, soilBelow: number): number {
-    const place = row * (PARK_TILES * 2 + 1) + column;
+    const place = row * WORLD.tiles * 4 + column;
     let list = this.#known.get(place);
     if (!list) this.#known.set(place, (list = []));
     for (const index of list) {
@@ -275,6 +287,7 @@ export class Terrain extends Group {
   readonly #water = waterMaterial();
   #version: number | undefined;
   #isPlain = false;
+  #plots: Plots | undefined;
 
   constructor(grass: Material, stone: MeshStandardMaterial) {
     super();
@@ -285,15 +298,16 @@ export class Terrain extends Group {
   }
 
   /** `seconds` moves the ripples on. It is 0 for a Player who asked for less motion. */
-  update(ground: Ground | undefined, version: number, seconds: number): void {
+  update(ground: Ground | undefined, plots: Plots, version: number, seconds: number): void {
     ripples.uTime.value += seconds;
     if (!ground || version === this.#version) return;
     this.#version = version;
     const isPlain = Object.keys(ground.land).length === 0 && ground.digs.size === 0;
-    if (isPlain && this.#isPlain) return;
+    if (isPlain && this.#isPlain && plots === this.#plots) return;
     this.#isPlain = isPlain;
+    this.#plots = plots;
     this.#clear();
-    this.#build(ground, isPlain);
+    this.#build(ground, plots, isPlain);
   }
 
   override dispose(): void {
@@ -308,11 +322,11 @@ export class Terrain extends Group {
     }
   }
 
-  #build(ground: Ground, isPlain: boolean): void {
+  #build(ground: Ground, plots: Plots, isPlain: boolean): void {
     const surface = new Surface();
     const stones = new Stonework();
-    const shapes = Array.from({ length: PARK_TILES * PARK_TILES }, (_, key) =>
-      isPlain ? FLAT : ground.shape(key),
+    const shapes = new Map(
+      plots.flatMap(tilesOf).map((key) => [key, isPlain ? FLAT : ground.shape(key)]),
     );
     shapes.forEach((shape, key) => {
       const bank = landLevelOf(ground.land, key) * LEVEL_HEIGHT;
@@ -329,12 +343,12 @@ export class Terrain extends Group {
         stones.slab(key, tunnel.ceiling, 0.35);
       }
       for (const direction of [NORTH, EAST, SOUTH, WEST]) {
-        const next = beside(tileOf(key), direction);
-        const isInside = isInPark(next);
+        const next = tileKey(beside(tileOf(key), direction));
+        const isInside = shapes.has(next);
         // Each side is shared, so only one of its two tiles draws the wall.
         if (isInside && (direction === NORTH || direction === WEST)) continue;
-        const other = isInside ? tileKey(next) : undefined;
-        const beyond = other === undefined ? FLAT : (shapes[other] as TileShape);
+        const other = isInside ? next : undefined;
+        const beyond = other === undefined ? FLAT : (shapes.get(other) as TileShape);
         wallBetween(
           stones,
           sideOf(key, direction),

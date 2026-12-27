@@ -19,6 +19,8 @@ import type { Attraction, Doorways, PlacedFacility, PlacedObject, PlacedStall } 
 import type { Built } from './occupancy.ts';
 import { GATE_KEY, neighbourKey, pathNeighbours, queueLine } from './paths.ts';
 import type { Paths } from './paths.ts';
+import { owns } from './plots.ts';
+import type { Plots } from './plots.ts';
 
 /** Space for each person in a queue, in metres. */
 export const QUEUE_SPACING = 0.75;
@@ -86,6 +88,7 @@ export interface StallLayout {
 export class ParkLayout {
   readonly paths: Paths;
   readonly ground: Ground;
+  readonly plots: Plots;
   /** Every path tile that can be walked to from the gate. */
   readonly connected: ReadonlySet<number>;
   readonly #neighbours = new Map<number, readonly number[]>();
@@ -95,7 +98,8 @@ export class ParkLayout {
   readonly #facilities = new Map<number, FacilityLayout>();
   readonly #decorated: ReadonlySet<number>;
 
-  constructor({ objects, paths, land }: Built) {
+  constructor({ objects, paths, land, plots }: Built) {
+    this.plots = plots;
     this.paths = paths;
     this.ground = new Ground(land, objects, paths);
     this.#decorated = new Set(objects.filter(isQueueDecoration).map(tileKey));
@@ -202,10 +206,11 @@ export class ParkLayout {
     return undefined;
   }
 
-  /** True where people can walk over the grass, or on a path. */
+  /** True where people can walk over the grass of the park, or on a path. */
   #isDry(tile: Tile): boolean {
     const key = tileKey(tile);
     if (this.paths[key]) return true;
+    if (!owns(this.plots, tile)) return false;
     return !this.ground.isWet(key) && !this.ground.isCutting(key);
   }
 

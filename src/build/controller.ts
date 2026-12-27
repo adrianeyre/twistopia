@@ -21,6 +21,7 @@ import { facing } from '../simulation/building/ground.ts';
 import {
   isWet,
   landLevel,
+  NOT_YOURS,
   landLevelOf,
   setWater,
   shapeLand,
@@ -30,6 +31,7 @@ import type { Land } from '../simulation/building/land.ts';
 import { planCrossing } from '../simulation/building/crossing.ts';
 import type { CrossingKind } from '../simulation/building/crossing.ts';
 import { Occupancy } from '../simulation/building/occupancy.ts';
+import { owns, parkBounds, plotCorner } from '../simulation/building/plots.ts';
 import { zoneChanges } from '../simulation/building/zones.ts';
 import { GATE_KEY } from '../simulation/building/paths.ts';
 import { checkLand, checkPathTile, checkPlacement } from '../simulation/building/placement.ts';
@@ -178,7 +180,10 @@ export class BuildController {
           this.#lineFrom = undefined;
           this.#bringIntoView();
         }
-        if (state.layout) this.camera.land = state.layout.land;
+        if (state.layout) {
+          this.camera.land = state.layout.land;
+          this.camera.bounds = parkBounds(state.layout.plots);
+        }
         this.refresh();
       }
     });
@@ -253,6 +258,13 @@ export class BuildController {
   /** Forgets a line that has been started, and keeps the tool. */
   cancelLine(): void {
     this.#cancelDrag();
+  }
+
+  /** Points at a place on the screen, for something that is dragged in from a panel. */
+  aim(clientX: number, clientY: number): void {
+    this.#useMouse();
+    this.#follow({ clientX, clientY });
+    this.#pointAt();
   }
 
   /** Builds whatever is shown where it is shown, for the button that touch has instead of a click. */
@@ -416,6 +428,7 @@ export class BuildController {
     else if (tool.kind === 'route') idea = this.#routeIdea(layout, tool.id);
     else if (tool.kind === 'land') idea = this.#landIdea(layout, tool.action);
     else if (tool.kind === 'zone') idea = this.#zoneIdea(layout, tool.theme);
+    else if (tool.kind === 'avatar') idea = this.#avatarIdea(layout);
     else if (tool.kind === 'erase' || tool.kind === 'area') {
       const isArea = tool.kind === 'area';
       const tiles = this.#tiles(isArea).map((tile) => ({
@@ -462,6 +475,17 @@ export class BuildController {
     const tiles = (ground.length > 0 ? ground : [object]).map((tile) => ({ tile, level, ok }));
     const ghost: Ghost = { objects: [object], land: layout.land, tiles, track: loopOf(object), ok };
     return { ghost, refusal, ...(tool.kind === 'place' && { cost: costOf(object) }) };
+  }
+
+  /** Where the Avatar would stand, if it can. */
+  #avatarIdea({ land, paths }: LayoutSnapshot): Idea {
+    const tile = this.cursor;
+    const ok = this.#session.canStandAt(tileMiddle(tile));
+    const level = paths[tileKey(tile)]?.level ?? landLevel(land, tile);
+    return {
+      ghost: { objects: [], land, tiles: [{ tile, level, ok }], track: [], ok },
+      refusal: ok ? undefined : 'Nobody can stand there. Choose a path or open ground.',
+    };
   }
 
   /** The route as it would be with one more corner under the cursor. */
@@ -574,13 +598,13 @@ export class BuildController {
   }
 
   #landIdea(layout: LayoutSnapshot, action: LandTool['action']): Idea {
-    const { land } = layout;
+    const { land, plots } = layout;
     const drawn = this.#tiles(true);
     const keys = drawn.map(tileKey);
     const changes =
       action === 'lake' || action === 'fill'
-        ? setWater(land, action === 'lake', keys)
-        : shapeLand(land, action, keys);
+        ? setWater(land, plots, action === 'lake', keys)
+        : shapeLand(land, plots, action, keys);
     const isPlan = typeof changes !== 'string';
     const refusal = isPlan ? checkLand(changes, this.#occupancyFor(layout, undefined)) : changes;
     const next = isPlan ? withChanges(land, changes) : land;
@@ -600,9 +624,9 @@ export class BuildController {
     };
   }
 
-  #zoneIdea({ land, zones }: LayoutSnapshot, theme: string | null): Idea {
-    const drawn = this.#tiles(true);
-    const changes = zoneChanges(zones, theme, drawn.map(tileKey));
+  #zoneIdea({ land, plots, zones }: LayoutSnapshot, theme: string | null): Idea {
+    const drawn = this.#tiles(true).filter((tile) => owns(plots, tile));
+    const changes = drawn.length > 0 ? zoneChanges(zones, theme, drawn.map(tileKey)) : NOT_YOURS;
     const refusal = typeof changes === 'string' ? changes : undefined;
     const ok = !refusal;
     const tiles = drawn.map((tile) => ({ tile, level: landLevel(land, tile), ok }));
@@ -610,12 +634,12 @@ export class BuildController {
   }
 
   #nextPiece(
-    { land }: LayoutSnapshot,
+    { land, plots }: LayoutSnapshot,
     coaster: PlacedCoaster,
     piece: PlacedCoaster['pieces'][number],
   ): Idea {
     const { live, layout: park } = useGame.getState();
-    const longer = withPiece(coaster, piece, land);
+    const longer = withPiece(coaster, piece, land, plots);
     // A piece that cannot be built is still drawn, to show why.
     const shown =
       typeof longer === 'string' ? { ...coaster, pieces: [...coaster.pieces, piece] } : longer;
@@ -817,7 +841,7 @@ export class BuildController {
     this.refresh();
   }
 
-  #follow(event: PointerEvent): void {
+  #follow(event: Pick<PointerEvent, 'clientX' | 'clientY'>): void {
     const { left, top, width, height } = this.#surface.getBoundingClientRect();
     this.#pointer = {
       across: ((event.clientX - left) / width) * 2 - 1,
@@ -890,7 +914,8 @@ export class BuildController {
       z: this.cursor.z - right * sin - forward * cos,
     };
     this.#useKeyboard();
-    if (isInPark(next)) this.cursor = next;
+    const { layout } = useGame.getState();
+    if (layout && owns(layout.plots, next)) this.cursor = next;
     const { x, z } = tileMiddle(this.cursor);
     const reach = this.camera.goal.distance * 0.45;
     if (Math.hypot(x - this.camera.goal.x, z - this.camera.goal.z) > reach)
@@ -921,9 +946,11 @@ export class BuildController {
           ? 'lake'
           : 'grass';
     const height = landLevel(layout.land, this.cursor);
+    // Counted from the south-west corner of the park.
+    const west = Math.min(...layout.plots.map((plot) => plotCorner(plot).x));
     const theme = themeOf(layout.zones[tileKey(this.cursor)]);
     const more = `${height ? `, ${height} m high` : ''}${theme ? `, in the ${theme.name} zone` : ''}`;
-    const cursor = `Column ${this.cursor.x + 1}, row ${PARK_TILES - this.cursor.z}: ${what}${more}`;
+    const cursor = `Column ${this.cursor.x - west + 1}, row ${PARK_TILES - this.cursor.z}: ${what}${more}`;
     useGame.setState({ cursor });
     return cursor;
   }
@@ -1003,6 +1030,11 @@ export class BuildController {
         } else void this.#session.place(tool.item, spot);
         return;
       }
+      case 'avatar':
+        useGame.setState({ tool: { kind: 'select' } });
+        if (refusal) tell(refusal);
+        else this.#session.startAt(tileMiddle(this.cursor));
+        return;
       case 'route':
         this.#addCorner(tool.id);
         return;

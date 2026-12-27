@@ -19,7 +19,7 @@ import type { CrossingKind } from './building/crossing.ts';
 import { edgeOf, fenceAcrossPath, isFence, isQueueDecoration } from './building/edges.ts';
 import { SALVAGE, makeEdit, redo, undo } from './building/edits.ts';
 import type { Edit } from './building/edits.ts';
-import { landLevelOf, landTile, setWater, shapeLand } from './building/land.ts';
+import { NOT_YOURS, landLevelOf, landTile, setWater, shapeLand } from './building/land.ts';
 import type { Land, LandAction, LandChanges } from './building/land.ts';
 import { Occupancy } from './building/occupancy.ts';
 import type { Built } from './building/occupancy.ts';
@@ -30,6 +30,8 @@ import {
   checkPlacement,
   checkTrackBounds,
 } from './building/placement.ts';
+import { owns, plotPrice, plotProblem, withPlot } from './building/plots.ts';
+import type { Plots } from './building/plots.ts';
 import { zoneChanges } from './building/zones.ts';
 import type { Speed } from './calendar.ts';
 import { discardItem, giveAvatar, takeBite } from './carrying.ts';
@@ -38,15 +40,16 @@ import type { Place, TrackPiece } from './content/schema.ts';
 import { CLOSING_PIECE, CLOSING_REACH, STATION_PIECE, tightestRadius } from './coaster/pieces.ts';
 import { isInversion } from './coaster/inversions.ts';
 import { isFinished } from './coaster/design.ts';
+import { suitsStyle } from './coaster/stations.ts';
 import { COASTER_STYLES, styleOf } from './coaster/styles.ts';
 import { LIMITS } from './coaster/limits.ts';
 import { setFastPass } from './fast-pass.ts';
 import { EVENT_CHOICES } from './seasons.ts';
 import type { EventChoice } from './seasons.ts';
-import { isInPark, tileKey, tileOf } from './grid.ts';
+import { tileKey, tileOf } from './grid.ts';
 import type { Spot, Tile } from './grid.ts';
 import { borrow, repay } from './loans.ts';
-import { formatMoney, moneyProblem } from './money.ts';
+import { formatMoney, moneyProblem, post } from './money.ts';
 import type { Category } from './money.ts';
 import { buildLock, chooseResearch, lockReason, pieceId, setBudget } from './research.ts';
 import { avatarLeavesRide, beginTest, clearQueue, joinQueue, leaveQueue } from './rides/operate.ts';
@@ -84,10 +87,14 @@ export type Command =
   | { readonly type: 'setWater'; readonly water: boolean; readonly tiles: readonly number[] }
   /** Puts tiles into the zone of a theme, or takes them out of any zone. It is free. */
   | { readonly type: 'setZone'; readonly theme: string | null; readonly tiles: readonly number[] }
+  /** Buys more land for the park. It is kept for good, so it cannot be undone. */
+  | { readonly type: 'buyPlot'; readonly plot: number }
   | { readonly type: 'deletePath'; readonly tiles: readonly number[] }
   | { readonly type: 'undo' }
   | { readonly type: 'redo' }
   | { readonly type: 'addPiece'; readonly id: number; readonly piece: TrackPiece }
+  /** Changes the building that a Coaster starts from. It is free, and the track stays as it is. */
+  | { readonly type: 'setStation'; readonly id: number; readonly station: string }
   | { readonly type: 'closeCircuit'; readonly id: number }
   | { readonly type: 'removePiece'; readonly id: number }
   | { readonly type: 'testCoaster'; readonly id: number }
@@ -160,12 +167,13 @@ function buy(state: ParkState, category: Category, cost: number, change: Change)
 const DAMAGED = 'This Blueprint is damaged and cannot be built.';
 
 /** The page's word is not enough for a saved Blueprint, because anything can happen to a file. */
-function isBuildable({ name, style, theme, price, pieces }: CoasterDesign): boolean {
+function isBuildable({ name, style, theme, station, price, pieces }: CoasterDesign): boolean {
   return (
     typeof name === 'string' &&
     name.length <= LONGEST_NAME &&
     Object.hasOwn(COASTER_STYLES, style) &&
     BLUEPRINTS.some(({ id }) => id === theme) &&
+    (station === undefined || suitsStyle(station, style)) &&
     isPrice(price) &&
     isFinished({ pieces }) &&
     pieces.every((piece, index) => {
@@ -386,9 +394,20 @@ function changeLand(state: ParkState, changes: LandChanges | string): string | u
 
 function setZone(state: ParkState, theme: string | null, tiles: readonly number[]) {
   if (theme !== null && !THEMES.some(({ id }) => id === theme)) return 'There is no such theme.';
-  const inside = tiles.filter((key) => key >= 0 && isInPark(tileOf(key)));
+  const inside = tiles.filter((key) => owns(state.plots, tileOf(key)));
+  if (inside.length === 0) return NOT_YOURS;
   const zones = zoneChanges(state.zones, theme, inside);
   return typeof zones === 'string' ? zones : buy(state, 'building', 0, { zones });
+}
+
+function buyPlot(state: ParkState, plot: number): string | undefined {
+  const price = plotPrice(state.plots);
+  const problem = plotProblem(state.plots, plot) ?? moneyProblem(state, price);
+  if (problem) return problem;
+  state.plots = withPlot(state.plots, plot);
+  post(state, 'land', -price);
+  state.layoutVersion++;
+  return undefined;
 }
 
 /** Says why a piece cannot be laid after the end of the track, or undefined if it can. */
@@ -427,6 +446,7 @@ export function withPiece(
   coaster: PlacedCoaster,
   piece: TrackPiece,
   land: Land,
+  plots: Plots,
 ): PlacedCoaster | string {
   const { pieces } = coaster;
   if (pieces.at(-1)?.kind === 'close') return 'The circuit is already closed.';
@@ -439,17 +459,21 @@ export function withPiece(
     open: false,
     test: null,
   };
-  return checkTrackBounds(longer, land) ?? longer;
+  return checkTrackBounds(longer, land, plots) ?? longer;
 }
 
 /** Works out the finished circuit, or a reason why the ends cannot be joined yet. */
-export function withClosedCircuit(coaster: PlacedCoaster, land: Land): PlacedCoaster | string {
+export function withClosedCircuit(
+  coaster: PlacedCoaster,
+  land: Land,
+  plots: Plots,
+): PlacedCoaster | string {
   const track = trackOf(coaster);
   const [start, end] = [track.frames[0], track.end];
   if (coaster.pieces.length < 3 || !start) return 'Build more track first.';
   const gap = length(subtract(start.position, end.position));
   if (gap > CLOSING_REACH) return `The ends are ${Math.round(gap)} m apart. Bring them closer.`;
-  const closed = withPiece(coaster, CLOSING_PIECE, land);
+  const closed = withPiece(coaster, CLOSING_PIECE, land, plots);
   if (typeof closed === 'string') return closed;
   const stretch = trackOf(closed).pieces.at(-1);
   const joining = trackOf(closed).frames.slice(-Math.max(8, Math.round(gap * 8)));
@@ -469,6 +493,16 @@ function changeTrack(state: ParkState, id: number, next: PlacedCoaster | string)
   return buy(state, 'building', costOf(next) - costOf(before), {
     objects: [{ before, after: next }],
   });
+}
+
+function setStation(state: ParkState, id: number, station: string): string | undefined {
+  const before = findObject(state, id);
+  if (before?.kind !== 'coaster') return GONE;
+  if (!suitsStyle(station, before.style)) return 'That building does not suit this Coaster.';
+  const { station: old = before.theme, ...rest } = before;
+  if (old === station) return undefined;
+  const after = station === before.theme ? rest : { ...rest, station };
+  return buy(state, 'building', 0, { objects: [{ before, after }] });
 }
 
 function setOpen(state: ParkState, id: number, open: boolean): string | undefined {
@@ -504,11 +538,13 @@ export function applyCommand(state: ParkState, command: Command): string | undef
     case 'deletePath':
       return deletePath(state, command.tiles);
     case 'shapeLand':
-      return changeLand(state, shapeLand(state.land, command.action, command.tiles));
+      return changeLand(state, shapeLand(state.land, state.plots, command.action, command.tiles));
     case 'setWater':
-      return changeLand(state, setWater(state.land, command.water, command.tiles));
+      return changeLand(state, setWater(state.land, state.plots, command.water, command.tiles));
     case 'setZone':
       return setZone(state, command.theme, command.tiles);
+    case 'buyPlot':
+      return buyPlot(state, command.plot);
     case 'undo':
       return undo(state);
     case 'redo':
@@ -522,11 +558,15 @@ export function applyCommand(state: ParkState, command: Command): string | undef
         const locked = lockReason(state, pieceId(command.piece));
         if (locked) return locked;
         return command.piece.kind === 'close'
-          ? changeTrack(state, command.id, withClosedCircuit(coaster, state.land))
-          : changeTrack(state, command.id, withPiece(coaster, command.piece, state.land));
+          ? changeTrack(state, command.id, withClosedCircuit(coaster, state.land, state.plots))
+          : changeTrack(
+              state,
+              command.id,
+              withPiece(coaster, command.piece, state.land, state.plots),
+            );
       }
       if (command.type === 'closeCircuit') {
-        return changeTrack(state, command.id, withClosedCircuit(coaster, state.land));
+        return changeTrack(state, command.id, withClosedCircuit(coaster, state.land, state.plots));
       }
       if (coaster.pieces.length === 0) return 'There is no track to remove.';
       return changeTrack(state, command.id, {
@@ -536,6 +576,8 @@ export function applyCommand(state: ParkState, command: Command): string | undef
         test: null,
       });
     }
+    case 'setStation':
+      return setStation(state, command.id, command.station);
     case 'setRoute':
       return setRoute(state, command.id, command.course);
     case 'testCoaster': {

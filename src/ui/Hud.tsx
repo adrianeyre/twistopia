@@ -18,6 +18,8 @@ import { EventsDialog } from './EventsDialog.tsx';
 import { ExploreHud } from './ExploreHud.tsx';
 import { GameDialog } from './GameDialog.tsx';
 import { PhotoPanel } from './PhotoPanel.tsx';
+import { AvatarStart } from './AvatarStart.tsx';
+import { LandDialog } from './LandDialog.tsx';
 import { RidePictures } from './RidePictures.tsx';
 import { TouchCamera, TouchStick } from './TouchControls.tsx';
 import { FailedDialog } from './FailedDialog.tsx';
@@ -65,6 +67,7 @@ const MANAGE = [
   { name: 'visitors', label: 'Visitors', Dialog: VisitorsDialog },
   { name: 'staff', label: 'Staff', Dialog: StaffDialog },
   { name: 'research', label: 'Research', Dialog: ResearchDialog },
+  { name: 'land', label: 'Buy land', Dialog: LandDialog },
   { name: 'loans', label: 'Loans', Dialog: LoansDialog },
   { name: 'events', label: 'Events', Dialog: EventsDialog },
   { name: 'news', label: 'News', Dialog: NewsDialog },
@@ -197,6 +200,7 @@ function TopBar({ session, park, onLeave }: Pick<HudProps, 'session' | 'park' | 
         <Weather />
       </div>
       <div className="card bar-group">
+        {view === 'build' && <AvatarStart session={session} />}
         <button type="button" className="primary" onClick={() => session.switchView()}>
           {view === 'build' ? 'Explore' : 'Build'} <Keys of="switchView" />
         </button>

@@ -63,6 +63,10 @@ _Avoid_: Template, prebuilt coaster
 The kind of track, supports and train that a Coaster has: wooden, steel, launched, mine train, junior, inverted, water, flying, spinning or indoor.
 _Avoid_: Coaster type, Coaster family
 
+**Start building**:
+The building over a Coaster's station. The Player can choose one that comes from another Coaster.
+_Avoid_: Station house
+
 **Scene**:
 A tunnel or a piece of theming that a Coaster's train or a dark ride's cars go past or through.
 _Avoid_: Set piece, show scene
@@ -104,6 +108,10 @@ _Avoid_: Condition, health
 
 **Scenery**:
 Things that only decorate the park or light it, such as trees, fences and lamps.
+
+**Plot**:
+A square of land, 32 tiles wide, that the Player owns or can buy. A new park has four, and there are 16 in all.
+_Avoid_: Lot, parcel
 
 **Zone**:
 An area of the park that the Player has given a theme.

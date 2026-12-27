@@ -9,6 +9,8 @@ import { placingOf } from '../simulation/building/edges.ts';
 import { facing } from '../simulation/building/ground.ts';
 import type { Ground } from '../simulation/building/ground.ts';
 import type { ParkLayout } from '../simulation/building/layout.ts';
+import { owns, parkBounds } from '../simulation/building/plots.ts';
+import type { Bounds } from '../simulation/building/plots.ts';
 import { pathHeight } from '../simulation/building/paths.ts';
 import { facilityDefinition, sceneryDefinition } from '../simulation/content/catalogue.ts';
 import { DEEPEST_TRACK } from '../simulation/coaster/pieces.ts';
@@ -31,7 +33,7 @@ import {
   tileOf,
 } from '../simulation/grid.ts';
 import type { Tile } from '../simulation/grid.ts';
-import { AVATAR_HEIGHT, isFree } from './avatar.ts';
+import { AVATAR_HEIGHT, AVATAR_RADIUS, isFree } from './avatar.ts';
 import type { GroundPosition, Park } from './avatar.ts';
 import { box, cylinder } from './colliders.ts';
 import type { Collider } from './colliders.ts';
@@ -259,12 +261,13 @@ function wayColliders(
 
 /** Everything that decides where the Avatar can walk. Made again whenever the park changes. */
 export class Walkable implements Park {
-  readonly bounds = { minX: -PARK_EDGE, maxX: PARK_EDGE, minZ: -PARK_EDGE, maxZ: PARK_EDGE };
+  readonly bounds: Bounds;
   readonly colliders: readonly Collider[];
   readonly #layout: ParkLayout;
 
   constructor(layout: ParkLayout, objects: readonly PlacedObject[]) {
     this.#layout = layout;
+    this.bounds = parkBounds(layout.plots);
     this.colliders = [
       ...GATE_TOWERS,
       ...objects.flatMap((object) => collidersOf(object, objects, layout)),
@@ -279,9 +282,14 @@ export class Walkable implements Park {
     return this.#layout.heightAt(x, z, from);
   }
 
-  /** Nobody can walk into a lake, or down beside a train in a cutting. */
+  /** Nobody can walk out of the park, into a lake, or down beside a train in a cutting. */
   isBarred(x: number, z: number, height: number): boolean {
-    const { ground, paths } = this.#layout;
+    const { ground, paths, plots } = this.#layout;
+    // The bounds are a rectangle, and the park can be any shape inside it.
+    const isOutside = [-AVATAR_RADIUS, AVATAR_RADIUS].some((dx) =>
+      [-AVATAR_RADIUS, AVATAR_RADIUS].some((dz) => !owns(plots, tileAt(x + dx, z + dz))),
+    );
+    if (isOutside) return true;
     const path = pathHeight(paths, x, z);
     if (path !== undefined && Math.abs(path - height) < 1) return false;
     const key = tileKey(tileAt(x, z));

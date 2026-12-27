@@ -237,6 +237,13 @@ body {
   text-align: left;
 }
 
+/* A short window has no room for one long column. */
+@media (min-width: 45rem) and (max-height: 40rem) {
+  .manage {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 .side {
   margin-left: auto;
   display: grid;
@@ -651,6 +658,12 @@ dialog .track-picture {
   outline: 1px solid var(--edge);
   background: var(--accent);
   vertical-align: -0.1em;
+}
+
+/* The six theme colours, in two even rows. */
+.segments:has(.swatch) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .segments output {
@@ -1301,8 +1314,10 @@ a {
   display: grid;
   gap: 0.5rem;
   align-self: center;
-  max-width: 34rem;
+  max-width: min(34rem, 100%);
+  max-height: 100%;
   margin-top: auto;
+  overflow-y: auto;
 }
 
 .photo-panel:focus {
@@ -1328,18 +1343,41 @@ a {
   align-self: center;
 }
 
+/* Only the pictures scroll, so the title and the button are always on the screen. */
+dialog.pictures[open] {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  min-width: min(24rem, calc(100vw - 2rem));
+  max-width: min(64rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+}
+
+dialog.pictures > button {
+  flex: none;
+  align-self: flex-start;
+}
+
 .album {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  display: flex;
+  flex: 0 1 auto;
+  flex-wrap: wrap;
   gap: 1rem;
-  margin: 0 0 1rem;
-  padding: 0;
+  justify-content: center;
+  min-height: 6rem;
+  margin: 0 0 0.75rem;
+  /* Leaves room for the outline that shows the focus. */
+  padding: 0.25rem;
+  overflow-y: auto;
   list-style: none;
 }
 
 .album li {
   display: grid;
   gap: 0.4rem;
+  /* A whole picture and its button fit in the window at once, whatever its shape. */
+  width: min(28rem, 100%, (100dvh - 17rem) * 4 / 3);
+  min-width: min(12rem, 100%);
 }
 
 .album img {
@@ -1564,4 +1602,86 @@ a {
     max-height: 60vh;
     margin-left: auto;
   }
+}
+
+/* The person to drag onto the map, and the copy that follows the pointer. */
+.avatar-start {
+  display: grid;
+  place-items: center;
+  min-width: 2.4rem;
+  cursor: grab;
+  touch-action: none;
+}
+
+.avatar-start svg,
+.avatar-carried svg {
+  fill: currentcolor;
+  pointer-events: none;
+}
+
+.avatar-carried {
+  position: fixed;
+  z-index: 10;
+  padding: 0.35rem;
+  border: 2px solid var(--on-accent);
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  line-height: 0;
+  pointer-events: none;
+  translate: -50% -115%;
+}
+
+.start-buildings summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.start-buildings ul {
+  display: flex;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0;
+  padding: 0.25rem;
+  overflow-x: auto;
+  list-style: none;
+}
+
+.start-buildings li {
+  flex: none;
+  width: 8rem;
+}
+
+.start-buildings button {
+  width: 100%;
+  height: 100%;
+  padding: 0.3rem;
+  font-size: 0.85rem;
+}
+
+/* A map of the land, as seen from above. */
+.plots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.3rem;
+  max-width: 26rem;
+  margin: 0.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plots .plot {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.2rem;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.plots .owned {
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
 }

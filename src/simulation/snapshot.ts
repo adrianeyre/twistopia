@@ -3,6 +3,7 @@ import type { ChallengeSnapshot } from './challenge.ts';
 import { isAttraction } from './building/objects.ts';
 import type { PlacedObject } from './building/objects.ts';
 import type { Land } from './building/land.ts';
+import type { Plots } from './building/plots.ts';
 import type { Zones } from './building/zones.ts';
 import type { Paths } from './building/paths.ts';
 import { STEPS_PER_DAY } from './calendar.ts';
@@ -187,6 +188,7 @@ export interface LayoutSnapshot {
   readonly name: string;
   readonly land: Land;
   readonly zones: Zones;
+  readonly plots: Plots;
   readonly objects: readonly PlacedObject[];
   readonly paths: Paths;
   readonly warnings: Readonly<Record<number, readonly string[]>>;
@@ -340,6 +342,7 @@ export function takeLayout(state: ParkState): LayoutSnapshot {
     name: state.name,
     land: state.land,
     zones: state.zones,
+    plots: state.plots,
     objects: state.objects,
     paths: state.paths,
     warnings,

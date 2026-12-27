@@ -44,6 +44,20 @@ export const isFinished = ({ pieces }: Pick<CoasterDesign, 'pieces'>): boolean =
   pieces[0]?.kind === 'station' && pieces.at(-1)?.kind === 'close';
 
 /** Copies the design of a Coaster, so that nothing done to one can change the other. */
-export function designOf({ name, style, theme, price, pieces }: PlacedCoaster): CoasterDesign {
-  return { name, style, theme, price, pieces: pieces.map((piece) => ({ ...piece })) };
+export function designOf({
+  name,
+  style,
+  theme,
+  station,
+  price,
+  pieces,
+}: PlacedCoaster): CoasterDesign {
+  return {
+    name,
+    style,
+    theme,
+    ...(station !== undefined && { station }),
+    price,
+    pieces: pieces.map((piece) => ({ ...piece })),
+  };
 }

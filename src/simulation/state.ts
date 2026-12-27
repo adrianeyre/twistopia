@@ -1,6 +1,8 @@
 import type { PlacedObject } from './building/objects.ts';
 import type { History } from './building/edits.ts';
 import type { Land } from './building/land.ts';
+import { HOME_PLOTS } from './building/plots.ts';
+import type { Plots } from './building/plots.ts';
 import type { Zones } from './building/zones.ts';
 import type { AvatarItems } from './carrying.ts';
 import { ParkLayout } from './building/layout.ts';
@@ -167,6 +169,8 @@ export interface ParkState {
   paths: Record<number, PathTile>;
   land: Land;
   zones: Zones;
+  /** The land that the park owns. */
+  plots: Plots;
   readonly history: History;
   readonly attractions: Record<number, AttractionState>;
   readonly stalls: Record<number, StallState>;
@@ -230,6 +234,7 @@ export function createPark({ mode, seed, name, unlimitedMoney }: NewPark): ParkS
     paths,
     land: {},
     zones: {},
+    plots: HOME_PLOTS,
     history: { undo: [], redo: [] },
     attractions: {},
     stalls: {},

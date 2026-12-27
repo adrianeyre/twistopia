@@ -1,6 +1,7 @@
 import { FIELD_OF_VIEW } from '../explore/ride-camera.ts';
-import { PARK_EDGE } from '../simulation/grid.ts';
 import { landHeight } from '../simulation/building/land.ts';
+import { HOME_BOUNDS } from '../simulation/building/plots.ts';
+import type { Bounds } from '../simulation/building/plots.ts';
 import type { Land } from '../simulation/building/land.ts';
 import type { Vector } from '../simulation/vector.ts';
 
@@ -11,8 +12,6 @@ export const CAMERA_LIMITS = {
   /** Radians above the horizon. */
   lowest: 0.16,
   highest: 1.5,
-  /** Metres from the middle of the park to the point that the camera looks at. */
-  edge: PARK_EDGE,
 } as const;
 
 const TURN_PER_PIXEL = 0.0052;
@@ -41,11 +40,15 @@ const ABOVE_HILLS = 1.5;
 
 const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value));
 
-export function limit({ x, z, yaw, tilt, distance }: BuildCameraState): BuildCameraState {
-  const { nearest, furthest, lowest, highest, edge } = CAMERA_LIMITS;
+/** `bounds` holds the point that the camera looks at. */
+export function limit(
+  { x, z, yaw, tilt, distance }: BuildCameraState,
+  { minX, maxX, minZ, maxZ }: Bounds,
+): BuildCameraState {
+  const { nearest, furthest, lowest, highest } = CAMERA_LIMITS;
   return {
-    x: clamp(x, -edge, edge),
-    z: clamp(z, -edge, edge),
+    x: clamp(x, minX, maxX),
+    z: clamp(z, minZ, maxZ),
     yaw,
     tilt: clamp(tilt, lowest, highest),
     distance: clamp(distance, nearest, furthest),
@@ -59,20 +62,25 @@ export class BuildCamera {
   now: BuildCameraState;
   /** The ground that it circles over. */
   land: Land = {};
+  /** The park's own land, which it stays over. */
+  bounds: Bounds = HOME_BOUNDS;
   /** Height of the point that it looks at. */
   #height = 0;
 
   constructor(start: BuildCameraState) {
-    this.goal = limit(start);
+    this.goal = limit(start, this.bounds);
     this.now = this.goal;
   }
 
   orbit(pixelsRight: number, pixelsDown: number): void {
-    this.goal = limit({
-      ...this.goal,
-      yaw: this.goal.yaw - pixelsRight * TURN_PER_PIXEL,
-      tilt: this.goal.tilt + pixelsDown * TURN_PER_PIXEL,
-    });
+    this.goal = limit(
+      {
+        ...this.goal,
+        yaw: this.goal.yaw - pixelsRight * TURN_PER_PIXEL,
+        tilt: this.goal.tilt + pixelsDown * TURN_PER_PIXEL,
+      },
+      this.bounds,
+    );
   }
 
   /** Slides the ground with the mouse. `screenHeight` is in pixels. */
@@ -88,28 +96,34 @@ export class BuildCamera {
   /** Moves by metres to the camera's right, and forwards. */
   slide(right: number, forward: number): void {
     const { x, z, yaw } = this.goal;
-    this.goal = limit({
-      ...this.goal,
-      x: x + right * Math.cos(yaw) - forward * Math.sin(yaw),
-      z: z - right * Math.sin(yaw) - forward * Math.cos(yaw),
-    });
+    this.goal = limit(
+      {
+        ...this.goal,
+        x: x + right * Math.cos(yaw) - forward * Math.sin(yaw),
+        z: z - right * Math.sin(yaw) - forward * Math.cos(yaw),
+      },
+      this.bounds,
+    );
   }
 
   zoom(notches: number): void {
-    this.goal = limit({
-      ...this.goal,
-      distance: this.goal.distance * Math.exp(notches * ZOOM_PER_NOTCH),
-    });
+    this.goal = limit(
+      {
+        ...this.goal,
+        distance: this.goal.distance * Math.exp(notches * ZOOM_PER_NOTCH),
+      },
+      this.bounds,
+    );
   }
 
   /** Follows two fingers, so that the ground stays under them. */
   pinch(spread: number, twist: number): void {
     const { yaw, distance } = this.goal;
-    this.goal = limit({ ...this.goal, yaw: yaw + twist, distance: distance / spread });
+    this.goal = limit({ ...this.goal, yaw: yaw + twist, distance: distance / spread }, this.bounds);
   }
 
   lookAt(x: number, z: number, distance = this.goal.distance): void {
-    this.goal = limit({ ...this.goal, x, z, distance });
+    this.goal = limit({ ...this.goal, x, z, distance }, this.bounds);
   }
 
   /** Follows the goal. `isInstant` is for Players who asked for less motion. */

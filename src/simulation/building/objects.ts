@@ -72,6 +72,8 @@ export interface PlacedCoaster extends Placed, Trading, Inspected {
   readonly style: CoasterStyleName;
   /** The Blueprint that its train, station and track look like, however its track is changed. */
   readonly theme: string;
+  /** The Blueprint that its station comes from, where the Player chose another one. */
+  readonly station?: string;
   /** The Coaster's own copy. Changing it never changes a Blueprint. */
   readonly pieces: readonly TrackPiece[];
   /** The result of the last test run, or null if the track has changed since. */
@@ -79,7 +81,10 @@ export interface PlacedCoaster extends Placed, Trading, Inspected {
 }
 
 /** Everything about a Coaster that lets it be built again somewhere else. */
-export type CoasterDesign = Pick<PlacedCoaster, 'name' | 'style' | 'theme' | 'price' | 'pieces'>;
+export type CoasterDesign = Pick<
+  PlacedCoaster,
+  'name' | 'style' | 'theme' | 'station' | 'price' | 'pieces'
+>;
 
 /** Objects are replaced when they change, never altered, so a copy of one can be kept for undo. */
 export type PlacedObject =
@@ -111,6 +116,12 @@ export const nameOf = (object: PlacedObject): string =>
 
 export const coasterThemeOf = ({ theme }: Pick<PlacedCoaster, 'theme'>): CoasterTheme =>
   blueprint(theme).theme;
+
+/** The name of the model for a Coaster's station. */
+export const stationModelOf = ({
+  theme,
+  station = theme,
+}: Pick<PlacedCoaster, 'theme' | 'station'>): string => blueprint(station).theme.station;
 
 const layouts = new WeakMap<PlacedCoaster, TrackLayout>();
 /** The Coaster's track in the park. Worked out once for each version of the Coaster. */
@@ -289,12 +300,14 @@ export function createObject(id: number, item: Buildable, spot: Spot): PlacedObj
       const { name, style, price, pieces } = design;
       // A supplied Blueprint has a theme of its own, which other designs refer to by its ID.
       const theme = item.kind === 'blueprint' ? item.definition : item.design.theme;
+      const station = item.kind === 'blueprint' ? undefined : item.design.station;
       return {
         ...place,
         kind: 'coaster',
         name,
         style,
         theme,
+        ...(station !== undefined && { station }),
         pieces: pieces.map((piece) => ({ ...piece })),
         open: false,
         price,

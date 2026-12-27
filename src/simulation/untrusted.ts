@@ -9,6 +9,8 @@ import {
   STALLS,
   THEMES,
 } from './content/catalogue.ts';
+import { suitsStyle } from './coaster/stations.ts';
+import { HOME_PLOTS } from './building/plots.ts';
 import { parkSchema } from './save-schema.ts';
 import { takeLayout, takeSnapshot } from './snapshot.ts';
 import { AVATAR } from './state.ts';
@@ -38,7 +40,9 @@ const TRIAL_SECONDS = 3;
 
 const isKnown = (object: PlacedObject): boolean =>
   object.kind === 'coaster'
-    ? KNOWN.blueprint.has(object.theme) && object.pieces[0]?.kind === 'station'
+    ? KNOWN.blueprint.has(object.theme) &&
+      (object.station === undefined || suitsStyle(object.station, object.style)) &&
+      object.pieces[0]?.kind === 'station'
     : KNOWN[object.kind].has(object.definition);
 
 const isRising = (numbers: readonly number[]): boolean =>
@@ -95,6 +99,8 @@ function partsFit(state: ParkState): boolean {
     products.every((product) => KNOWN.stall.has(product)) &&
     zones.every((theme) => KNOWN.theme.has(theme)) &&
     isRising(objects.map(({ id }) => id)) &&
+    isRising(state.plots) &&
+    HOME_PLOTS.every((plot) => state.plots.includes(plot)) &&
     objects.every(({ id }) => id > 0 && id < state.nextId) &&
     isRising(visitors.map(({ id }) => id)) &&
     visitors.every(({ id }) => id > 0 && id < state.nextVisitor) &&
