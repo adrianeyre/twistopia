@@ -140,9 +140,9 @@ const MENUS = {
     ...styles.map(([style, { name, pennies }]): Entry => ({
       tool: { kind: 'place', item: { kind: 'new-coaster', style } },
       group: 'Build your own',
-      name: `New ${name}`,
+      name,
       description: 'Choose a start building, then add track, turns and loops.',
-      price: `from ${formatMoney(pennies.train + pennies.station + pennies.perMetre * 18)}`,
+      price: `${formatMoney(pennies.train + pennies.station + pennies.perMetre * 18)}+`,
       colour: '#c99a5b',
     })),
     ...useBlueprints.getState().saved.map(savedEntry),

@@ -37,7 +37,7 @@ test('the Player buys land and builds on it', async ({ page }) => {
 test('the Player chooses the start building of a new Coaster', async ({ page }) => {
   await startPark(page, 'Stations', '/?measure');
   await button(page, 'Coasters').click();
-  await page.getByRole('button', { name: /^New Wooden Coaster/ }).click();
+  await page.getByRole('button', { name: /^Wooden Coaster/ }).click();
   await buildAt(page, { x: 24, z: 44 });
   const editor = page.getByRole('region', { name: /^Track of/ });
   await editor.getByRole('button', { name: 'Castle wall' }).click();

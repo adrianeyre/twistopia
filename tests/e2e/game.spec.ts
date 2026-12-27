@@ -85,7 +85,7 @@ test('builds a complete Coaster, piece by piece, and passes its test run', async
   test.setTimeout(180_000);
   await startPark(page);
   await button(page, 'Coasters').click();
-  await button(page, /^New Wooden Coaster/).click();
+  await button(page, /^Wooden Coaster/).click();
   await buildAt(page, { x: 12, z: 54 });
   const editor = page.getByRole('region', { name: /^Track of/ });
   await expect(editor).toBeVisible();
