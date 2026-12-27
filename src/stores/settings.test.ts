@@ -39,6 +39,8 @@ describe('stored settings', () => {
   it('are read back as they were', () => {
     const choices = {
       ...DEFAULT_CHOICES,
+      appearance: 'dark',
+      accent: 'purple',
       graphics: 'high',
       musicVolume: 0,
       stickDeadZone: 0.3,
@@ -50,6 +52,8 @@ describe('stored settings', () => {
 
   it('are ignored where they make no sense', () => {
     const odd = {
+      appearance: 'sepia',
+      accent: 'beige',
       graphics: 'best',
       masterVolume: 7,
       musicVolume: '1',

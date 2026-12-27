@@ -5,6 +5,7 @@ The menus, panels and pages of Twistopia are built to meet the [Web Content Acce
 ## What the game does
 
 - Everything can be played with the keyboard alone, and every key can be changed. A gamepad works everywhere but in building.
+- The menus have a light and a dark mode, and follow the device until you choose one in the settings. Each of the six theme colours meets the same standard for contrast in both.
 - Text can be made twice as large in the settings, and the browser's own zoom works up to 400%.
 - Camera shake and movement can be turned down. The game starts with what your device asks for.
 - Important sounds have subtitles, and the park can be paused at any time.

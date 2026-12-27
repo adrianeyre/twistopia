@@ -10,8 +10,18 @@ export type Graphics = (typeof GRAPHICS)[number];
 export const TEXT_SIZES = [100, 125, 150, 200] as const;
 export type TextSize = (typeof TEXT_SIZES)[number];
 
+/** `system` follows the device, and changes with it. */
+export const APPEARANCES = ['system', 'light', 'dark'] as const;
+export type Appearance = (typeof APPEARANCES)[number];
+
+/** The colours that buttons and highlights can have. `styles.css` gives each one its shades. */
+export const ACCENTS = ['teal', 'blue', 'purple', 'pink', 'orange', 'green'] as const;
+export type Accent = (typeof ACCENTS)[number];
+
 /** What the Player can choose. `undefined` means that there is no choice yet. */
 export interface Choices {
+  readonly appearance: Appearance;
+  readonly accent: Accent;
   readonly reducedShake: boolean | undefined;
   readonly reducedMotion: boolean | undefined;
   readonly textSize: TextSize;
@@ -43,6 +53,8 @@ interface SettingsState extends Choices {
 }
 
 export const DEFAULT_CHOICES: Choices = {
+  appearance: 'system',
+  accent: 'teal',
   reducedShake: undefined,
   reducedMotion: undefined,
   textSize: 100,
@@ -78,6 +90,8 @@ export function readChoices(stored: unknown): Choices {
   const entries = (name: 'keys' | 'buttons') =>
     Object.entries(isObject(from[name]) ? from[name] : {});
   return {
+    appearance: APPEARANCES.find((each) => each === from.appearance) ?? DEFAULT_CHOICES.appearance,
+    accent: ACCENTS.find((each) => each === from.accent) ?? DEFAULT_CHOICES.accent,
     reducedShake: flag('reducedShake', undefined),
     reducedMotion: flag('reducedMotion', undefined),
     textSize: TEXT_SIZES.find((each) => each === from.textSize) ?? DEFAULT_CHOICES.textSize,
@@ -149,6 +163,25 @@ export function followDeviceMotion(): () => void {
   update();
   query.addEventListener('change', update);
   return () => query.removeEventListener('change', update);
+}
+
+/** Keeps the colours of the page in step with the settings. Returns a function that stops. */
+export function followAppearance(): () => void {
+  const query = window.matchMedia('(prefers-color-scheme: dark)');
+  const update = () => {
+    const { appearance, accent } = useSettings.getState();
+    const isDark = appearance === 'system' ? query.matches : appearance === 'dark';
+    const { dataset } = document.documentElement;
+    dataset['theme'] = isDark ? 'dark' : 'light';
+    dataset['accent'] = accent;
+  };
+  update();
+  query.addEventListener('change', update);
+  const stop = useSettings.subscribe(update);
+  return () => {
+    query.removeEventListener('change', update);
+    stop();
+  };
 }
 
 /** Keeps the size of all text in step with the setting. Returns a function that stops. */

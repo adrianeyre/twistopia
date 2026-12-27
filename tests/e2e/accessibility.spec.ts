@@ -117,6 +117,38 @@ test('the title screen and its dialogs', async ({ page }) => {
   }
 });
 
+test('the light and dark modes, with each theme colour', async ({ page }) => {
+  test.setTimeout(240_000);
+  const look = () => page.evaluate(() => ({ ...document.documentElement.dataset }));
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await seedPark(page, await busyPark());
+  expect(await look()).toMatchObject({ theme: 'dark', accent: 'teal' });
+  await page.emulateMedia({ colorScheme: 'light' });
+  await expect.poll(look).toMatchObject({ theme: 'light' });
+  for (const mode of ['Light', 'Dark']) {
+    await button(page, 'Settings').click();
+    await button(page, mode).click();
+    for (const colour of ['Teal', 'Blue', 'Purple', 'Pink', 'Orange', 'Green']) {
+      await button(page, colour).click();
+      await checkRules(page, `settings: ${mode}, ${colour}`);
+    }
+    await page.keyboard.press('Escape');
+    await checkRules(page, `title: ${mode}`);
+  }
+  // The choice is kept, and the menus of the game follow it too.
+  await page.reload();
+  expect(await look()).toMatchObject({ theme: 'dark', accent: 'green' });
+  await continuePark(page);
+  await checkRules(page, 'build view: Dark');
+  for (const name of ['Rides', 'Money', 'Staff', 'Visitors']) {
+    const opener = button(page, name);
+    if ((await opener.count()) === 0) continue;
+    await opener.click();
+    await checkRules(page, `${name}: Dark`);
+    await page.keyboard.press('Escape');
+  }
+});
+
 test('each item in the footer opens a dialog, and the footer is only on the title screen', async ({
   page,
 }) => {

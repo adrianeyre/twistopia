@@ -3,6 +3,8 @@ import { useGame } from '../stores/game.ts';
 import { useGuide } from '../stores/guide.ts';
 import { GRAPHICS_PLANS, graphicsOf } from '../stores/graphics.ts';
 import {
+  ACCENTS,
+  APPEARANCES,
   GRAPHICS,
   TEXT_SIZES,
   isMotionReduced,
@@ -37,6 +39,7 @@ export function SettingsDialog({ session, onClose }: SettingsDialogProps) {
 
   return (
     <Modal title="Settings" onClose={onClose}>
+      <AppearanceSettings />
       <fieldset>
         <legend>Comfort</legend>
         <Option
@@ -137,6 +140,50 @@ export function SettingsDialog({ session, onClose }: SettingsDialogProps) {
         Done
       </button>
     </Modal>
+  );
+}
+
+const APPEARANCE_NAMES = { system: 'System', light: 'Light', dark: 'Dark' } as const;
+const ACCENT_NAMES = {
+  teal: 'Teal',
+  blue: 'Blue',
+  purple: 'Purple',
+  pink: 'Pink',
+  orange: 'Orange',
+  green: 'Green',
+} as const;
+
+function AppearanceSettings() {
+  const { appearance, accent, change } = useSettings();
+  return (
+    <fieldset>
+      <legend>Appearance</legend>
+      <Choice label="Mode">
+        {APPEARANCES.map((each) => (
+          <button
+            key={each}
+            type="button"
+            aria-pressed={appearance === each}
+            onClick={() => change({ appearance: each })}
+          >
+            {APPEARANCE_NAMES[each]}
+          </button>
+        ))}
+      </Choice>
+      <p className="help">System follows your device. The park keeps its own day and night.</p>
+      <Choice label="Theme colour">
+        {ACCENTS.map((each) => (
+          <button
+            key={each}
+            type="button"
+            aria-pressed={accent === each}
+            onClick={() => change({ accent: each })}
+          >
+            <span className="swatch" data-accent={each} aria-hidden="true" /> {ACCENT_NAMES[each]}
+          </button>
+        ))}
+      </Choice>
+    </fieldset>
   );
 }
 

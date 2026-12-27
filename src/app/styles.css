@@ -1,12 +1,83 @@
 :root {
+  color-scheme: light;
   --ink: #14263a;
   --panel: rgb(255 253 247 / 94%);
   --solid-panel: #fffdf7;
+  /* Fields, keys, and buttons under the pointer. */
+  --raised: #fff;
   --edge: #7b8794;
-  --accent: #14586b;
+  --line: #d5d0c2;
+  --muted: #46535f;
+  --muted-more: #5c6875;
+  --idle: #e4e1d6;
+  --trough: #d9d4c5;
+  --good: #1c6b3a;
+  --bad: #a01713;
+  --caution: #ffeccb;
+  --caution-edge: #b35a00;
+  --focus: #0b57d0;
+  --focus-ring: #fff;
+  --sky: #a9d3ee;
+  --sunset: linear-gradient(#4f86b8, #a9d3ee 45%, #ffe2b0 85%);
+  --on-accent: #fff;
   font-family: ui-rounded, 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
   color: var(--ink);
   line-height: 1.45;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ink: #e9eff6;
+  --panel: rgb(21 31 44 / 94%);
+  --solid-panel: #151f2c;
+  --raised: #26364a;
+  --edge: #8493a4;
+  --line: #34445a;
+  --muted: #b4c0cd;
+  --muted-more: #97a5b4;
+  --idle: #26313f;
+  --trough: #3a4a5e;
+  --good: #6fcf97;
+  --bad: #ff9c92;
+  --caution: #4a3411;
+  --caution-edge: #e0a045;
+  --focus: #8dbaff;
+  --focus-ring: #0a1119;
+  --sky: #101b2b;
+  --sunset: linear-gradient(#0b1424, #1d3350 50%, #5a4560 88%);
+  --on-accent: #0a1119;
+}
+
+/* The theme colours. Words on each one have a contrast of at least 4.5 to 1 in both modes. */
+:root,
+[data-accent='teal'] {
+  --accent: light-dark(#14586b, #6cc7dd);
+  --accent-deep: light-dark(#0f4757, #92d8e9);
+}
+
+[data-accent='blue'] {
+  --accent: light-dark(#1f4fa8, #8fb6ff);
+  --accent-deep: light-dark(#183f88, #b0cbff);
+}
+
+[data-accent='purple'] {
+  --accent: light-dark(#6237a0, #c3a3f5);
+  --accent-deep: light-dark(#4e2b82, #d6c0f9);
+}
+
+[data-accent='pink'] {
+  --accent: light-dark(#a3265f, #f59ac2);
+  --accent-deep: light-dark(#841d4c, #f9b9d5);
+}
+
+[data-accent='orange'] {
+  --accent: light-dark(#97420c, #f7ab74);
+  --accent-deep: light-dark(#7a3408, #fac49d);
+}
+
+[data-accent='green'] {
+  --accent: light-dark(#2b6424, #8fd085);
+  --accent-deep: light-dark(#21501b, #aedda6);
 }
 
 * {
@@ -15,7 +86,7 @@
 
 body {
   margin: 0;
-  background: #a9d3ee;
+  background: var(--sky);
 }
 
 .view {
@@ -132,7 +203,7 @@ body {
 
 .debt,
 .refusal {
-  color: #a01713;
+  color: var(--bad);
 }
 
 .sign {
@@ -225,9 +296,9 @@ dialog h3 {
 
 .warning {
   padding: 0.45rem 0.6rem;
-  border: 1px solid #b35a00;
+  border: 1px solid var(--caution-edge);
   border-radius: 0.4rem;
-  background: #ffeccb;
+  background: var(--caution);
 }
 
 p.warning {
@@ -237,7 +308,7 @@ p.warning {
 .debt-warning {
   align-self: center;
   max-width: 60ch;
-  border-color: #a01713;
+  border-color: var(--bad);
 }
 
 .weather {
@@ -274,7 +345,7 @@ p.warning {
   width: 100%;
   height: 0.8rem;
   border-radius: 0.4rem;
-  background: #d9d4c5;
+  background: var(--trough);
   appearance: none;
 }
 
@@ -282,7 +353,7 @@ p.warning {
   height: 0.8rem;
   border: none;
   border-radius: 0.4rem;
-  background: #d9d4c5;
+  background: var(--trough);
 }
 
 .meter meter::-webkit-meter-optimum-value {
@@ -296,11 +367,11 @@ p.warning {
 }
 
 .meter.bad meter::-webkit-meter-optimum-value {
-  background: #a01713;
+  background: var(--bad);
 }
 
 .meter.bad meter::-moz-meter-bar {
-  background: #a01713;
+  background: var(--bad);
 }
 
 .thoughts,
@@ -322,7 +393,7 @@ p.warning {
   align-items: center;
   justify-content: space-between;
   padding: 0.35rem 0;
-  border-top: 1px solid #d5d0c2;
+  border-top: 1px solid var(--line);
 }
 
 .rows li button {
@@ -571,6 +642,17 @@ dialog .track-picture {
   white-space: nowrap;
 }
 
+.swatch {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  border: 2px solid var(--panel);
+  border-radius: 50%;
+  outline: 1px solid var(--edge);
+  background: var(--accent);
+  vertical-align: -0.1em;
+}
+
 .segments output {
   min-width: 4.2rem;
   text-align: center;
@@ -585,11 +667,11 @@ dialog .track-picture {
 .notice {
   margin: 0;
   max-width: 60ch;
-  border: 2px solid #1c6b3a;
+  border: 2px solid var(--good);
 }
 
 .notice.problem {
-  border-color: #a01713;
+  border-color: var(--bad);
 }
 
 .bottom-bar {
@@ -654,7 +736,7 @@ dialog .track-picture {
   inset: 0;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(#4f86b8, #a9d3ee 45%, #ffe2b0 85%);
+  background: var(--sunset);
 }
 
 /* This scrolls and the footer does not, so the footer never covers what has the focus. */
@@ -781,7 +863,7 @@ dialog .track-picture {
   justify-content: space-between;
   gap: 0.5rem;
   padding: 0.5rem 0;
-  border-top: 1px solid #d5d0c2;
+  border-top: 1px solid var(--line);
 }
 
 .parks li > div:first-child {
@@ -793,7 +875,7 @@ input:not([type='checkbox'], [type='radio'], [type='range']) {
   padding: 0.45rem 0.6rem;
   border: 1px solid var(--edge);
   border-radius: 0.5rem;
-  background: #fff;
+  background: var(--raised);
   color: var(--ink);
   font: inherit;
 }
@@ -843,7 +925,7 @@ tfoot th {
 
 .section {
   padding-top: 0.8rem;
-  color: #46535f;
+  color: var(--muted);
 }
 
 details {
@@ -886,7 +968,7 @@ kbd {
   border: 1px solid var(--edge);
   border-bottom-width: 2px;
   border-radius: 0.3em;
-  background: #fff;
+  background: var(--raised);
   color: var(--ink);
   font: inherit;
   font-size: 0.85em;
@@ -905,33 +987,33 @@ button {
 }
 
 button:hover:not(:disabled) {
-  background: #fff;
+  background: var(--raised);
 }
 
 button.primary {
   border-color: var(--accent);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 button.primary:hover:not(:disabled) {
-  background: #0f4757;
+  background: var(--accent-deep);
 }
 
 button[aria-pressed='true'],
 button[aria-expanded='true'] {
   border-color: var(--accent);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 button[aria-pressed='true']:hover:not(:disabled),
 button[aria-expanded='true']:hover:not(:disabled) {
-  background: #0f4757;
+  background: var(--accent-deep);
 }
 
 .choice[aria-pressed='true'] .help {
-  color: #fff;
+  color: var(--on-accent);
 }
 
 button.quiet {
@@ -940,8 +1022,8 @@ button.quiet {
 }
 
 button.danger {
-  border-color: #a01713;
-  color: #a01713;
+  border-color: var(--bad);
+  color: var(--bad);
 }
 
 button.small {
@@ -955,20 +1037,20 @@ button.large {
 }
 
 button:is(:disabled, [aria-disabled='true']) {
-  color: #5c6875;
+  color: var(--muted-more);
   cursor: not-allowed;
 }
 
 button.primary:disabled {
   border-color: var(--edge);
-  background: #e4e1d6;
-  color: #4d5964;
+  background: var(--idle);
+  color: var(--muted);
 }
 
 :focus-visible {
-  outline: 3px solid #0b57d0;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
-  box-shadow: 0 0 0 2px #fff;
+  box-shadow: 0 0 0 2px var(--focus-ring);
 }
 
 dialog {
@@ -976,7 +1058,7 @@ dialog {
   padding: 1.5rem;
   border: none;
   border-radius: 1rem;
-  background: #fffdf7;
+  background: var(--solid-panel);
   color: var(--ink);
 }
 
@@ -1068,7 +1150,7 @@ legend {
 
 .help {
   margin: 0.25rem 0 0;
-  color: #46535f;
+  color: var(--muted);
   font-size: 0.9rem;
 }
 
@@ -1149,9 +1231,9 @@ legend {
 
 /* A gamepad has no pointer, so its focus must be easy to find from a sofa. */
 [data-device='gamepad'] :focus {
-  outline: 4px solid #0b57d0;
+  outline: 4px solid var(--focus);
   outline-offset: 2px;
-  box-shadow: 0 0 0 2px #fff;
+  box-shadow: 0 0 0 2px var(--focus-ring);
 }
 
 .reminder {
@@ -1188,7 +1270,7 @@ legend {
 }
 
 a {
-  color: #0b57d0;
+  color: var(--focus);
 }
 
 .guide {
