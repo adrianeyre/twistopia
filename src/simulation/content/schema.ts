@@ -1,7 +1,7 @@
 import { z } from '../zod.ts';
 
 /**
- * The schema for every JSON definition. It runs in `npm run check`, not in the game, so the game
+ * The schema for every JSON definition. It runs in `pnpm run check`, not in the game, so the game
  * downloads no validation code. The game imports only the types.
  */
 

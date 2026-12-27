@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Magic Show
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `magic-show`: `static`, `hat-rabbit`, `inside`, `inside-curtain-left`, `inside-curtain-right`, `inside-magician`, `inside-wand`, `inside-table`, `inside-rabbit`, `inside-dove`, `inside-dove-left`, `inside-dove-right`, `inside-couch`, `inside-assistant`, `inside-hoop`, `inside-box-head`, `inside-box-feet`, `inside-foot`, `inside-saw`, `inside-drape`, `inside-bunny`, `inside-moon`, `inside-card-red`, `inside-card-black`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=magic-show>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=magic-show>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/magic-show.json).
 

@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Ghost Manor
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `ghost-manor`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-pendulum`, `inside-axe`, `inside-wardrobe-left`, `inside-wardrobe-right`, `inside-spirit`, `inside-book`, `inside-chair`, `inside-candles`, `inside-couple`, `inside-chandelier`, `inside-cook`, `inside-ladle`, `inside-bubble`, `inside-saucepan-lid`, `inside-pumpkin`, `inside-phantom`, `inside-eyes`, `inside-coffin-lid`, `inside-skeleton`, `inside-hand`, `inside-wisp`, `inside-spider`, `inside-spiderling`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=ghost-manor>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=ghost-manor>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/ghost-manor.json).
 

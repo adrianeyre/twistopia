@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # 4D Cinema
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `cinema-4d`: `static`, `inside`, `inside-platform`, `inside-platform-wide`, `inside-shoal-gold`, `inside-shoal-blue`, `inside-jellyfish`, `inside-turtle`, `inside-turtle-flipper-left`, `inside-turtle-flipper-right`, `inside-shark`, `inside-shark-tail`, `inside-shark-jaw`, `inside-ray`, `inside-ray-wing-left`, `inside-ray-wing-right`, `inside-whale`, `inside-whale-tail`, `inside-whale-flipper`, `inside-octopus`, `inside-clam`, `inside-bubbles`, `inside-kelp`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=cinema-4d>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=cinema-4d>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/cinema-4d.json).
 

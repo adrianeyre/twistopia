@@ -2,14 +2,13 @@ dist
 coverage
 test-results
 playwright-report
-package-lock.json
 pnpm-lock.yaml
 .impeccable
 # Hand-formatted documents
 GLOSSARY.md
 docs/architectural-decision-record
 docs/product-requirements-document
-# Written by "npm run saves:record"
+# Written by "pnpm run saves:record"
 src/simulation/save-format.json
 src/simulation/testing/fixtures
 .claude

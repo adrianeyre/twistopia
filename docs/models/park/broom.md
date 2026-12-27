@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Broom
 
@@ -16,6 +16,6 @@ Its parts, which the game can move or show one at a time:
 
 - `broom`: `item`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=broom>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=broom>.
 
 [The park itself](../README.md#the-park-itself) · [All models](../README.md)

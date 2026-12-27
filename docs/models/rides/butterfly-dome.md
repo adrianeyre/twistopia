@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Butterfly Dome
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `butterfly-dome`: `static`, `flyer-blue`, `wing-blue-left`, `wing-blue-right`, `flyer-orange`, `wing-orange-left`, `wing-orange-right`, `flyer-pink`, `wing-pink-left`, `wing-pink-right`, `giant`, `giant-left`, `giant-right`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=butterfly-dome>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=butterfly-dome>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/butterfly-dome.json).
 

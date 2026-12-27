@@ -3,7 +3,7 @@ import { at, build, busyPark, connect, lineOf, passTest, run, send } from './par
 
 /**
  * A park with something of everything under way: Rides, a Coaster, Stalls, staff, a zone, Visitors,
- * and the Avatar in a queue. `npm run saves:record` keeps one for each version of the save format.
+ * and the Avatar in a queue. `pnpm run saves:record` keeps one for each version of the save format.
  */
 export function samplePark(): ParkState {
   const state = busyPark(7);

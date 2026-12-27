@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Penny Farthings
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `penny-farthings`: `static`, `deck`, `mount-0`, `mount-1`, `mount-2`, `mount-3`, `roll-0`, `roll-1`, `pole`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=penny-farthings>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=penny-farthings>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/penny-farthings.json).
 

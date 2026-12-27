@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Vortex Tunnel
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `vortex-tunnel`: `static`, `swirl`, `ring`, `inside`, `inside-drum`, `inside-spiral`, `inside-planet`, `inside-moon`, `inside-alien`, `inside-comet`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=vortex-tunnel>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=vortex-tunnel>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/vortex-tunnel.json).
 

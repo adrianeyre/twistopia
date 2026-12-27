@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Fire Engines
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `fire-engines`: `static`, `car-0`, `tyre`, `steering-wheel`, `beacon`, `bell`, `ladder`, `flame`, `blaze`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=fire-engines>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=fire-engines>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/fire-engines.json).
 

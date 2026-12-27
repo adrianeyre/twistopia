@@ -15,7 +15,7 @@ How the site looks in search results, in a chat and on a home screen.
 
 ## Icons
 
-`npm run icons` draws all of them from one design.
+`pnpm run icons` draws all of them from one design.
 
 | File                                             | Used by                                                                       |
 | ------------------------------------------------ | ----------------------------------------------------------------------------- |

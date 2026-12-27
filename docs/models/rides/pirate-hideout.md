@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Pirate Hideout
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `pirate-hideout`: `static`, `inside`, `flag`, `inside-lantern`, `inside-board`, `inside-parrot`, `inside-hammock`, `inside-rat`, `inside-crocodile`, `inside-crocodile-jaw`, `inside-tentacle`, `inside-chest-lid`, `inside-captain`, `inside-gunner`, `inside-gambler`, `inside-mate`, `inside-wheel`, `inside-ship`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=pirate-hideout>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=pirate-hideout>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/pirate-hideout.json).
 

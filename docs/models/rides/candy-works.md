@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Candy Works
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `candy-works`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-paddle`, `inside-toffee-bubble`, `inside-boiler-bear`, `inside-gauge`, `inside-belt-pops`, `inside-stamp`, `inside-cog`, `inside-packer`, `inside-boat`, `inside-diver`, `inside-swimmer`, `inside-choc-drop`, `inside-handle`, `inside-tumble`, `inside-gumball`, `inside-floss`, `inside-floss-cloud`, `inside-gingerbread`, `inside-shutter`, `inside-baker`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=candy-works>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=candy-works>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/candy-works.json).
 

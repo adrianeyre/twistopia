@@ -56,7 +56,7 @@ export function firstDownload(folder: string): Part[] {
   const files = new Set(['index.html', ...FIRST_FILES.map((file) => builtName(folder, file))]);
   for (const file of files) {
     const path = join(folder, file);
-    if (!existsSync(path)) throw new Error(`${path} is missing. Run npm run build first.`);
+    if (!existsSync(path)) throw new Error(`${path} is missing. Run pnpm run build first.`);
     if (!/\.(html|js)$/.test(file)) continue;
     for (const link of linksIn(readFileSync(path, 'utf8'))) files.add(link);
   }

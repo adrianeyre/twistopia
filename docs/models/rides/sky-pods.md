@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Sky Pods
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `sky-pods`: `static`, `wheel`, `cabin-0`, `cabin-1`, `cabin-2`, `cabin-3`, `gear-0`, `gear-1`, `gear-2`, `gear-3`, `gear-4`, `gear-5`, `gear-6`, `gear-7`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=sky-pods>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=sky-pods>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/sky-pods.json).
 

@@ -4,7 +4,7 @@ import { RATE, toWav } from './sounds/synth.ts';
 
 /**
  * Makes every sound in the game from a recipe, and lists it in the licence register. Run it with
- * `npm run sounds` after a change to a recipe. The same recipe always gives the same file.
+ * `pnpm run sounds` after a change to a recipe. The same recipe always gives the same file.
  */
 
 const FOLDER = 'public/sounds';

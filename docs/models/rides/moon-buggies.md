@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Moon Buggies
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `moon-buggies`: `static`, `earth`, `alien`, `dish`, `wheel`, `steering-wheel`, `car-0`, `car-1`, `car-2`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=moon-buggies>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=moon-buggies>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/moon-buggies.json).
 

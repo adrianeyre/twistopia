@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Space Patrol
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `space-patrol`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-rocket`, `inside-flame`, `inside-controller`, `inside-dish`, `inside-alien`, `inside-rover`, `inside-asteroid`, `inside-asteroid-small`, `inside-ringed`, `inside-comet`, `inside-astronaut`, `inside-satellite`, `inside-spark`, `inside-mothership`, `inside-cow`, `inside-beam`, `inside-pilot`, `inside-ring`, `inside-galaxy`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=space-patrol>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=space-patrol>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/space-patrol.json).
 

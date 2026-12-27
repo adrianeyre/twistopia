@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Visitors
 
@@ -16,6 +16,6 @@ Its parts, which the game can move or show one at a time:
 
 - `person`: `hips`, `chest`, `head`, `upper-arm`, `long-sleeve`, `forearm`, `long-cuff`, `thigh`, `shin`, `bare-thigh`, `bare-shin`, `foot`, `hair-short`, `hair-long`, `hair-tail`, `hair-curly`, `cap`, `glasses`, `skirt`, `backpack`, `mat`, `hard-hat`, `tabard`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=person>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=person>.
 
 [Avatar and Visitors](../README.md#avatar-and-visitors) · [All models](../README.md)

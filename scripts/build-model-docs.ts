@@ -56,7 +56,7 @@ for (const file of listed(DOCS).filter((name) => name.endsWith('.md') && !pages.
 }
 
 if (isCheck && old.length > 0) {
-  console.error('Model pages are out of date. Run npm run docs:models:');
+  console.error('Model pages are out of date. Run pnpm run docs:models:');
   for (const file of old) console.error(`  - ${file}`);
   process.exit(1);
 }

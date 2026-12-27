@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, realpathSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import type { ALLOWED_LICENCES, ASSET_KINDS } from './asset-register.ts';
 
@@ -45,12 +45,16 @@ interface Package {
   readonly dependencies?: Readonly<Record<string, string>>;
 }
 
-/** Finds a library as Node does: beside the one that needs it, or in any folder above. */
-function folderOf(name: string, from: string): string | undefined {
+/**
+ * Finds a library as Node does: beside the one that needs it, or in any folder above. pnpm links to
+ * each library, and keeps what it needs beside the real folder, so this follows the links.
+ */
+function folderOf(name: string, from: string): string {
   for (let folder = from; ; folder = dirname(folder)) {
     const found = join(folder, 'node_modules', name);
-    if (existsSync(join(found, 'package.json'))) return found;
-    if (folder === dirname(folder)) return undefined;
+    if (existsSync(join(found, 'package.json'))) return realpathSync(found);
+    // Every library must be credited, so never leave one out quietly.
+    if (folder === dirname(folder)) throw new Error(`${name} is not installed. Run pnpm install.`);
   }
 }
 
@@ -75,7 +79,6 @@ export function readLibraries(): LibraryCredit[] {
       // Types are left behind when the game is built.
       if (name.startsWith('@types/')) continue;
       const next = folderOf(name, folder);
-      if (!next) continue;
       const library = JSON.parse(readFileSync(join(next, 'package.json'), 'utf8')) as Package;
       const key = `${library.name} ${library.version}`;
       if (found.has(key)) continue;

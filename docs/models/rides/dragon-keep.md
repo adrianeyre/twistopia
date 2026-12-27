@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Dragon Keep
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `dragon-keep`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-armour`, `inside-halberd`, `inside-mouse`, `inside-eggtop`, `inside-hatchling`, `inside-thief`, `inside-tail`, `inside-neck`, `inside-jaw`, `inside-flame`, `inside-wing`, `inside-wing-left`, `inside-king`, `inside-goblet`, `inside-queen`, `inside-jester`, `inside-juggle`, `inside-roast`, `inside-smith`, `inside-hammer`, `inside-sparks`, `inside-whelp`, `inside-squire`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=dragon-keep>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=dragon-keep>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/dragon-keep.json).
 

@@ -7,7 +7,7 @@ import { createServer } from 'vite';
 /**
  * Photographs Rides, Coasters and scenery in the model viewer, four views to a picture, for the
  * visual sign-off (PRD 8.2):
- *   npm run photograph -- teacups silver-comet
+ *   pnpm run photograph teacups silver-comet
  *
  *   --out <folder>    where to save, instead of docs/screenshots
  *   --view <query>    a view of your own, up to four times, such as "camera=30,18,2&at=20&seat=yes"

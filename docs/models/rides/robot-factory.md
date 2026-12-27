@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Robot Factory
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `robot-factory`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-chassis`, `inside-welder`, `inside-forearm`, `inside-press`, `inside-cog`, `inside-painted-red`, `inside-painted-green`, `inside-sprayer`, `inside-giant`, `inside-giant-arm`, `inside-engineer`, `inside-singer`, `inside-singer-arm`, `inside-guitarist`, `inside-drummer`, `inside-beat`, `inside-dancer`, `inside-dog`, `inside-wag`, `inside-ball`, `inside-sweeper`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=robot-factory>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=robot-factory>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/robot-factory.json).
 

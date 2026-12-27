@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Planetarium
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `planetarium`: `static`, `observatory`, `inside`, `inside-projector`, `inside-projector-head`, `inside-stars`, `inside-sunset`, `inside-sun-low`, `inside-picture-0`, `inside-picture-1`, `inside-picture-2`, `inside-picture-3`, `inside-sun`, `inside-planet-0`, `inside-planet-1`, `inside-planet-2`, `inside-planet-3`, `inside-planet-4`, `inside-comet`, `inside-rocket`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=planetarium>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=planetarium>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/planetarium.json).
 

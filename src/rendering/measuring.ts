@@ -2,7 +2,7 @@ import type { Camera, WebGLRenderer } from 'three';
 import type { ParkSession } from '../session/park-session.ts';
 import type { World } from './park/world.ts';
 
-/** What `npm run benchmark`, and tests that use the mouse, read from the page. */
+/** What `pnpm run benchmark`, and tests that use the mouse, read from the page. */
 export interface Measured {
   readonly session: ParkSession;
   readonly world: World;

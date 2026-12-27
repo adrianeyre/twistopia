@@ -6,7 +6,7 @@
 
 Work is done when all of these are true:
 
-- [ ] `npm run check` and `npm run test:e2e` pass on your machine. After a change to a Ride, `npm run test:rides` passes too.
+- [ ] `pnpm run check` and `pnpm run test:e2e` pass on your machine. After a change to a Ride, `pnpm run test:rides` passes too.
 - [ ] The simulation has no unseeded randomness and reads no clock.
 - [ ] Every new asset is in the [licence register](#adding-an-asset).
 - [ ] Code, interface text and documents use the terms in the [glossary](GLOSSARY.md).
@@ -33,11 +33,11 @@ A commit that starts with none of these makes no release. If you squash a pull r
 - **The simulation is repeatable.** It cannot use `Math.random`, `Date` or `performance.now`. Use `src/simulation/random.ts`, and count fixed steps instead of time ([ADR 0003](docs/architectural-decision-record/0003-repeatable-simulation.md)).
 - **Rendering and UI stay apart.** Neither can import the other.
 - **Ride definitions are valid.** Every JSON file in `src/simulation/content` must match its schema, and its model must have the right parts.
-- **Every model has a page.** `npm run docs:models` writes [`docs/models`](docs/models/README.md) and the list in the README. Run it after changing a model or a definition.
+- **Every model has a page.** `pnpm run docs:models` writes [`docs/models`](docs/models/README.md) and the list in the README. Run it after changing a model or a definition.
 - **Models are small enough.** One Ride's models add up to at most 5 MB, with at least three detail levels.
 - **The first download is small.** Everything up to a playable new park adds up to at most 10 MB before compression. A browser test checks that nothing is missing from the sum. If a new park needs another file, add it to `FIRST_FILES` in `scripts/download-size.ts`.
 - **Menus and panels are accessible.** Browser tests check each one against WCAG 2.2 AA, with the Tab key, and with text at twice the size. Add every new screen to `tests/e2e/accessibility.spec.ts`.
-- **Everything in a menu has a picture.** After changing how something looks, take its picture again with [`npm run pictures`](docs/guides/models-and-materials.md#pictures-in-the-menus). A test fails if one is missing.
+- **Everything in a menu has a picture.** After changing how something looks, take its picture again with [`pnpm run pictures`](docs/guides/models-and-materials.md#pictures-in-the-menus). A test fails if one is missing.
 - **Models, pictures and sounds have a hash in their built name.** Use `addressOf` in `src/addresses.ts` to find one, so that a tab that is open [outlives a deployment](docs/guides/releasing.md#tabs-that-are-already-open).
 - **No third-party requests.** The built page's security policy blocks them, and a browser test checks. The policy allows WebAssembly only because unpacking compressed models needs it. Do not add analytics.
 
@@ -48,23 +48,23 @@ Two more rules rely on review:
 
 ## Browser tests
 
-`npm run test:e2e` and `npm run test:rides` run in Chromium, Firefox and WebKit, one after another. Add `-- --project=chromium` for one browser while you work.
+`pnpm run test:e2e` and `pnpm run test:rides` run in Chromium, Firefox and WebKit, one after another. Add `--project=chromium` for one browser while you work.
 
-If Playwright's Firefox stops with "Could not find profile folder" on a Mac, it may not create its own folder there. Give it an empty home folder: `CFFIXED_USER_HOME=$(mktemp -d) npx playwright test --project=firefox`.
+If Playwright's Firefox stops with "Could not find profile folder" on a Mac, it may not create its own folder there. Give it an empty home folder: `CFFIXED_USER_HOME=$(mktemp -d) pnpm exec playwright test --project=firefox`.
 
 ## Changing what a save holds
 
-A saved park, in the browser or in a park file, must open in every later version of the game. `npm run check:saves` fails if the saved form of a park changes without a new version.
+A saved park, in the browser or in a park file, must open in every later version of the game. `pnpm run check:saves` fails if the saved form of a park changes without a new version.
 
 1. **Change `ParkState`**, and `src/simulation/save-schema.ts` to match. The code does not compile until they agree.
 2. **Raise `SAVE_VERSION`** in `src/simulation/save.ts` by one.
 3. **Add one step** to the end of `MIGRATIONS` in `src/simulation/migrate.ts`, from the version before to this one. Write out the values that it adds, instead of asking the rest of the game for them. Never change an older step.
-4. **Run `npm run saves:record`.** It writes down the new format, and keeps a sample park for the tests to open. Commit both. Never change or delete an older sample.
+4. **Run `pnpm run saves:record`.** It writes down the new format, and keeps a sample park for the tests to open. Commit both. Never change or delete an older sample.
 
 Two rules follow from this:
 
 - **A released ID is never reused or removed.** Saved parks refer to every Ride, Stall, Facility, Blueprint, theme, scenario and piece of scenery by its ID. The check fails if one goes. To retire a Ride, hide it from the build menu instead.
-- **After you add a definition, run `npm run saves:record`** to add its ID to the list.
+- **After you add a definition, run `pnpm run saves:record`** to add its ID to the list.
 
 The browser keeps the original of an older save until the upgraded one has been written in full.
 
@@ -100,8 +100,8 @@ An asset is any model, texture, font or sound. The repository is made public wit
    - `changes` lists what you altered, or `None`. CC BY requires this.
    - For commissioned or bought work, add `permission` with a link to the written terms that allow redistribution.
 
-   All sounds so far are `Own work`, made by `npm run sounds` from the recipes in `scripts/sounds`. That command also needs an entry here for each new file. The credits screen reads this register, so nothing else needs to change.
+   All sounds so far are `Own work`, made by `pnpm run sounds` from the recipes in `scripts/sounds`. That command also needs an entry here for each new file. The credits screen reads this register, so nothing else needs to change.
 
-3. Run `npm run check:assets`. It fails if a file has no entry, an entry has no file, or a licence is not allowed.
+3. Run `pnpm run check:assets`. It fails if a file has no entry, an entry has no file, or a licence is not allowed.
 
 To allow another licence, first confirm that it permits redistribution. Then add it to `ALLOWED_LICENCES` in `scripts/asset-register.ts`, and explain why in the pull request.

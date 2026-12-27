@@ -5,9 +5,9 @@ Everything in the game shares one set of materials and one lighting setup, so th
 ## Building models
 
 ```sh
-npm run models                  # builds every model
-npm run models -- gallopers     # builds one
-npm run check:models            # checks sizes, detail levels and moving parts
+pnpm run models            # builds every model
+pnpm run models gallopers  # builds one
+pnpm run check:models      # checks sizes, detail levels and moving parts
 ```
 
 The command writes one compressed glTF file for each model to `public/models/`, which is what the game loads. It has two kinds of source:
@@ -24,7 +24,7 @@ Add every file to the [asset register](../../CONTRIBUTING.md#adding-an-asset).
 - One Ride's models add up to no more than 5 MB. For a Coaster, that is its car and its station.
 - Each moving part is a separate node with the name its engine uses.
 
-`npm run check` fails if any of the last three is broken.
+`pnpm run check` fails if any of the last three is broken.
 
 ## Detail levels
 
@@ -65,8 +65,8 @@ To add an entertainer, add it to `src/simulation/staff/acts.ts`, build its costu
 ## Pictures in the menus
 
 ```sh
-npm run pictures                    # takes every picture, in a few minutes
-npm run pictures -- ride-gallopers  # takes only those whose names start like this
+pnpm run pictures                 # takes every picture, in a few minutes
+pnpm run pictures ride-gallopers  # takes only those whose names start like this
 ```
 
 The build and staff menus show a picture of everything, because loading every model to open a menu would take far too long. The command opens a small studio in a browser, sets each item up there with the game's own models, materials and light, and writes the pictures to `public/pictures/`. A Blueprint that the Player has saved is photographed in the same studio while they play.
@@ -85,4 +85,4 @@ Nothing may flash more than three times a second. Lights fade in and out with th
 
 ## The model viewer
 
-Run `npm run dev`, then open <http://localhost:3240/viewer.html>. It shows any model at each detail level, standing still or moving, by day or at night, and from the seat. A costume is shown on somebody who is wearing it.
+Run `pnpm run dev`, then open <http://localhost:3240/viewer.html>. It shows any model at each detail level, standing still or moving, by day or at night, and from the seat. A costume is shown on somebody who is wearing it.

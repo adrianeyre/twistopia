@@ -45,7 +45,7 @@ export default defineConfig({
   ],
   ...(!LIVE && {
     webServer: {
-      command: 'npm run build && npm run preview',
+      command: 'pnpm run build && pnpm run preview',
       url: SITE,
       // Never test a stale build left running by an earlier session.
       reuseExistingServer: false,

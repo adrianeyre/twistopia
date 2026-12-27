@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Orbiter
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `orbiter`: `static`, `hub`, `arm`, `planet-0`, `planet-1`, `planet-2`, `planet-3`, `planet-4`, `planet-5`, `moon-0`, `moon-1`, `moon-2`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=orbiter>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=orbiter>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/orbiter.json).
 

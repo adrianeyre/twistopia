@@ -12,7 +12,7 @@ import {
 
 /**
  * Builds the models that the game loads. Name some to build only those:
- *   npm run models -- gallopers burger
+ *   pnpm run models gallopers burger
  */
 const CODE = 'scripts/models/sources';
 const FILES = 'assets/source';

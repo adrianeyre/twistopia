@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Ice Cream Parlour
 
@@ -27,7 +27,7 @@ Its parts, which the game can move or show one at a time:
 
 - `ice-cream-stall`: `static`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=ice-cream-stall>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=ice-cream-stall>.
 
 The numbers come from [its definition](../../../src/simulation/content/stalls/ice-cream-stall.json).
 

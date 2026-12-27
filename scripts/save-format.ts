@@ -16,7 +16,7 @@ export interface SaveFacts extends SaveRecord {
   readonly samples: readonly number[];
 }
 
-const RECORD = 'Then run "npm run saves:record".';
+const RECORD = 'Then run "pnpm run saves:record".';
 
 /** Compares the game with what was recorded for its save version. Returns every problem found. */
 export function findSaveProblems(recorded: SaveRecord, now: SaveFacts): string[] {
@@ -50,7 +50,7 @@ export function findSaveProblems(recorded: SaveRecord, now: SaveFacts): string[]
   for (const [kind, ids] of Object.entries(now.ids)) {
     const added = ids.filter((id) => !recorded.ids[kind]?.includes(id));
     if (added.length > 0) {
-      problems.push(`${kind}: ${added.join(', ')} is new. Run "npm run saves:record".`);
+      problems.push(`${kind}: ${added.join(', ')} is new. Run "pnpm run saves:record".`);
     }
   }
   return problems;

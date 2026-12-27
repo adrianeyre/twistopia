@@ -2,7 +2,7 @@ import { everySubject, pictureName } from '../pictures.ts';
 import { Studio } from '../rendering/studio/studio.ts';
 
 /**
- * A page for `npm run pictures`, which opens it in a browser and asks for one picture at a time.
+ * A page for `pnpm run pictures`, which opens it in a browser and asks for one picture at a time.
  * It is not part of the game that Players get.
  */
 declare global {

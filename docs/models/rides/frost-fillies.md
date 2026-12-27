@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Frost Fillies
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `frost-fillies`: `static`, `deck`, `mount-0`, `mount-1`, `mount-2`, `mount-3`, `pole`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=frost-fillies>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=frost-fillies>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/frost-fillies.json).
 

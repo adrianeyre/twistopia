@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Hat
 
@@ -25,7 +25,7 @@ Its parts, which the game can move or show one at a time:
 
 - `hat`: `item`, `item-2`, `item-3`, `item-4`, `item-5`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=hat>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=hat>.
 
 The numbers come from [its definition](../../../src/simulation/content/stalls/hat-stall.json).
 

@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Tower Swings
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `tower-swings`: `static`, `ring`, `lift`, `chair-0`, `chair-1`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=tower-swings>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=tower-swings>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/tower-swings.json).
 

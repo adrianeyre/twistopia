@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Quad Trek
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `quad-trek`: `static`, `pump-wheel`, `eagle`, `handlebars`, `tyre`, `car-0`, `car-1`, `car-2`, `car-3`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=quad-trek>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=quad-trek>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/quad-trek.json).
 

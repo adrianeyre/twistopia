@@ -10,7 +10,7 @@ import type {
 
 /**
  * Every definition in the game. Files are found by looking in the folders, so adding one needs no
- * change here. `npm run check` tests each file against the schema.
+ * change here. `pnpm run check` tests each file against the schema.
  */
 const load = <T>(files: Record<string, unknown>): readonly T[] =>
   Object.keys(files)

@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Monorail
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `monorail`: `static`, `nose`, `middle`, `tail`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=monorail>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=monorail>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/monorail.json).
 

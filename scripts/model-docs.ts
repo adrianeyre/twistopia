@@ -18,7 +18,7 @@ import type { ModelFacts } from './model-rules.ts';
 /**
  * Writes one Markdown page for everything that has a 3D model, and the lists that lead to them.
  * The facts come from the definitions and from the models themselves, so the pages cannot fall out
- * of step with the game: `npm run check:docs` fails if they do.
+ * of step with the game: `pnpm run check:docs` fails if they do.
  */
 
 export const DOCS = 'docs/models';
@@ -375,7 +375,7 @@ function entriesOf({ definitions, pictures }: Sources): Entry[] {
   ];
 }
 
-const HEAD = '<!-- Written by "npm run docs:models". Do not edit it by hand. -->';
+const HEAD = '<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->';
 const count = (number: number) => number.toLocaleString('en-GB');
 
 function pageOf(entry: Entry, models: ReadonlyMap<string, ModelFacts>): string {
@@ -422,7 +422,7 @@ function pageOf(entry: Entry, models: ReadonlyMap<string, ModelFacts>): string {
     '',
     ...parts,
     '',
-    `To look at it from every side, run \`npm run dev\` and open <http://localhost:3240/viewer.html?model=${first?.model ?? ''}>.`,
+    `To look at it from every side, run \`pnpm run dev\` and open <http://localhost:3240/viewer.html?model=${first?.model ?? ''}>.`,
     ...(definition ? ['', `The numbers come from [its definition](${up}${definition}).`] : []),
     ...(more.length > 0
       ? [

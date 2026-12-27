@@ -5,8 +5,8 @@ import type { Browser, Page } from '@playwright/test';
 import { createServer } from 'vite';
 
 /**
- * Takes the pictures that the documents need and the menus do not have: `npm run docs:pictures`.
- * Name some to take only those: `npm run docs:pictures -- title-screen burger`.
+ * Takes the pictures that the documents need and the menus do not have: `pnpm run docs:pictures`.
+ * Name some to take only those: `pnpm run docs:pictures title-screen burger`.
  */
 const OUT = 'docs/screenshots';
 const SITE = 'http://localhost:3244';

@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Siege Catapult
 
@@ -24,7 +24,7 @@ Its parts, which the game can move or show one at a time:
 
 - `siege-catapult`: `static`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=siege-catapult>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=siege-catapult>.
 
 The numbers come from [its definition](../../../src/simulation/content/scenery/siege-catapult.json).
 

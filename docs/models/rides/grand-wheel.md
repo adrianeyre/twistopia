@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Grand Wheel
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `grand-wheel`: `static`, `wheel`, `cabin-0`, `cabin-1`, `cabin-2`, `cabin-3`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=grand-wheel>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=grand-wheel>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/grand-wheel.json).
 

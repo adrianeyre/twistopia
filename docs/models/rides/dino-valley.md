@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Dino Valley
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `dino-valley`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-hatchling`, `inside-mother-neck`, `inside-horned-head`, `inside-horned-jaw`, `inside-calf`, `inside-long-neck`, `inside-tail`, `inside-flyer`, `inside-wing-left`, `inside-wing-right`, `inside-ember`, `inside-smoke`, `inside-runner`, `inside-tyrant`, `inside-tyrant-jaw`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=dino-valley>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=dino-valley>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/dino-valley.json).
 

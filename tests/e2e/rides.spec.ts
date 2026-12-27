@@ -4,8 +4,8 @@ import { prepareSubjects, seedPark } from './parks.ts';
 
 /**
  * Places every Ride and Blueprint in the game from the build menu, then rides it as the Avatar.
- * New definitions are found by themselves, so there is nothing to add here. `npm run test:rides`
- * runs this, and `RIDE="Grand Wheel"` before it tries only that one. `npm run check` has a faster version that needs no browser.
+ * New definitions are found by themselves, so there is nothing to add here. `pnpm run test:rides`
+ * runs this, and `RIDE="Grand Wheel"` before it tries only that one. `pnpm run check` has a faster version that needs no browser.
  */
 test('every Ride can be placed, opened and ridden @rides', async ({ page }) => {
   const only = process.env['RIDE'];

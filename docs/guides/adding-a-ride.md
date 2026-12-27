@@ -41,17 +41,17 @@ Most Rides need a JSON file and a model, but no new code ([ADR 0005](../architec
    | `motion`                            | Settings for the engine                                                                                          |
 
 3. **Make the model** by following the [models guide](models-and-materials.md). Its moving parts must have the names that the engine uses. The part called `static` holds everything that stays still. If the Ride has an `interior`, the part called `inside` holds everything still in there. It is drawn only while the camera is inside, along with any part whose name starts with `inside`.
-4. **Take its picture** for the build menu with `npm run pictures -- ride-sea-horses`, and add the picture to the [asset register](../../CONTRIBUTING.md#adding-an-asset).
+4. **Take its picture** for the build menu with `pnpm run pictures ride-sea-horses`, and add the picture to the [asset register](../../CONTRIBUTING.md#adding-an-asset).
 5. **Check it.**
 
    ```sh
-   npm run check         # finds mistakes in the definition or model, and rides it without a browser
-   npm run test:rides    # places and rides it in a real browser
+   pnpm run check       # finds mistakes in the definition or model, and rides it without a browser
+   pnpm run test:rides  # places and rides it in a real browser
    ```
 
    Both find the new Ride by themselves.
 
-6. **Look at it** with `npm run dev`, at <http://localhost:3240/viewer.html?model=sea-horses>. Then place it in a park and ride it. The owner signs off every Ride against the checklist in section 8.2 of the [PRD](../product-requirements-document/twistopia-prd.md).
+6. **Look at it** with `pnpm run dev`, at <http://localhost:3240/viewer.html?model=sea-horses>. Then place it in a park and ride it. The owner signs off every Ride against the checklist in section 8.2 of the [PRD](../product-requirements-document/twistopia-prd.md).
 
 The Ride appears in the build menu and the research tree by itself. A test fails if nothing in the tree ever unlocks it.
 

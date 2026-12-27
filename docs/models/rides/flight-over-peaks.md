@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Flight Over Peaks
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `flight-over-peaks`: `static`, `propeller`, `inside`, `inside-platform`, `inside-world`, `inside-sun`, `inside-cloud`, `inside-balloon-red`, `inside-balloon-blue`, `inside-eagle`, `inside-eagle-wing-left`, `inside-eagle-wing-right`, `inside-goose`, `inside-goose-wing-left`, `inside-goose-wing-right`, `inside-plane`, `inside-propeller`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=flight-over-peaks>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=flight-over-peaks>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/flight-over-peaks.json).
 

@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Hanging Hydra
 
@@ -34,7 +34,7 @@ Its parts, which the game can move or show one at a time:
 - `hanging-hydra-station`: `static`
 - `hanging-hydra-serpent`: `static`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=hanging-hydra-car>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=hanging-hydra-car>.
 
 The numbers come from [its definition](../../../src/simulation/content/blueprints/hanging-hydra.json).
 

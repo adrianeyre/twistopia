@@ -3,7 +3,7 @@ import { BLUEPRINTS, RIDES, addRideForTest, rideDefinition } from '../content/ca
 import type { RideDefinition } from '../content/schema.ts';
 import { placeAndRide, rideSubject, subjects } from './place-and-ride.ts';
 
-/** `npm run test:rides` does the same in a real browser. */
+/** `pnpm run test:rides` does the same in a real browser. */
 describe('place and ride', () => {
   const all = subjects();
 

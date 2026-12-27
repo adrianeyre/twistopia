@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Bumblebees
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `bumblebees`: `static`, `hub`, `arm`, `car-0`, `car-1`, `wing-left`, `wing-right`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=bumblebees>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=bumblebees>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/bumblebees.json).
 

@@ -17,13 +17,13 @@ The game is static files with no server ([ADR 0001](architectural-decision-recor
 | `src/ui`               | Menus and on-screen text                                                        |
 | `src/stores`           | Interface state and settings                                                    |
 | `src/viewer`           | A page that shows one model at a time, at `/viewer.html`                        |
-| `src/studio`           | A page that `npm run pictures` uses to photograph everything in the menus       |
+| `src/studio`           | A page that `pnpm run pictures` uses to photograph everything in the menus      |
 | `src/app`              | Joins it all together                                                           |
 | `scripts/models`       | The code that builds every 3D model                                             |
-| `public/models`        | The models that the game loads. Built by `npm run models`                       |
-| `public/pictures`      | The pictures in the menus. Taken by `npm run pictures`                          |
+| `public/models`        | The models that the game loads. Built by `pnpm run models`                      |
+| `public/pictures`      | The pictures in the menus. Taken by `pnpm run pictures`                         |
 | `scripts/sounds`       | The code that builds every sound and tune                                       |
-| `public/sounds`        | The sounds that the game loads. Built by `npm run sounds`                       |
+| `public/sounds`        | The sounds that the game loads. Built by `pnpm run sounds`                      |
 | `assets/register.json` | Where every asset came from, and its licence                                    |
 
 ## Built with

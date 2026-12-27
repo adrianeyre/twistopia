@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "description": "A free 3D theme park game that runs in your browser. Design a park from above, then walk around it and ride what you built.",
   "type": "module",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "dev": "vite",
@@ -32,8 +33,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test --grep-invert @rides",
     "test:rides": "playwright test --grep @rides",
-    "benchmark": "npm run build && node scripts/benchmark.ts",
-    "check": "npm run typecheck && npm run lint && npm run format:check && npm run check:assets && npm run check:definitions && npm run check:models && npm run check:docs && npm run check:saves && npm run test && npm run build && npm run check:download"
+    "benchmark": "pnpm run build && node scripts/benchmark.ts",
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm run check:assets && pnpm run check:definitions && pnpm run check:models && pnpm run check:docs && pnpm run check:saves && pnpm run test && pnpm run build && pnpm run check:download"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
@@ -56,6 +57,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.188.0",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@vitejs/plugin-react": "^6.4.0",
     "conventional-changelog-conventionalcommits": "^10.4.3",
     "eslint": "^10.17.0",
@@ -65,7 +67,7 @@
     "prettier": "^3.10.3",
     "semantic-release": "^26.0.3",
     "three-mesh-bvh": "^0.10.1",
-    "typescript": "~6.0.3",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.77.0",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"

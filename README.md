@@ -34,13 +34,13 @@ Version 1.0 is on trial. The [changelog](CHANGELOG.md) lists what is new.
 
 ## Run it yourself
 
-You need [Git](https://git-scm.com) and [Node.js](https://nodejs.org) 22.18 or newer.
+You need [Git](https://git-scm.com), [Node.js](https://nodejs.org) 26.15.1 or newer and [pnpm](https://pnpm.io).
 
 ```sh
 git clone https://github.com/adrianeyre/twistopia.git
 cd twistopia
-npm ci
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 Then open <http://localhost:3240>. For every step, from an empty computer, follow the guide for yours:

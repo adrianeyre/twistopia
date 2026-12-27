@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Mummy's Vault
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `mummys-vault`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-jackal`, `inside-staff`, `inside-scarab`, `inside-king-scarab`, `inside-wing`, `inside-wing-left`, `inside-cobra`, `inside-piper`, `inside-case`, `inside-mummy`, `inside-dancer`, `inside-pharaoh`, `inside-sceptre`, `inside-fan`, `inside-cat`, `inside-cat-tail`, `inside-boulder`, `inside-runner`, `inside-drummer`, `inside-beat`, `inside-sun`, `inside-bird`, `inside-feather`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=mummys-vault>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=mummys-vault>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/mummys-vault.json).
 

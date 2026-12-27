@@ -7,7 +7,7 @@ The game is static files on GitHub Pages, at <https://twistopia.adrianeyre.co.uk
 [semantic-release](https://semantic-release.gitbook.io) reads the commit messages since the last release, and does the rest by itself:
 
 1. Chooses the next version from [the kinds of commit](../../CONTRIBUTING.md#commit-messages).
-2. Adds what changed to `CHANGELOG.md`, and puts the version in `package.json` and `package-lock.json`.
+2. Adds what changed to `CHANGELOG.md`, and puts the version in `package.json`.
 3. Commits those files to `main`, and tags that commit, such as `v1.2.0`.
 4. Makes a [GitHub release](https://github.com/adrianeyre/twistopia/releases) with the same notes.
 
@@ -19,7 +19,7 @@ The settings are in `.releaserc.json`. If you protect `main` with a rule, let Gi
 
 ## What a deployment does
 
-1. Runs `npm run check`, which also builds the site. The browser tests are not part of it, so run them before you merge.
+1. Runs `pnpm run check`, which also builds the site. The browser tests are not part of it, so run them before you merge.
 2. Adds the files of earlier versions, with `scripts/keep-old-files.ts`.
 3. Publishes everything at once.
 
@@ -58,9 +58,9 @@ These run the same tests as usual, but against a site on the web. They build not
 
 ```sh
 export TWISTOPIA_URL=https://twistopia.adrianeyre.co.uk
-npm run test:e2e              # plays the game, and checks accessibility, the first download and third-party requests
-npm run test:rides            # places and rides every Ride, about 50 minutes
-node scripts/benchmark.ts     # compare it with the same command without TWISTOPIA_URL, after npm run build
+pnpm run test:e2e          # plays the game, and checks accessibility, the first download and third-party requests
+pnpm run test:rides        # places and rides every Ride, about 50 minutes
+node scripts/benchmark.ts  # compare it with the same command without TWISTOPIA_URL, after pnpm run build
 ```
 
 Then check that a park outlives a deployment. Save one on the live site, deploy again, and continue it in the same browser.
@@ -74,4 +74,4 @@ git fetch origin '+refs/pull/*/head:refs/remotes/pull/*'
 docker run --rm -v "$PWD:/repo:ro" ghcr.io/gitleaks/gitleaks:latest git /repo --log-opts=--all --redact
 ```
 
-`npm run check:assets` covers the licences of the files that are there now. For files that were deleted, compare `git log --all --diff-filter=D --name-only` with the register.
+`pnpm run check:assets` covers the licences of the files that are there now. For files that were deleted, compare `git log --all --diff-filter=D --name-only` with the register.

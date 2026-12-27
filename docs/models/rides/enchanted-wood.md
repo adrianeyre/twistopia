@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Enchanted Wood
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `enchanted-wood`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-gnome`, `inside-wave`, `inside-gnome-blue`, `inside-spoon`, `inside-gnome-red`, `inside-jaw`, `inside-brow`, `inside-branch`, `inside-squirrel`, `inside-fairy`, `inside-fairy-wing`, `inside-sparkle`, `inside-owl`, `inside-owl-small`, `inside-owl-wing`, `inside-unicorn`, `inside-neck`, `inside-foal`, `inside-butterfly`, `inside-flutter`, `inside-troll`, `inside-goat`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=enchanted-wood>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=enchanted-wood>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/enchanted-wood.json).
 

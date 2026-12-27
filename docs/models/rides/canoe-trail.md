@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Canoe Trail
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `canoe-trail`: `static`, `beaver`, `tail`, `moose-head`, `eagle`, `foam-0`, `foam-1`, `boat-0`, `boat-1`, `boat-2`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=canoe-trail>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=canoe-trail>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/canoe-trail.json).
 

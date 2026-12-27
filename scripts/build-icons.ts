@@ -7,7 +7,7 @@ import { icoOf } from './icons/ico.ts';
 import { sharePage } from './icons/share.ts';
 
 /**
- * Draws every icon and the picture for link previews: `npm run icons`. The artwork is in
+ * Draws every icon and the picture for link previews: `pnpm run icons`. The artwork is in
  * scripts/icons, so that all sizes come from one drawing.
  */
 const OUT = 'public';

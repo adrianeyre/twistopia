@@ -20,7 +20,7 @@ import type { Speed } from './calendar.ts';
  * Everything that a saved park may hold. Park files come from strangers, so each one is checked
  * against this before it is opened. The game loads it only when somebody imports a file.
  *
- * `npm run check` also compares it with `save-format.json`, and fails if the saved form of a park
+ * `pnpm run check` also compares it with `save-format.json`, and fails if the saved form of a park
  * has changed without a new `SAVE_VERSION`.
  */
 

@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Star Voyager
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `star-voyager`: `static`, `ship`, `hatch`, `hatch-back`, `radar`, `inside`, `inside-cabin`, `inside-door`, `inside-door-back`, `inside-hangar-left`, `inside-hangar-right`, `inside-stars-near`, `inside-stars-far`, `inside-asteroid-0`, `inside-asteroid-1`, `inside-asteroid-2`, `inside-ringed-planet`, `inside-green-planet`, `inside-station`, `inside-saucer`, `inside-saucer-arm`, `inside-saucer-lights`, `inside-warp`, `inside-warp-rings`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=star-voyager>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=star-voyager>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/star-voyager.json).
 

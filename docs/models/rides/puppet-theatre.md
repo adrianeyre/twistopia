@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Puppet Theatre
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `puppet-theatre`: `static`, `inside`, `inside-curtain-left`, `inside-curtain-right`, `inside-princess`, `inside-princess-arm`, `inside-knight`, `inside-knight-arm`, `inside-dragon`, `inside-dragon-jaw`, `inside-dragon-wing-left`, `inside-dragon-wing-right`, `inside-crown`, `inside-sun`, `inside-moon`, `inside-cloud`, `inside-bird`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=puppet-theatre>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=puppet-theatre>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/puppet-theatre.json).
 

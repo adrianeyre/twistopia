@@ -6,7 +6,7 @@ import { createServer } from 'vite';
 /**
  * Photographs everything in the menus, with the models as they are now. Name some to take only
  * those again, by the start of their names:
- *   npm run pictures -- ride-gallopers staff
+ *   pnpm run pictures ride-gallopers staff
  */
 const OUT = 'public/pictures';
 

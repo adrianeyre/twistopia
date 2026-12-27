@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Clock Pendulum
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `clock-pendulum`: `static`, `swing`, `cradle`, `hands`, `cog-0`, `cog-1`, `cog-2`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=clock-pendulum>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=clock-pendulum>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/clock-pendulum.json).
 

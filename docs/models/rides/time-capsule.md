@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Time Capsule
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `time-capsule`: `static`, `hour-hand`, `minute-hand`, `gear-large`, `gear-small`, `hourglass`, `inside`, `inside-platform`, `inside-professor`, `inside-machine`, `inside-ring-a`, `inside-ring-b`, `inside-core`, `inside-lever`, `inside-pendulum`, `inside-longneck`, `inside-rex`, `inside-rex-jaw`, `inside-hatchling`, `inside-pterosaur`, `inside-ember`, `inside-vortex`, `inside-clock`, `inside-hand`, `inside-robot`, `inside-robot-arm`, `inside-flyer-red`, `inside-flyer-blue`, `inside-hologram`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=time-capsule>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=time-capsule>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/time-capsule.json).
 

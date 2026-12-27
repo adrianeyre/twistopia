@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Toy Attic
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `toy-attic`: `static`, `inside`, `car`, `door-left`, `door-right`, `inside-jack`, `inside-lid`, `inside-teddy`, `inside-teddy-pink`, `inside-teddy-blue`, `inside-teapot`, `inside-drummer`, `inside-soldier`, `inside-salute`, `inside-train`, `inside-dancer`, `inside-top`, `inside-top-green`, `inside-horse`, `inside-plane`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=toy-attic>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=toy-attic>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/toy-attic.json).
 

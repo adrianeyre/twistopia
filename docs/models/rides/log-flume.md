@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Log Flume
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `log-flume`: `static`, `boat-0`, `boat-1`, `boat-2`, `wave`, `spray-0`, `spray-1`, `spray-2`, `foam-0`, `foam-1`, `wheel`, `saw`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=log-flume>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=log-flume>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/log-flume.json).
 

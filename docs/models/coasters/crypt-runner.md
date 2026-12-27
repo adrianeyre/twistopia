@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Crypt Runner
 
@@ -36,7 +36,7 @@ Its parts, which the game can move or show one at a time:
 - `crypt-runner-crown`: `static`
 - `crypt-runner-hall`: `static`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=crypt-runner-car>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=crypt-runner-car>.
 
 The numbers come from [its definition](../../../src/simulation/content/blueprints/crypt-runner.json).
 

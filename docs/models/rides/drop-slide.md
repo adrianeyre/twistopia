@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Drop Slide
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `drop-slide`: `static`, `head`, `ear-left`, `ear-right`, `tail`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=drop-slide>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=drop-slide>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/drop-slide.json).
 

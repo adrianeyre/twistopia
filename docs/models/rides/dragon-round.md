@@ -1,4 +1,4 @@
-<!-- Written by "npm run docs:models". Do not edit it by hand. -->
+<!-- Written by "pnpm run docs:models". Do not edit it by hand. -->
 
 # Dragon Round
 
@@ -32,7 +32,7 @@ Its parts, which the game can move or show one at a time:
 
 - `dragon-round`: `static`, `deck`, `mount-0`, `mount-1`, `mount-2`, `mount-3`, `mount-4`, `mount-5`, `mount-6`, `mount-7`, `mount-8`, `mount-9`, `mount-10`, `mount-11`, `pole`
 
-To look at it from every side, run `npm run dev` and open <http://localhost:3240/viewer.html?model=dragon-round>.
+To look at it from every side, run `pnpm run dev` and open <http://localhost:3240/viewer.html?model=dragon-round>.
 
 The numbers come from [its definition](../../../src/simulation/content/rides/dragon-round.json).
 
