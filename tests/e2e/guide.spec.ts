@@ -92,7 +92,7 @@ test('the building steps of the guide work with the mouse', async ({ page }) => 
   // Looks straight down, so that no panel is in the way of the tiles.
   await page.evaluate(() => {
     const { camera } = window.measured?.session.build ?? {};
-    if (camera) camera.goal = { ...camera.goal, x: -18, z: 66, yaw: 0, tilt: 1.4, distance: 95 };
+    if (camera) camera.goal = { ...camera.goal, x: -26, z: 66, yaw: 0, tilt: 1.4, distance: 95 };
   });
   await page.waitForTimeout(800);
   const placeOf = ([x, z]: Tile) =>

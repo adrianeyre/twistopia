@@ -39,7 +39,6 @@ export function SettingsDialog({ session, onClose }: SettingsDialogProps) {
 
   return (
     <Modal title="Settings" onClose={onClose}>
-      <AppearanceSettings />
       <fieldset>
         <legend>Comfort</legend>
         <Option
@@ -76,6 +75,7 @@ export function SettingsDialog({ session, onClose }: SettingsDialogProps) {
           <p className="help">Your device asks for reduced motion, so these start switched on.</p>
         )}
       </fieldset>
+      <AppearanceSettings />
       <SoundSettings />
       <fieldset>
         <legend>Pictures</legend>

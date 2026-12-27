@@ -22,6 +22,8 @@ Some Rides give you more to do:
 - **Play** Hook-a-Duck and the Shooting Gallery at their Stalls, for a score and a prize. **Gentle games** takes away the clock.
 - **Look at the pictures** of you that some moments of a ride take. You can save them when it ends, or turn them off in the settings.
 
+**Bridge** and **Underpass** take a path across a Coaster's track. Drag from one side of the track to the other, and the game works out the height and the slopes.
+
 ## Your own Coaster
 
 1. Choose **Coasters**, then one of the ten kinds under **Build your own**, and place it.
@@ -32,8 +34,6 @@ Some Rides give you more to do:
 ## A bigger park
 
 **Buy land** shows a map of all 16 plots. You start with the four round the gate, and can buy any that touches your own. Each one costs more than the last, and land cannot be sold again.
-
-**Bridge** and **Underpass** take a path across a Coaster's track. Drag from one side of the track to the other, and the game works out the height and the slopes.
 
 **Zones** marks out an area with a theme, which changes the look of the paths and queue lines in it.
 
