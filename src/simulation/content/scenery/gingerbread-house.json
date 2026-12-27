@@ -1,0 +1,18 @@
+{
+  "id": "gingerbread-house",
+  "name": "Gingerbread House",
+  "description": "Iced walls, a chocolate roof and a door that somebody has nibbled.",
+  "model": "gingerbread-house",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 5.6,
+  "cost": 32000,
+  "colour": "#b8723a",
+  "placing": "ground",
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 7
+  }
+}

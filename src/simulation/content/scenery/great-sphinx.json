@@ -1,0 +1,14 @@
+{
+  "id": "great-sphinx",
+  "name": "Great Sphinx",
+  "description": "A stone lion with the face of a pharaoh, who knows a riddle and will not tell.",
+  "model": "great-sphinx",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 4.2,
+  "cost": 34000,
+  "colour": "#d9b36a",
+  "placing": "ground"
+}

@@ -98,7 +98,10 @@ test('shapes the land, floods it, and undoes both', async ({ page }) => {
 test('places a row of trees in one drag, and undoes them together', async ({ page }) => {
   await startPark(page);
   await button(page, 'Scenery').click();
-  await button(page, /^Pine Tree/).click();
+  // Zones that share it list it again.
+  await button(page, /^Pine Tree/)
+    .first()
+    .click();
   await page.mouse.move(520, 220);
   await page.mouse.down();
   await page.mouse.move(700, 220, { steps: 8 });

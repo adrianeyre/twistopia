@@ -13,6 +13,8 @@ const NEW_STALLS = STALLS.map(({ id }) => id).filter(
   (id) => !['burger-stall', 'drinks-stall', 'ice-cream-stall'].includes(id),
 );
 
+const SELL_IN_RAIN = new Set(['coffee-stall', 'tea-stall', 'umbrella-stall']);
+
 /** A step that no test reaches. Infinity cannot be saved. */
 const FAR_OFF = 1e9;
 
@@ -47,15 +49,15 @@ const setWeather = (state: ParkState, kind: 'sunny' | 'rainy') => {
 };
 
 describe('the Stalls after the first three', () => {
-  it('has eleven, with a different model for each Stall and each product', () => {
-    expect(NEW_STALLS).toHaveLength(11);
+  it('has seventeen, with a different model for each Stall and each product', () => {
+    expect(NEW_STALLS).toHaveLength(17);
     const models = STALLS.flatMap(({ model, product }) => [model, product.model]);
     expect(new Set(models).size).toBe(models.length);
   });
 
   it.each(NEW_STALLS)('%s sells to Visitors who want what it has', (definition) => {
     const { state, id } = parkWith(definition);
-    setWeather(state, definition === 'coffee-stall' ? 'rainy' : 'sunny');
+    setWeather(state, SELL_IN_RAIN.has(definition) ? 'rainy' : 'sunny');
     for (let count = 0; count < 25; count++) arrive(state, { hunger: 50, thirst: 50 });
     expect(runUntil(state, () => (state.stalls[id]?.sold ?? 0) >= 3, 240)).toBe(true);
     expect(deserialise(serialise(state))).toEqual(state);
@@ -67,8 +69,8 @@ describe('food and drink', () => {
     const effects = STALLS.flatMap(({ product }) =>
       'satisfies' in product ? [JSON.stringify(product.satisfies)] : [],
     );
-    expect(effects).toHaveLength(8);
-    expect(new Set(effects).size).toBe(8);
+    expect(effects).toHaveLength(12);
+    expect(new Set(effects).size).toBe(12);
   });
 
   it('brings a tired Visitor to coffee, which wakes them up', () => {
@@ -94,29 +96,32 @@ describe('food and drink', () => {
 });
 
 describe('games', () => {
-  it.each(['hook-a-duck', 'coconut-shy'])('at %s are sometimes won', (definition) => {
-    const { state, id } = parkWith(definition);
-    setWeather(state, 'sunny');
-    const players = Array.from({ length: 60 }, () => arrive(state));
-    const { product, name } = stallDefinition(definition);
-    const winner = () => players.find(({ keeps }) => keeps.arm === definition);
-    expect(runUntil(state, () => winner() !== undefined, 400)).toBe(true);
-    expect(winner()?.thoughts.some(({ kind, about }) => kind === 'won' && about === name)).toBe(
-      true,
-    );
-    run(state, 500);
-    const winners = players.filter(({ keeps }) => keeps.arm === definition);
-    const played = players.reduce((total, { games }) => total + games, 0);
-    const earned = (key: 'stalls' | 'stock') =>
-      state.report.reduce((total, { totals }) => total + totals[key], 0);
-    expect(winners.length).toBeGreaterThan(0);
-    expect(played).toBeGreaterThan(winners.length);
-    expect(state.stalls[id]?.sold).toBe(played);
-    // Only prizes leave the shelves, so only prizes cost money.
-    const left = state.stalls[id]?.stock ?? 0;
-    expect(earned('stock') / -product.cost + product.stock - left).toBe(winners.length);
-    expect(earned('stalls')).toBe(played * product.price);
-  });
+  it.each(['hook-a-duck', 'coconut-shy', 'mole-mallet'])(
+    'at %s are sometimes won',
+    (definition) => {
+      const { state, id } = parkWith(definition);
+      setWeather(state, 'sunny');
+      const players = Array.from({ length: 60 }, () => arrive(state));
+      const { product, name } = stallDefinition(definition);
+      const winner = () => players.find(({ keeps }) => keeps.arm === definition);
+      expect(runUntil(state, () => winner() !== undefined, 400)).toBe(true);
+      expect(winner()?.thoughts.some(({ kind, about }) => kind === 'won' && about === name)).toBe(
+        true,
+      );
+      run(state, 500);
+      const winners = players.filter(({ keeps }) => keeps.arm === definition);
+      const played = players.reduce((total, { games }) => total + games, 0);
+      const earned = (key: 'stalls' | 'stock') =>
+        state.report.reduce((total, { totals }) => total + totals[key], 0);
+      expect(winners.length).toBeGreaterThan(0);
+      expect(played).toBeGreaterThan(winners.length);
+      expect(state.stalls[id]?.sold).toBe(played);
+      // Only prizes leave the shelves, so only prizes cost money.
+      const left = state.stalls[id]?.stock ?? 0;
+      expect(earned('stock') / -product.cost + product.stock - left).toBe(winners.length);
+      expect(earned('stalls')).toBe(played * product.price);
+    },
+  );
 });
 
 describe('balloons, hats and souvenirs', () => {
@@ -141,5 +146,26 @@ describe('balloons, hats and souvenirs', () => {
     for (let count = 0; count < 20; count++) arrive(state).happiness = 30;
     run(state, 30);
     expect(state.stalls[id]?.sold).toBe(0);
+  });
+
+  it('sell umbrella hats in the rain, which stop it from spoiling the day', () => {
+    const { state, id } = parkWith('umbrella-stall');
+    setWeather(state, 'rainy');
+    const crowd = Array.from({ length: 30 }, () => arrive(state));
+    run(state, 120);
+    expect(state.stalls[id]?.sold).toBeGreaterThan(3);
+    const average = (isOwner: boolean) => {
+      const some = crowd.filter(({ keeps }) => (keeps.head !== undefined) === isOwner);
+      return some.reduce((sum, { happiness }) => sum + happiness, 0) / some.length;
+    };
+    expect(average(true)).toBeGreaterThan(average(false));
+  });
+
+  it('sell mint tea to somebody who feels sick, and it helps', () => {
+    const { state } = parkWith('tea-stall');
+    setWeather(state, 'rainy');
+    const visitor = arrive(state, { nausea: 60, thirst: 40 });
+    expect(runUntil(state, () => visitor.carrying?.product === 'tea-stall', 120)).toBe(true);
+    expect(visitor.needs.nausea).toBeLessThan(25);
   });
 });

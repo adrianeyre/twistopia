@@ -1,0 +1,14 @@
+{
+  "id": "bone-fence",
+  "name": "Bone Fence",
+  "description": "Curved tusks and old bones, tied together with hide.",
+  "model": "bone-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 1300,
+  "colour": "#e2d4b0",
+  "placing": "edge"
+}

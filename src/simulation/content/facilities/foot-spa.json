@@ -1,0 +1,43 @@
+{
+  "id": "foot-spa",
+  "name": "Foot Spa",
+  "description": "Warm bubbles for tired feet. Slow Visitors walk faster for the rest of the day.",
+  "model": "foot-spa",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.9,
+  "cost": 98000,
+  "runningCost": 70,
+  "colour": "#d98a5a",
+  "serves": "spa",
+  "capacity": 3,
+  "seconds": 16,
+  "places": [
+    {
+      "x": -0.75,
+      "y": 0,
+      "z": 0.62
+    },
+    {
+      "x": 0.0,
+      "y": 0,
+      "z": 0.62
+    },
+    {
+      "x": 0.75,
+      "y": 0,
+      "z": 0.62
+    }
+  ],
+  "pose": "sit",
+  "research": {
+    "cost": 21000,
+    "after": ["picnic-table"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 4
+  }
+}

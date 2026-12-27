@@ -838,6 +838,15 @@
       "changes": "None. Built by scripts/models/sources/biplanes.ts"
     },
     {
+      "file": "public/models/bone-fence.glb",
+      "kind": "model",
+      "title": "Bone Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/bone-fence.ts"
+    },
+    {
       "file": "public/models/broom.glb",
       "kind": "model",
       "title": "Broom",
@@ -872,6 +881,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/burger.ts"
+    },
+    {
+      "file": "public/models/candy-cane-fence.glb",
+      "kind": "model",
+      "title": "Candy Cane Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/candy-cane-fence.ts"
     },
     {
       "file": "public/models/candy-works.glb",
@@ -926,6 +944,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/cannon-run-station.ts"
+    },
+    {
+      "file": "public/models/cash-machine.glb",
+      "kind": "model",
+      "title": "Cash Machine",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/cash-machine.ts"
     },
     {
       "file": "public/models/catapult.glb",
@@ -1034,6 +1061,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/coffee.ts"
+    },
+    {
+      "file": "public/models/coral-arch.glb",
+      "kind": "model",
+      "title": "Coral Arch",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/coral-arch.ts"
     },
     {
       "file": "public/models/costume-astronaut.glb",
@@ -1270,6 +1306,15 @@
       "changes": "None. Built by scripts/models/sources/cuddly-duck.ts"
     },
     {
+      "file": "public/models/cuddly-mole.glb",
+      "kind": "model",
+      "title": "Cuddly mole",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/cuddly-mole.ts"
+    },
+    {
       "file": "public/models/dino-valley.glb",
       "kind": "model",
       "title": "Dino Valley",
@@ -1277,6 +1322,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/dino-valley.ts"
+    },
+    {
+      "file": "public/models/dinosaur-skeleton.glb",
+      "kind": "model",
+      "title": "Dinosaur Skeleton",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/dinosaur-skeleton.ts"
     },
     {
       "file": "public/models/dodgems.glb",
@@ -1313,6 +1367,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/drink.ts"
+    },
+    {
+      "file": "public/models/drinking-fountain.glb",
+      "kind": "model",
+      "title": "Drinking Fountain",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/drinking-fountain.ts"
     },
     {
       "file": "public/models/drinks-stall.glb",
@@ -1358,6 +1421,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/flower-planter.ts"
+    },
+    {
+      "file": "public/models/foot-spa.glb",
+      "kind": "model",
+      "title": "Foot Spa",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/foot-spa.ts"
     },
     {
       "file": "public/models/frisbee-frenzy.glb",
@@ -1414,6 +1486,15 @@
       "changes": "None. Built by scripts/models/sources/giant-anchor.ts"
     },
     {
+      "file": "public/models/gingerbread-house.glb",
+      "kind": "model",
+      "title": "Gingerbread House",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/gingerbread-house.ts"
+    },
+    {
       "file": "public/models/globe-lamp.glb",
       "kind": "model",
       "title": "Globe lamp",
@@ -1459,6 +1540,15 @@
       "changes": "None. Built by scripts/models/sources/grand-wheel.ts"
     },
     {
+      "file": "public/models/great-sphinx.glb",
+      "kind": "model",
+      "title": "Great Sphinx",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/great-sphinx.ts"
+    },
+    {
       "file": "public/models/hat-stall.glb",
       "kind": "model",
       "title": "Hat Stand",
@@ -1475,6 +1565,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/hat.ts"
+    },
+    {
+      "file": "public/models/help-desk.glb",
+      "kind": "model",
+      "title": "Help Desk",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/help-desk.ts"
     },
     {
       "file": "public/models/helter-skelter.glb",
@@ -1513,6 +1612,15 @@
       "changes": "None. Built by scripts/models/sources/ice-cream.ts"
     },
     {
+      "file": "public/models/icicle-fence.glb",
+      "kind": "model",
+      "title": "Icicle Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/icicle-fence.ts"
+    },
+    {
       "file": "public/models/ion-burst-car.glb",
       "kind": "model",
       "title": "Ion Burst train car",
@@ -1538,6 +1646,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/iron-fence.ts"
+    },
+    {
+      "file": "public/models/jellyfish-lamp.glb",
+      "kind": "model",
+      "title": "Jellyfish Lamp",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/jellyfish-lamp.ts"
     },
     {
       "file": "public/models/jungle-cruise-raft.glb",
@@ -1612,6 +1729,15 @@
       "changes": "None. Built by scripts/models/sources/litter.ts"
     },
     {
+      "file": "public/models/lockers.glb",
+      "kind": "model",
+      "title": "Lockers",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/lockers.ts"
+    },
+    {
       "file": "public/models/log-flume.glb",
       "kind": "model",
       "title": "Log Flume",
@@ -1648,6 +1774,15 @@
       "changes": "None. Built by scripts/models/sources/mini-wheel.ts"
     },
     {
+      "file": "public/models/mint-tea.glb",
+      "kind": "model",
+      "title": "Mint tea",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/mint-tea.ts"
+    },
+    {
       "file": "public/models/mirror-maze.glb",
       "kind": "model",
       "title": "Mirror Maze",
@@ -1655,6 +1790,24 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/mirror-maze.ts"
+    },
+    {
+      "file": "public/models/misting-arch.glb",
+      "kind": "model",
+      "title": "Misting Arch",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/misting-arch.ts"
+    },
+    {
+      "file": "public/models/mole-mallet.glb",
+      "kind": "model",
+      "title": "Mole Mallet",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/mole-mallet.ts"
     },
     {
       "file": "public/models/monorail.glb",
@@ -1666,6 +1819,24 @@
       "changes": "None. Built by scripts/models/sources/monorail.ts"
     },
     {
+      "file": "public/models/neon-lamp.glb",
+      "kind": "model",
+      "title": "Neon Lamp",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/neon-lamp.ts"
+    },
+    {
+      "file": "public/models/neon-tower.glb",
+      "kind": "model",
+      "title": "Neon Tower",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/neon-tower.ts"
+    },
+    {
       "file": "public/models/oak-tree.glb",
       "kind": "model",
       "title": "Oak Tree",
@@ -1673,6 +1844,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/oak-tree.ts"
+    },
+    {
+      "file": "public/models/obelisk.glb",
+      "kind": "model",
+      "title": "Obelisk",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/obelisk.ts"
     },
     {
       "file": "public/models/octopus.glb",
@@ -1756,6 +1936,15 @@
       "changes": "None. Built by scripts/models/sources/person.ts"
     },
     {
+      "file": "public/models/phone-point.glb",
+      "kind": "model",
+      "title": "Phone Point",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/phone-point.ts"
+    },
+    {
       "file": "public/models/picket-fence.glb",
       "kind": "model",
       "title": "Picket fence",
@@ -1763,6 +1952,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/picket-fence.ts"
+    },
+    {
+      "file": "public/models/picnic-table.glb",
+      "kind": "model",
+      "title": "Picnic Table",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/picnic-table.ts"
     },
     {
       "file": "public/models/pine-tree.glb",
@@ -1819,6 +2017,24 @@
       "changes": "None. Built by scripts/models/sources/pirate-hideout.ts"
     },
     {
+      "file": "public/models/pizza-slice.glb",
+      "kind": "model",
+      "title": "Pizza slice",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/pizza-slice.ts"
+    },
+    {
+      "file": "public/models/pizza-stall.glb",
+      "kind": "model",
+      "title": "Pizza Oven",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/pizza-stall.ts"
+    },
+    {
       "file": "public/models/plunge-tower.glb",
       "kind": "model",
       "title": "Plunge Tower",
@@ -1826,6 +2042,24 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/plunge-tower.ts"
+    },
+    {
+      "file": "public/models/popcorn-stall.glb",
+      "kind": "model",
+      "title": "Popcorn Box",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/popcorn-stall.ts"
+    },
+    {
+      "file": "public/models/popcorn.glb",
+      "kind": "model",
+      "title": "Popcorn",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/popcorn.ts"
     },
     {
       "file": "public/models/pterosaur-perch.glb",
@@ -1898,6 +2132,33 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/queue-screen.ts"
+    },
+    {
+      "file": "public/models/quiet-room.glb",
+      "kind": "model",
+      "title": "Quiet Room",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/quiet-room.ts"
+    },
+    {
+      "file": "public/models/rain-shelter.glb",
+      "kind": "model",
+      "title": "Rain Shelter",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/rain-shelter.ts"
+    },
+    {
+      "file": "public/models/recycling-point.glb",
+      "kind": "model",
+      "title": "Recycling Point",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/recycling-point.ts"
     },
     {
       "file": "public/models/river-rapids.glb",
@@ -2107,6 +2368,33 @@
       "changes": "None. Built by scripts/models/sources/slush.ts"
     },
     {
+      "file": "public/models/smoothie-stall.glb",
+      "kind": "model",
+      "title": "Smoothie Pineapple",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/smoothie-stall.ts"
+    },
+    {
+      "file": "public/models/smoothie.glb",
+      "kind": "model",
+      "title": "Smoothie",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/smoothie.ts"
+    },
+    {
+      "file": "public/models/snowman-family.glb",
+      "kind": "model",
+      "title": "Snowman Family",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/snowman-family.ts"
+    },
+    {
       "file": "public/models/souvenir-bag.glb",
       "kind": "model",
       "title": "Bag of souvenirs",
@@ -2132,6 +2420,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/stone-tiger.ts"
+    },
+    {
+      "file": "public/models/tea-stall.glb",
+      "kind": "model",
+      "title": "Mint Teapot",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/tea-stall.ts"
     },
     {
       "file": "public/models/teacups.glb",
@@ -2260,6 +2557,24 @@
       "changes": "None. Built by scripts/models/sources/tree-fern.ts"
     },
     {
+      "file": "public/models/umbrella-hat.glb",
+      "kind": "model",
+      "title": "Umbrella hat",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/umbrella-hat.ts"
+    },
+    {
+      "file": "public/models/umbrella-stall.glb",
+      "kind": "model",
+      "title": "Umbrella Stand",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/umbrella-stall.ts"
+    },
+    {
       "file": "public/models/vortex-peak-car.glb",
       "kind": "model",
       "title": "Vortex Peak train car",
@@ -2287,6 +2602,15 @@
       "changes": "None. Built by scripts/models/sources/vortex-peak-station.ts"
     },
     {
+      "file": "public/models/wagon-fence.glb",
+      "kind": "model",
+      "title": "Wagon-Wheel Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/wagon-fence.ts"
+    },
+    {
       "file": "public/models/waltzer.glb",
       "kind": "model",
       "title": "Waltzer",
@@ -2294,6 +2618,15 @@
       "author": "Adrian Eyre",
       "licence": "Own work",
       "changes": "None. Built by scripts/models/sources/waltzer.ts"
+    },
+    {
+      "file": "public/models/water-tower.glb",
+      "kind": "model",
+      "title": "Water Tower",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Built by scripts/models/sources/water-tower.ts"
     },
     {
       "file": "public/models/wave-swinger.glb",
@@ -2458,6 +2791,24 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/facility-cash-machine.webp",
+      "kind": "texture",
+      "title": "Picture: Cash Machine",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-drinking-fountain.webp",
+      "kind": "texture",
+      "title": "Picture: Drinking Fountain",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/facility-first-aid.webp",
       "kind": "texture",
       "title": "Picture: First Aid",
@@ -2467,9 +2818,90 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/facility-foot-spa.webp",
+      "kind": "texture",
+      "title": "Picture: Foot Spa",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-help-desk.webp",
+      "kind": "texture",
+      "title": "Picture: Help Desk",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-lockers.webp",
+      "kind": "texture",
+      "title": "Picture: Lockers",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-misting-arch.webp",
+      "kind": "texture",
+      "title": "Picture: Misting Arch",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/facility-park-map.webp",
       "kind": "texture",
       "title": "Picture: Park Map",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-phone-point.webp",
+      "kind": "texture",
+      "title": "Picture: Phone Point",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-picnic-table.webp",
+      "kind": "texture",
+      "title": "Picture: Picnic Table",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-quiet-room.webp",
+      "kind": "texture",
+      "title": "Picture: Quiet Room",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-rain-shelter.webp",
+      "kind": "texture",
+      "title": "Picture: Rain Shelter",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/facility-recycling-point.webp",
+      "kind": "texture",
+      "title": "Picture: Recycling Point",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -3007,9 +3439,45 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/scenery-bone-fence.webp",
+      "kind": "texture",
+      "title": "Picture: Bone Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-candy-cane-fence.webp",
+      "kind": "texture",
+      "title": "Picture: Candy Cane Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-coral-arch.webp",
+      "kind": "texture",
+      "title": "Picture: Coral Arch",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/scenery-crows-nest.webp",
       "kind": "texture",
       "title": "Picture: Crow's Nest",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-dinosaur-skeleton.webp",
+      "kind": "texture",
+      "title": "Picture: Dinosaur Skeleton",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -3043,6 +3511,15 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/scenery-gingerbread-house.webp",
+      "kind": "texture",
+      "title": "Picture: Gingerbread House",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/scenery-globe-lamp.webp",
       "kind": "texture",
       "title": "Picture: Globe Lamp",
@@ -3052,9 +3529,36 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/scenery-great-sphinx.webp",
+      "kind": "texture",
+      "title": "Picture: Great Sphinx",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-icicle-fence.webp",
+      "kind": "texture",
+      "title": "Picture: Icicle Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/scenery-iron-fence.webp",
       "kind": "texture",
       "title": "Picture: Iron Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-jellyfish-lamp.webp",
+      "kind": "texture",
+      "title": "Picture: Jellyfish Lamp",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -3106,9 +3610,36 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/scenery-neon-lamp.webp",
+      "kind": "texture",
+      "title": "Picture: Neon Lamp",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-neon-tower.webp",
+      "kind": "texture",
+      "title": "Picture: Neon Tower",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/scenery-oak-tree.webp",
       "kind": "texture",
       "title": "Picture: Oak Tree",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-obelisk.webp",
+      "kind": "texture",
+      "title": "Picture: Obelisk",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -3250,6 +3781,15 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/scenery-snowman-family.webp",
+      "kind": "texture",
+      "title": "Picture: Snowman Family",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/scenery-stone-tiger.webp",
       "kind": "texture",
       "title": "Picture: Stone Tiger",
@@ -3298,6 +3838,24 @@
       "file": "public/pictures/scenery-tree-fern.webp",
       "kind": "texture",
       "title": "Picture: Tree Fern",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-wagon-fence.webp",
+      "kind": "texture",
+      "title": "Picture: Wagon-Wheel Fence",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/scenery-water-tower.webp",
+      "kind": "texture",
+      "title": "Picture: Water Tower",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -3601,9 +4159,45 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/stall-mole-mallet.webp",
+      "kind": "texture",
+      "title": "Picture: Mole Mallet",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/stall-pizza-stall.webp",
+      "kind": "texture",
+      "title": "Picture: Pizza Oven",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/stall-popcorn-stall.webp",
+      "kind": "texture",
+      "title": "Picture: Popcorn Box",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/stall-slush-stall.webp",
       "kind": "texture",
       "title": "Picture: Slush Igloo",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/stall-smoothie-stall.webp",
+      "kind": "texture",
+      "title": "Picture: Smoothie Pineapple",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -3619,9 +4213,54 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/stall-tea-stall.webp",
+      "kind": "texture",
+      "title": "Picture: Mint Teapot",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/stall-umbrella-stall.webp",
+      "kind": "texture",
+      "title": "Picture: Umbrella Stand",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/zone-candy.webp",
+      "kind": "texture",
+      "title": "Picture: Candy",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/zone-egypt.webp",
+      "kind": "texture",
+      "title": "Picture: Ancient Egypt",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/zone-jungle.webp",
       "kind": "texture",
       "title": "Picture: Jungle",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/zone-neon-city.webp",
+      "kind": "texture",
+      "title": "Picture: Neon City",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -4087,6 +4726,42 @@
       "changes": "None. Taken from the game"
     },
     {
+      "file": "docs/screenshots/models/cuddly-mole.jpg",
+      "kind": "texture",
+      "title": "Screenshot: Cuddly mole",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken from the game"
+    },
+    {
+      "file": "docs/screenshots/models/mint-tea.jpg",
+      "kind": "texture",
+      "title": "Screenshot: Mint tea",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken from the game"
+    },
+    {
+      "file": "docs/screenshots/models/pizza-slice.jpg",
+      "kind": "texture",
+      "title": "Screenshot: Pizza slice",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken from the game"
+    },
+    {
+      "file": "docs/screenshots/models/popcorn.jpg",
+      "kind": "texture",
+      "title": "Screenshot: Popcorn",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken from the game"
+    },
+    {
       "file": "docs/screenshots/models/season-pumpkins.jpg",
       "kind": "texture",
       "title": "Screenshot: Halloween pumpkins",
@@ -4186,6 +4861,15 @@
       "changes": "None. Taken from the game"
     },
     {
+      "file": "docs/screenshots/models/smoothie.jpg",
+      "kind": "texture",
+      "title": "Screenshot: Smoothie",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken from the game"
+    },
+    {
       "file": "docs/screenshots/models/souvenir-bag.jpg",
       "kind": "texture",
       "title": "Screenshot: Souvenir bag",
@@ -4198,6 +4882,15 @@
       "file": "docs/screenshots/models/toy-monkey.jpg",
       "kind": "texture",
       "title": "Screenshot: Toy monkey",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken from the game"
+    },
+    {
+      "file": "docs/screenshots/models/umbrella-hat.jpg",
+      "kind": "texture",
+      "title": "Screenshot: Umbrella hat",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",
@@ -9379,9 +10072,45 @@
       "changes": "None. Taken by scripts/build-pictures.ts"
     },
     {
+      "file": "public/pictures/zone-prehistoric.webp",
+      "kind": "texture",
+      "title": "Picture: Prehistoric",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
       "file": "public/pictures/zone-space.webp",
       "kind": "texture",
       "title": "Picture: Space",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/zone-under-the-sea.webp",
+      "kind": "texture",
+      "title": "Picture: Under the Sea",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/zone-wild-west.webp",
+      "kind": "texture",
+      "title": "Picture: Wild West",
+      "source": "https://github.com/adrianeyre/twistopia",
+      "author": "Adrian Eyre",
+      "licence": "Own work",
+      "changes": "None. Taken by scripts/build-pictures.ts"
+    },
+    {
+      "file": "public/pictures/zone-winter.webp",
+      "kind": "texture",
+      "title": "Picture: Winter",
       "source": "https://github.com/adrianeyre/twistopia",
       "author": "Adrian Eyre",
       "licence": "Own work",

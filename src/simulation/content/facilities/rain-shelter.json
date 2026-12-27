@@ -1,0 +1,52 @@
+{
+  "id": "rain-shelter",
+  "name": "Rain Shelter",
+  "description": "A dry place to wait for the rain to stop, with a cup of good cheer.",
+  "model": "rain-shelter",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.3,
+  "cost": 48000,
+  "runningCost": 0,
+  "colour": "#4f7f9a",
+  "serves": "shelter",
+  "capacity": 4,
+  "seconds": 16,
+  "places": [
+    {
+      "x": -0.93,
+      "y": 0,
+      "z": 0.35,
+      "turn": 180
+    },
+    {
+      "x": -0.31,
+      "y": 0,
+      "z": 0.35,
+      "turn": 180
+    },
+    {
+      "x": 0.31,
+      "y": 0,
+      "z": 0.35,
+      "turn": 180
+    },
+    {
+      "x": 0.93,
+      "y": 0,
+      "z": 0.35,
+      "turn": 180
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 11000,
+    "after": ["bench"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 5
+  }
+}

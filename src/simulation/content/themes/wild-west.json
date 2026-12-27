@@ -1,0 +1,35 @@
+{
+  "id": "wild-west",
+  "name": "Wild West",
+  "description": "Red dust and creaking boardwalks in a town where the sheriff is at lunch.",
+  "colour": "#e0803a",
+  "paving": {
+    "path": {
+      "style": "sand",
+      "rows": 5,
+      "tones": ["#c98a55", "#d39a66", "#bb7a47", "#dba876"],
+      "gaps": "#7d4523"
+    },
+    "queue": {
+      "style": "planks",
+      "rows": 5,
+      "tones": ["#a39480", "#b0a18c", "#968772", "#aa9a83"],
+      "gaps": "#4b3b2c"
+    }
+  },
+  "kerb": "#7d5331",
+  "rail": "#b58a58",
+  "post": "#5a3a22",
+  "fence": "wagon-fence",
+  "lamp": "ship-lantern",
+  "scenery": [
+    "water-tower",
+    "stone-well",
+    "hay-and-barrels",
+    "rum-barrels",
+    "market-cart",
+    "iron-brazier",
+    "skull-rock",
+    "pine-tree"
+  ]
+}

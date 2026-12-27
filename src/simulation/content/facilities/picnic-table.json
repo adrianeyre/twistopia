@@ -1,0 +1,46 @@
+{
+  "id": "picnic-table",
+  "name": "Picnic Table",
+  "description": "Visitors with something to eat or drink sit here to enjoy it.",
+  "model": "picnic-table",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.9,
+  "cost": 22000,
+  "runningCost": 0,
+  "colour": "#c8553d",
+  "serves": "picnic",
+  "capacity": 4,
+  "seconds": 20,
+  "places": [
+    {
+      "x": -0.45,
+      "y": 0,
+      "z": 0.98,
+      "turn": 180
+    },
+    {
+      "x": 0.45,
+      "y": 0,
+      "z": 0.98,
+      "turn": 180
+    },
+    {
+      "x": -0.45,
+      "y": 0,
+      "z": -0.98
+    },
+    {
+      "x": 0.45,
+      "y": 0,
+      "z": -0.98
+    }
+  ],
+  "pose": "sit",
+  "research": {
+    "cost": 8000,
+    "after": ["bench"]
+  }
+}

@@ -1118,6 +1118,8 @@ const treasure = {
   place: z.enum(['arm', 'head', 'balloon']),
   /** The share of Visitors who want one in normal weather. */
   appeal: z.number().min(0).max(1),
+  /** For a hat that keeps the rain off whoever wears it. */
+  keepsDry: z.literal(true).optional(),
 };
 
 export const productSchema = z.discriminatedUnion('kind', [
@@ -1155,7 +1157,10 @@ export const facilitySchema = z.strictObject({
   cost: pennies,
   runningCost: pennies,
   colour: z.string().regex(/^#[0-9a-f]{6}$/),
-  serves: z.enum(['toilet', 'rest', 'litter', 'map', 'first-aid']),
+  serves: z.enum([
+    ...['toilet', 'rest', 'litter', 'map', 'first-aid', 'water', 'picnic', 'cash', 'shelter'],
+    ...['lockers', 'cooling', 'quiet', 'help', 'charging', 'recycling', 'spa'],
+  ] as const),
   /** How many can use it at once. */
   capacity: z.int().positive(),
   /** How long each one takes. */
@@ -1164,7 +1169,17 @@ export const facilitySchema = z.strictObject({
    * Where people go, measured from its middle. `inside` hides them. The first person takes the
    * first place, and so on, so there are as many places as the capacity.
    */
-  places: z.array(z.strictObject({ x: metres, y: metres, z: metres })).min(1),
+  places: z
+    .array(
+      z.strictObject({
+        x: metres,
+        y: metres,
+        z: metres,
+        /** Degrees to turn round. Without it, people sit facing the path and stand facing away. */
+        turn: z.number().optional(),
+      }),
+    )
+    .min(1),
   pose: z.enum(['stand', 'sit', 'inside']),
   research,
   light: light.optional(),
@@ -1184,6 +1199,8 @@ export const scenerySchema = z.strictObject({
    * `queue` stands over a queue line.
    */
   placing: z.enum(['ground', 'edge', 'queue']),
+  /** True if it suits any park, so the build menu shows it there as well as with its themes. */
+  anywhere: z.literal(true).optional(),
   /** For something that sends up fireworks: its colours, and what each night costs. */
   fireworks: z
     .strictObject({ cost: pennies, colours: z.array(z.string().regex(/^#[0-9a-f]{6}$/)).min(2) })
@@ -1198,11 +1215,11 @@ const colour = z.string().regex(/^#[0-9a-f]{6}$/);
 /** How the top of a path looks. A picture of it is drawn from these settings. */
 const paving = z.strictObject({
   /**
-   * Blocks in rows, long planks side by side, flat stones of uneven shapes, round cobbles, or metal
-   * plates with rivets in their corners.
+   * Blocks in rows, long planks side by side, flat stones of uneven shapes, round cobbles, metal
+   * plates with rivets in their corners, a chequerboard of glazed tiles, or raked sand with pebbles.
    */
-  style: z.enum(['bricks', 'planks', 'flagstones', 'cobbles', 'plates']),
-  /** Rows of blocks, planks, stones or plates in each metre and a half. */
+  style: z.enum(['bricks', 'planks', 'flagstones', 'cobbles', 'plates', 'tiles', 'sand']),
+  /** Rows of blocks, planks, stones, plates, tiles or ripples in each metre and a half. */
   rows: z.int().min(2).max(12),
   tones: z.array(colour).min(2),
   gaps: colour,

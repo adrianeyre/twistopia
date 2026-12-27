@@ -222,6 +222,85 @@ const DRAW: Readonly<
       }
     }
   },
+
+  tiles: (context, { rows, tones }, chance) => {
+    // Colours take turns, so a number of rows that the colours divide joins up with itself.
+    const size = SIZE / rows;
+    for (let index = 0; index < rows * rows; index++) {
+      const [column, row] = [index % rows, Math.floor(index / rows)];
+      const [x, y] = [column * size, row * size];
+      context.fillStyle = tones[(column + row) % tones.length] as string;
+      context.beginPath();
+      context.roundRect(x + 1.5, y + 1.5, size - 3, size - 3, size * 0.09);
+      context.fill();
+      context.save();
+      context.clip();
+      // No two are fired quite alike, and the glaze catches the light in one corner.
+      context.fillStyle = `rgb(0 0 0 / ${Math.round(chance() * 9)}%)`;
+      context.fillRect(x, y, size, size);
+      context.fillStyle = 'rgb(255 255 255 / 20%)';
+      context.fillRect(x, y, size, size * 0.07);
+      context.beginPath();
+      context.ellipse(x + size * 0.3, y + size * 0.28, size * 0.16, size * 0.07, -0.7, 0, 7);
+      context.fill();
+      context.fillStyle = 'rgb(0 0 0 / 16%)';
+      context.fillRect(x, y + size * 0.93, size, size * 0.07);
+      context.restore();
+    }
+  },
+
+  sand: (context, { rows, tones, gaps }, chance) => {
+    context.fillStyle = tones[0] as string;
+    context.fillRect(0, 0, SIZE, SIZE);
+    const patch = (reach: number, draw: (x: number, y: number) => void) =>
+      overEdges(chance() * SIZE, chance() * SIZE, reach, draw);
+    for (let count = 0; count < 26; count++) {
+      const [size, lean] = [22 + chance() * 34, chance() * Math.PI];
+      const tone = pick(tones, chance);
+      patch(size, (x, y) => {
+        const soft = context.createRadialGradient(x, y, 0, x, y, size);
+        soft.addColorStop(0, `${tone}b0`);
+        soft.addColorStop(1, `${tone}00`);
+        context.fillStyle = soft;
+        context.beginPath();
+        context.ellipse(x, y, size, size * 0.6, lean, 0, Math.PI * 2);
+        context.fill();
+      });
+    }
+    // Ripples left by the wind, or by wheels. Whole waves, so that they meet at the edges.
+    const high = SIZE / rows;
+    for (let row = 0; row < rows; row++) {
+      const phase = chance() * Math.PI * 2;
+      for (const [move, colour] of [
+        [0, gaps],
+        [2.5, '#ffffff'],
+      ] as const) {
+        context.strokeStyle = `${colour}38`;
+        context.lineWidth = 2.6;
+        context.beginPath();
+        for (let x = -8; x <= SIZE + 8; x += 8) {
+          const wave = Math.sin((x / SIZE) * Math.PI * 4 + phase) * high * 0.16;
+          context.lineTo(x, (row + 0.5) * high + wave + move);
+        }
+        context.stroke();
+      }
+    }
+    for (let count = 0; count < 44; count++) {
+      const [size, tone] = [1.4 + chance() * 3.4, pick(tones, chance)];
+      patch(8, (x, y) => {
+        for (const [move, fill] of [
+          [0.9, `${gaps}90`],
+          [0, tone],
+          [-size * 0.25, '#ffffff40'],
+        ] as const) {
+          context.fillStyle = fill;
+          context.beginPath();
+          context.ellipse(x + move, y + move, size, size * 0.75, 0.4, 0, Math.PI * 2);
+          context.fill();
+        }
+      });
+    }
+  },
 };
 
 /** Where the rivets of a plate are. */

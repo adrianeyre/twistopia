@@ -1,0 +1,40 @@
+{
+  "id": "mole-mallet",
+  "name": "Mole Mallet",
+  "description": "Six moles, one mallet and very little time. The moles usually win.",
+  "model": "mole-mallet",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.6,
+  "cost": 80000,
+  "runningCost": 60,
+  "colour": "#6fa83a",
+  "serviceSeconds": 10,
+  "product": {
+    "kind": "game",
+    "name": "Cuddly mole",
+    "cost": 550,
+    "price": 320,
+    "worth": 380,
+    "model": "cuddly-mole",
+    "place": "arm",
+    "appeal": 0.48,
+    "chance": 0.3,
+    "demand": {
+      "sunny": 1.1,
+      "cloudy": 1,
+      "rainy": 0.6
+    },
+    "stock": 30
+  },
+  "research": {
+    "cost": 15000,
+    "after": ["hook-a-duck"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

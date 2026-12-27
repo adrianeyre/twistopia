@@ -48,9 +48,23 @@ describe('zones', () => {
     expect(zone('pirate', tiles(1, 3))).toMatch(/already/);
   });
 
-  it('have themes that share no scenery', () => {
+  it('have themes that look different, though they can share some scenery', () => {
     const all = THEMES.flatMap(({ fence, lamp, scenery }) => [fence, lamp, ...scenery]);
-    expect(THEMES.length).toBeGreaterThan(1);
-    expect(new Set(all).size).toBe(all.length);
+    expect(THEMES.length).toBe(11);
+    for (const { fence, lamp, scenery } of THEMES) {
+      const pieces = [fence, lamp, ...scenery];
+      expect(new Set(pieces).size).toBe(pieces.length);
+      expect(scenery.length).toBeGreaterThanOrEqual(8);
+      // At least two pieces that belong to no other theme.
+      const own = pieces.filter((piece) => all.filter((each) => each === piece).length === 1);
+      expect(own.length).toBeGreaterThanOrEqual(2);
+    }
+    for (const look of [
+      THEMES.map(({ colour }) => colour),
+      THEMES.map(({ paving }) => JSON.stringify(paving.path)),
+      THEMES.map(({ paving }) => JSON.stringify(paving.queue)),
+      THEMES.map(({ fence, lamp }) => `${fence} ${lamp}`),
+    ])
+      expect(new Set(look).size).toBe(THEMES.length);
   });
 });

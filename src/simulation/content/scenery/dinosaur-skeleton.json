@@ -1,0 +1,14 @@
+{
+  "id": "dinosaur-skeleton",
+  "name": "Dinosaur Skeleton",
+  "description": "A complete tyrant lizard, caught in the middle of a roar.",
+  "model": "dinosaur-skeleton",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 4.8,
+  "cost": 36000,
+  "colour": "#e4d6b4",
+  "placing": "ground"
+}

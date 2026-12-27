@@ -21,6 +21,7 @@ import { facilityDefinition, stallDefinition } from '../simulation/content/catal
 import { formatMoney } from '../simulation/money.ts';
 import { RELIABILITY } from '../simulation/rides/reliability.ts';
 import { wayOf } from '../simulation/rides/way.ts';
+import { takesRubbish } from '../simulation/services.ts';
 import { DELIVERY_EVERY, MOST_STOCK, restockCost } from '../simulation/stalls.ts';
 import type { AttractionSnapshot } from '../simulation/snapshot.ts';
 import { selectedObject, useGame } from '../stores/game.ts';
@@ -284,7 +285,7 @@ function FacilityFigures({ object }: { readonly object: PlacedFacility }) {
     <>
       <p className="help">{description}</p>
       <dl className="figures">
-        {serves === 'litter' ? (
+        {takesRubbish(serves) ? (
           <Figure name="Rubbish inside" value={now?.rubbish ?? 0} />
         ) : (
           <Figure name="Using it now" value={`${now?.using ?? 0} of ${capacity}`} />

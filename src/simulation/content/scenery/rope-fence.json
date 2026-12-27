@@ -10,5 +10,6 @@
   "height": 1,
   "placing": "edge",
   "cost": 600,
-  "colour": "#b08a55"
+  "colour": "#b08a55",
+  "anywhere": true
 }

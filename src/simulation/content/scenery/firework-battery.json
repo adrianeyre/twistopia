@@ -14,5 +14,6 @@
     "colours": ["#ff5a4e", "#ffd35c", "#6fe08a", "#6fb7ff", "#d58bff", "#fff1d0"]
   },
   "cost": 180000,
-  "colour": "#8e2f3a"
+  "colour": "#8e2f3a",
+  "anywhere": true
 }

@@ -1,0 +1,14 @@
+{
+  "id": "icicle-fence",
+  "name": "Icicle Fence",
+  "description": "Clear blue spikes of ice under a thick cap of snow.",
+  "model": "icicle-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 1400,
+  "colour": "#9fd8f2",
+  "placing": "edge"
+}

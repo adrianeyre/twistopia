@@ -1,0 +1,44 @@
+{
+  "id": "popcorn-stall",
+  "name": "Popcorn Box",
+  "description": "A cheap, giant box of popcorn that lasts for ages and makes people thirsty.",
+  "model": "popcorn-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.2,
+  "cost": 56000,
+  "runningCost": 50,
+  "colour": "#d93636",
+  "serviceSeconds": 3,
+  "product": {
+    "kind": "food",
+    "name": "Popcorn",
+    "cost": 25,
+    "price": 300,
+    "worth": 360,
+    "model": "popcorn",
+    "lasts": 75,
+    "bites": 10,
+    "satisfies": {
+      "hunger": 22,
+      "thirst": -16
+    },
+    "delight": 4,
+    "demand": {
+      "sunny": 1,
+      "cloudy": 1.1,
+      "rainy": 1
+    },
+    "stock": 60
+  },
+  "research": {
+    "cost": 10000,
+    "after": ["candyfloss-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

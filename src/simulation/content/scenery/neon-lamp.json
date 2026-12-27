@@ -1,0 +1,19 @@
+{
+  "id": "neon-lamp",
+  "name": "Neon Lamp",
+  "description": "A black post that bends into a ring of pink and blue light.",
+  "model": "neon-lamp",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.4,
+  "solid": 0.35,
+  "cost": 5500,
+  "colour": "#29d8ff",
+  "placing": "ground",
+  "light": {
+    "colour": "#8ae6ff",
+    "radius": 10
+  }
+}

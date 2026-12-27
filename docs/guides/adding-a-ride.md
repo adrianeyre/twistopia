@@ -75,14 +75,15 @@ If a Ride almost fits an engine, extend the engine for all its Rides. Do not add
 
 These are JSON files too, in `stalls/`, `facilities/` and `scenery/` beside the Rides, with the same schema file. None of them needs new code. Each needs a [picture](models-and-materials.md#pictures-in-the-menus) too.
 
-- A Facility lists the `places` where people stand, sit or go inside.
+- A Facility lists the `places` where people stand, sit or go inside, each with a `turn` in degrees if they should look the other way. Who goes there, and what it does for them, depends on what it `serves`. A new kind of service is the one thing here that needs code: a value in the schema, and an entry in `src/simulation/services.ts`.
 - Scenery has a `placing`: `ground` for its own tiles, `edge` for fences along the side of a tile, or `queue` for decorations over a queue line. Model an `edge` or `queue` item so that its front faces +Z.
+- Scenery with `anywhere` set to true is in the first part of the menu as well as with its themes.
 - Anything with a `light` lights the ground round it at night.
-- A Stall's product has a `kind`: `food` and `drink` meet needs, a `keepsake` is carried all day, and a `game` gives it as a prize to those who win.
+- A Stall's product has a `kind`: `food` and `drink` meet needs, a `keepsake` is carried all day, and a `game` gives it as a prize to those who win. Something to wear with `keepsDry` set to true keeps the rain off.
 
 ## A theme for zones
 
-A theme is a JSON file in `themes/`. It has a colour for the edges of its zones, the paving, kerbs and railings of its paths, and the IDs of its fence, its lamp and at least eight other pieces of scenery. The build menu lists those pieces under the theme's name. `check:definitions` fails if any of them is missing.
+A theme is a JSON file in `themes/`. It has a colour for the edges of its zones, the paving, kerbs and railings of its paths, and the IDs of its fence, its lamp and at least eight other pieces of scenery. Themes can share scenery, but each has at least two pieces of its own, and no two have both the same fence and the same lamp. The build menu lists those pieces under the theme's name. `check:definitions` fails if any of them is missing.
 
 ## A Coaster
 

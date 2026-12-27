@@ -24,17 +24,6 @@ Some Rides give you more to do:
 
 **Bridge** and **Underpass** take a path across a Coaster's track. Drag from one side of the track to the other, and the game works out the height and the slopes.
 
-## Your own Coaster
-
-1. Choose **Coasters**, then one of the ten kinds under **Build your own**, and place it.
-2. Pick a **Start building**, such as a castle wall, a beehive or a crystal cave. You can change it later, and it is free.
-3. Add pieces one at a time: track, lift hills, brakes, launches, loops, corkscrews and barrel rolls. Track can turn, climb and bank as you like, and each piece is shown before you pay for it.
-4. When the end is near the start, choose **Close the circuit**, and then run the test.
-
-## A bigger park
-
-**Buy land** shows a map of all 16 plots. You start with the four round the gate, and can buy any that touches your own. Each one costs more than the last, and land cannot be sold again.
-
 **Zones** marks out an area with a theme, which changes the look of the paths and queue lines in it.
 
 Then look after it. The buttons on the left of build view show what Visitors think, and open staff, research, loans and news. There are mechanics, cleaners and 20 different entertainers to hire. Click any Visitor, Ride, Stall or member of staff to see how they are doing.
@@ -48,6 +37,17 @@ Then look after it. The buttons on the left of build view show what Visitors thi
 **Photo** hides the menus and lets you fly a camera round the park. Pictures are saved to your device, and nothing is ever uploaded.
 
 In Career, a park whose balance stays below zero for three months in a row closes for good. The game keeps a save from the start of each of the last six months, so you can go back and try again.
+
+## Your own Coaster
+
+1. Choose **Coasters**, then one of the ten kinds under **Build your own**, and place it.
+2. Pick a **Start building**, such as a castle wall, a beehive or a crystal cave. You can change it later, and it is free.
+3. Add pieces one at a time: track, lift hills, brakes, launches, loops, corkscrews and barrel rolls. Track can turn, climb and bank as you like, and each piece is shown before you pay for it.
+4. When the end is near the start, choose **Close the circuit**, and then run the test.
+
+## A bigger park
+
+**Buy land** shows a map of all 16 plots. You start with the four round the gate, and can buy any that touches your own. Each one costs more than the last, and land cannot be sold again.
 
 ## Challenges
 

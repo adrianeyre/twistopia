@@ -92,7 +92,7 @@ Accounts, cloud saves and an online park gallery are ruled out permanently, not 
 | B4 | Terrain editing: hills, lakes and tunnels | P1 |
 | B5 | Scenery: trees, fences, lamps and queue decorations | P1 |
 | B6 | Themed zones: pirate and jungle | P1 |
-| B7 | More themed zones, including space and medieval | P2 |
+| B7 | More themed zones, including space, medieval, Wild West, under the sea, winter, ancient Egypt, candy, prehistoric and neon city | P2 |
 | B8 | Rides, Stalls and paths snap to a square grid, with 90° rotation and stepped heights | P0 |
 | B9 | Bridges and underpasses take a path from one side of a track to the other | P1 |
 | B10 | The build and staff menus show a picture of every item, made from its own 3D model | P1 |
@@ -145,7 +145,7 @@ The Avatar is in the live park. It joins real queues, and a breakdown can affect
 | S1 | First Stalls | Ice cream, burgers, drinks | P0 |
 | S2 | More food and drink | Chips, doughnuts, candyfloss, coffee, slushies | P1 |
 | S3 | Games and shops | Hook-a-duck, coconut shy, balloons, hats, souvenirs | P1 |
-| S4 | Facilities | Toilets, benches, bins, maps, first aid | P1 |
+| S4 | Facilities | Toilets, benches, bins, maps, first aid, and eleven more that each do something different | P1 |
 | S5 | Staff | Cleaners, mechanics and 20 different entertainers | P1 |
 | S6 | Stall management | Players set stock levels. Location and weather affect sales | P1 |
 

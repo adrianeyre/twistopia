@@ -19,7 +19,7 @@ import { ball, blend, egg, limb, mirrored, sculpt } from './sculpt.ts';
 
 type Point = [number, number, number];
 
-const eyes = (part: Part, at: Point, size: number, detail: Detail): void => {
+export const eyes = (part: Part, at: Point, size: number, detail: Detail): void => {
   if (detail === 2) return;
   for (const side of [-1, 1]) {
     part.add('gloss', new SphereGeometry(size, pick(detail, 10, 6, 0), pick(detail, 8, 5, 0)), {
@@ -333,7 +333,7 @@ export const BALLOONS: readonly ((detail: Detail) => Part)[] = [
 ];
 
 /** The rim of every hat, at the height where it sits on a head. */
-const BROW = 0.172;
+export const BROW = 0.172;
 
 const turned = (points: readonly (readonly [number, number])[], detail: Detail): LatheGeometry =>
   lathe(detail === 2 ? points : crisp(points, 0.004), pick(detail, 32, 16, 9));

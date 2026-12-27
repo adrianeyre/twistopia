@@ -1,4 +1,5 @@
 import { facilityDefinition } from './content/catalogue.ts';
+import { takesRubbish } from './services.ts';
 import { buildingsOf, findObject, layoutOf } from './state.ts';
 import type { Litter, ParkState } from './state.ts';
 
@@ -34,7 +35,7 @@ export function binAt(state: ParkState, tile: number): number | undefined {
   return buildingsOf(state).find(
     (object) =>
       object.kind === 'facility' &&
-      facilityDefinition(object.definition).serves === 'litter' &&
+      takesRubbish(facilityDefinition(object.definition).serves) &&
       layoutOf(state).facility(object.id)?.entry === tile &&
       !isBinFull(state, object.id),
   )?.id;

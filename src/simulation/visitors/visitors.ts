@@ -7,7 +7,6 @@ import { STEPS_PER_MONTH, STEPS_PER_SECOND, STEP_SECONDS } from '../calendar.ts'
 import { facilityDefinition, stallDefinition } from '../content/catalogue.ts';
 import type { Product } from '../content/schema.ts';
 import { clearFacility, enterFacility } from '../facilities.ts';
-import type { Service } from '../facilities.ts';
 import { FAST_PASS, offerPass } from '../fast-pass.ts';
 import { PARK_EDGE, TILE } from '../grid.ts';
 import { binAt, isBinFull } from '../litter.ts';
@@ -15,6 +14,7 @@ import { post } from '../money.ts';
 import { expectedWait, isQueueFull, joinQueue, rideWorth } from '../rides/operate.ts';
 import { isWorking } from '../rides/reliability.ts';
 import { EVENT_CROWD, eventAt } from '../seasons.ts';
+import { SERVICES } from '../services.ts';
 import { AVATAR, buildingsOf, findObject, layoutOf, roll } from '../state.ts';
 import type { ParkState } from '../state.ts';
 import { isStallFull } from '../stalls.ts';
@@ -237,23 +237,6 @@ function stallChoice(state: ParkState, visitor: Visitor, stall: PlacedStall): Ch
   };
 }
 
-/** What a Visitor wants from a Facility just now, from 0 to 100. */
-function wantOf({ needs, knowsPark }: Visitor, serves: Service): number {
-  switch (serves) {
-    case 'toilet':
-      return needs.toilet >= NEEDS.seekAt.toilet ? needs.toilet : 0;
-    case 'rest':
-      return needs.tiredness >= NEEDS.seekAt.tiredness ? needs.tiredness : 0;
-    case 'first-aid':
-      return needs.nausea >= NEEDS.seekAt.nausea ? needs.nausea : 0;
-    case 'map':
-      return knowsPark ? 0 : 25;
-    case 'litter':
-      // Rubbish is dealt with on the way past, so nobody plans a trip to a bin.
-      return 0;
-  }
-}
-
 function facilityChoice(
   state: ParkState,
   visitor: Visitor,
@@ -261,7 +244,7 @@ function facilityChoice(
 ): Choice | undefined {
   const entry = layoutOf(state).facility(facility.id)?.entry;
   const { serves } = facilityDefinition(facility.definition);
-  const wanted = wantOf(visitor, serves);
+  const wanted = SERVICES[serves].wants(visitor, { state, facility });
   if (entry === undefined || wanted === 0) return undefined;
   const tiles = tilesTo(state, visitor, entry);
   if (tiles === undefined) return undefined;
@@ -349,13 +332,15 @@ function lookAround(state: ParkState, visitor: Visitor): boolean {
 
 /** Somebody with rubbish goes out of their way to a bin, but not very far. */
 function lookForBin(state: ParkState, visitor: Visitor): void {
-  let least = CHOOSING.binReach + 1;
+  let least = Infinity;
   for (const object of buildingsOf(state)) {
     if (object.kind !== 'facility') continue;
-    if (facilityDefinition(object.definition).serves !== 'litter') continue;
+    const { binReach } = SERVICES[facilityDefinition(object.definition).serves];
+    if (binReach === undefined) continue;
     const entry = layoutOf(state).facility(object.id)?.entry;
     const tiles = entry === undefined ? undefined : tilesTo(state, visitor, entry);
-    if (tiles === undefined || tiles >= least || isBinFull(state, object.id)) continue;
+    if (tiles === undefined || tiles > binReach || tiles >= least) continue;
+    if (isBinFull(state, object.id)) continue;
     least = tiles;
     visitor.goal = { kind: 'facility', id: object.id };
   }

@@ -1,10 +1,9 @@
 import { nameOf } from '../building/objects.ts';
 import { STEPS_PER_SECOND } from '../calendar.ts';
 import { facilityDefinition, stallDefinition } from '../content/catalogue.ts';
-import { SERVICE_FOR } from '../facilities.ts';
-import type { Service } from '../facilities.ts';
 import { makeMess } from '../litter.ts';
 import { leaveQueue } from '../rides/operate.ts';
+import { SERVICES, isDry } from '../services.ts';
 import { buildingsOf, findObject, layoutOf, roll } from '../state.ts';
 import type { ParkState } from '../state.ts';
 import { weatherNow } from '../weather.ts';
@@ -46,9 +45,9 @@ function canMeet(state: ParkState, need: NeedName): boolean {
       const isReached = layout.stall(object.id)?.entry !== undefined;
       return reliefFrom(product, need) >= 20 && object.open && isStocked && isReached;
     }
-    if (object.kind !== 'facility' || need === 'hunger' || need === 'thirst') return false;
-    const serves: Service = facilityDefinition(object.definition).serves;
-    return serves === SERVICE_FOR[need] && layout.facility(object.id)?.entry !== undefined;
+    if (object.kind !== 'facility') return false;
+    const { serves } = facilityDefinition(object.definition);
+    return SERVICES[serves].meets === need && layout.facility(object.id)?.entry !== undefined;
   });
 }
 
@@ -71,7 +70,7 @@ function stepNeeds(state: ParkState, visitor: Visitor): void {
     const away = NEEDS.usualHappiness - visitor.happiness;
     change = Math.sign(away) * Math.min(Math.abs(away), drift);
   }
-  if (weatherNow(state) === 'rainy' && isOutAndAbout(visitor)) {
+  if (weatherNow(state) === 'rainy' && isOutAndAbout(visitor) && !isDry(visitor)) {
     change += NEEDS.events.rainPerMinute / 60;
     if (roll(state) < 0.01) think(state, visitor, 'wet');
   }

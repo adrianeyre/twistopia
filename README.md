@@ -12,7 +12,8 @@ A free 3D theme park game that runs in your browser. Design a park from above, t
 
 - **200 Rides**, of which 50 are roller coasters. Ride every one of them yourself.
 - **A track editor** to design your own Coasters, with ratings from a test run.
-- **14 Stalls**, five Facilities, and pirate, jungle, space and medieval zones.
+- **20 Stalls** and 16 Facilities, from a pizza oven to a foot spa.
+- **Eleven themes for zones**: pirate, jungle, space, medieval, Wild West, under the sea, winter, ancient Egypt, candy, prehistoric and neon city.
 - **Things going on**: Halloween, Christmas, fireworks, fast passes and mini-games.
 - **Pictures to keep**, from photo mode and from the best moments of a ride.
 - **Staff** to hire: mechanics, cleaners and 20 different entertainers.
@@ -329,7 +330,7 @@ Every model is made by the project's own code. Each has [a page of its own](docs
 </details>
 
 <details>
-<summary><strong>Stalls</strong> (14)</summary>
+<summary><strong>Stalls</strong> (20)</summary>
 
 - [Balloon Barrow](docs/models/stalls/balloon-stall.md)
 - [Burger Bar](docs/models/stalls/burger-stall.md)
@@ -342,14 +343,20 @@ Every model is made by the project's own code. Each has [a page of its own](docs
 - [Hat Stand](docs/models/stalls/hat-stall.md)
 - [Hook-a-Duck](docs/models/stalls/hook-a-duck.md)
 - [Ice Cream Parlour](docs/models/stalls/ice-cream-stall.md)
+- [Mole Mallet](docs/models/stalls/mole-mallet.md)
+- [Pizza Oven](docs/models/stalls/pizza-stall.md)
+- [Popcorn Box](docs/models/stalls/popcorn-stall.md)
 - [Shooting Gallery](docs/models/stalls/shooting-gallery.md)
 - [Slush Igloo](docs/models/stalls/slush-stall.md)
+- [Smoothie Pineapple](docs/models/stalls/smoothie-stall.md)
 - [Souvenir Chalet](docs/models/stalls/souvenir-stall.md)
+- [Mint Teapot](docs/models/stalls/tea-stall.md)
+- [Umbrella Stand](docs/models/stalls/umbrella-stall.md)
 
 </details>
 
 <details>
-<summary><strong>Things to buy and win</strong> (14)</summary>
+<summary><strong>Things to buy and win</strong> (20)</summary>
 
 - [Balloon](docs/models/products/balloon.md)
 - [Burger](docs/models/products/burger.md)
@@ -362,25 +369,42 @@ Every model is made by the project's own code. Each has [a page of its own](docs
 - [Hat](docs/models/products/hat.md)
 - [Cuddly duck](docs/models/products/cuddly-duck.md)
 - [Ice cream](docs/models/products/ice-cream.md)
+- [Cuddly mole](docs/models/products/cuddly-mole.md)
+- [Pizza slice](docs/models/products/pizza-slice.md)
+- [Popcorn](docs/models/products/popcorn.md)
 - [Cuddly bear](docs/models/products/cuddly-bear.md)
 - [Slush](docs/models/products/slush.md)
+- [Smoothie](docs/models/products/smoothie.md)
 - [Souvenir bag](docs/models/products/souvenir-bag.md)
+- [Mint tea](docs/models/products/mint-tea.md)
+- [Umbrella hat](docs/models/products/umbrella-hat.md)
 
 </details>
 
 <details>
-<summary><strong>Facilities</strong> (5)</summary>
+<summary><strong>Facilities</strong> (16)</summary>
 
 - [Bench](docs/models/facilities/bench.md)
 - [Bin](docs/models/facilities/bin.md)
+- [Cash Machine](docs/models/facilities/cash-machine.md)
+- [Drinking Fountain](docs/models/facilities/drinking-fountain.md)
 - [First Aid](docs/models/facilities/first-aid.md)
+- [Foot Spa](docs/models/facilities/foot-spa.md)
+- [Help Desk](docs/models/facilities/help-desk.md)
+- [Lockers](docs/models/facilities/lockers.md)
+- [Misting Arch](docs/models/facilities/misting-arch.md)
 - [Park Map](docs/models/facilities/park-map.md)
+- [Phone Point](docs/models/facilities/phone-point.md)
+- [Picnic Table](docs/models/facilities/picnic-table.md)
+- [Quiet Room](docs/models/facilities/quiet-room.md)
+- [Rain Shelter](docs/models/facilities/rain-shelter.md)
+- [Recycling Point](docs/models/facilities/recycling-point.md)
 - [Toilets](docs/models/facilities/toilets.md)
 
 </details>
 
 <details>
-<summary><strong>Scenery</strong> (57)</summary>
+<summary><strong>Scenery</strong> (71)</summary>
 
 - [Alien Plant](docs/models/scenery/alien-plant.md)
 - [Astronaut Statue](docs/models/scenery/astronaut-statue.md)
@@ -388,18 +412,26 @@ Every model is made by the project's own code. Each has [a page of its own](docs
 - [Banana Plant](docs/models/scenery/banana-plant.md)
 - [Banner Pole](docs/models/scenery/banner-pole.md)
 - [Beached Boat](docs/models/scenery/beached-boat.md)
+- [Bone Fence](docs/models/scenery/bone-fence.md)
+- [Candy Cane Fence](docs/models/scenery/candy-cane-fence.md)
 - [Castle Tower](docs/models/scenery/castle-tower.md)
 - [Castle Wall](docs/models/scenery/castle-wall.md)
+- [Coral Arch](docs/models/scenery/coral-arch.md)
 - [Crow's Nest](docs/models/scenery/crows-nest.md)
 - [Crystal Cluster](docs/models/scenery/crystal-cluster.md)
+- [Dinosaur Skeleton](docs/models/scenery/dinosaur-skeleton.md)
 - [Firework Battery](docs/models/scenery/firework-battery.md)
 - [Flower Bed](docs/models/scenery/flower-bed.md)
 - [Flower Planter](docs/models/scenery/flower-planter.md)
 - [Giant Anchor](docs/models/scenery/giant-anchor.md)
+- [Gingerbread House](docs/models/scenery/gingerbread-house.md)
 - [Globe Lamp](docs/models/scenery/globe-lamp.md)
+- [Great Sphinx](docs/models/scenery/great-sphinx.md)
 - [Hay and Barrels](docs/models/scenery/hay-and-barrels.md)
+- [Icicle Fence](docs/models/scenery/icicle-fence.md)
 - [Iron Brazier](docs/models/scenery/iron-brazier.md)
 - [Iron Fence](docs/models/scenery/iron-fence.md)
+- [Jellyfish Lamp](docs/models/scenery/jellyfish-lamp.md)
 - [Jungle Totem](docs/models/scenery/jungle-totem.md)
 - [Kapok Tree](docs/models/scenery/kapok-tree.md)
 - [Knight Statue](docs/models/scenery/knight-statue.md)
@@ -412,7 +444,10 @@ Every model is made by the project's own code. Each has [a page of its own](docs
 - [Moon Buggy](docs/models/scenery/moon-buggy.md)
 - [Moon Crater](docs/models/scenery/moon-crater.md)
 - [Moon Rocket](docs/models/scenery/moon-rocket.md)
+- [Neon Lamp](docs/models/scenery/neon-lamp.md)
+- [Neon Tower](docs/models/scenery/neon-tower.md)
 - [Oak Tree](docs/models/scenery/oak-tree.md)
+- [Obelisk](docs/models/scenery/obelisk.md)
 - [Palm Tree](docs/models/scenery/palm-tree.md)
 - [Picket Fence](docs/models/scenery/picket-fence.md)
 - [Pine Tree](docs/models/scenery/pine-tree.md)
@@ -431,6 +466,7 @@ Every model is made by the project's own code. Each has [a page of its own](docs
 - [Siege Catapult](docs/models/scenery/siege-catapult.md)
 - [Silver Birch](docs/models/scenery/silver-birch.md)
 - [Skull Rock](docs/models/scenery/skull-rock.md)
+- [Snowman Family](docs/models/scenery/snowman-family.md)
 - [Stone Tiger](docs/models/scenery/stone-tiger.md)
 - [Stone Well](docs/models/scenery/stone-well.md)
 - [Sword in the Stone](docs/models/scenery/sword-in-stone.md)
@@ -439,6 +475,8 @@ Every model is made by the project's own code. Each has [a page of its own](docs
 - [Spiral Topiary](docs/models/scenery/topiary.md)
 - [Treasure Chest](docs/models/scenery/treasure-chest.md)
 - [Tree Fern](docs/models/scenery/tree-fern.md)
+- [Wagon-Wheel Fence](docs/models/scenery/wagon-fence.md)
+- [Water Tower](docs/models/scenery/water-tower.md)
 
 </details>
 

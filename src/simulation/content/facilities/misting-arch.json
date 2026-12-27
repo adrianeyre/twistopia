@@ -1,0 +1,42 @@
+{
+  "id": "misting-arch",
+  "name": "Misting Arch",
+  "description": "Cool mist for hot Visitors on sunny days.",
+  "model": "misting-arch",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.4,
+  "cost": 64000,
+  "runningCost": 45,
+  "colour": "#39b8c8",
+  "serves": "cooling",
+  "capacity": 3,
+  "seconds": 6,
+  "places": [
+    {
+      "x": -0.62,
+      "y": 0,
+      "z": 0.1,
+      "turn": 180
+    },
+    {
+      "x": 0.0,
+      "y": 0,
+      "z": 0.1,
+      "turn": 180
+    },
+    {
+      "x": 0.62,
+      "y": 0,
+      "z": 0.1,
+      "turn": 180
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 13000,
+    "after": ["drinking-fountain"]
+  }
+}

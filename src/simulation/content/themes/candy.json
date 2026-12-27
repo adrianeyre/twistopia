@@ -1,0 +1,35 @@
+{
+  "id": "candy",
+  "name": "Candy",
+  "description": "Pink sugar tiles, chocolate queues and a house that is good enough to eat.",
+  "colour": "#ff8fc8",
+  "paving": {
+    "path": {
+      "style": "tiles",
+      "rows": 6,
+      "tones": ["#ffb3d6", "#fff4f8"],
+      "gaps": "#f07fb4"
+    },
+    "queue": {
+      "style": "bricks",
+      "rows": 6,
+      "tones": ["#7a4526", "#874e2c", "#6b3a1e", "#8f5633"],
+      "gaps": "#f3d9b4"
+    }
+  },
+  "kerb": "#fff1f6",
+  "rail": "#ffffff",
+  "post": "#e2344a",
+  "fence": "candy-cane-fence",
+  "lamp": "globe-lamp",
+  "scenery": [
+    "gingerbread-house",
+    "flower-bed",
+    "flower-planter",
+    "topiary",
+    "crystal-cluster",
+    "market-cart",
+    "oak-tree",
+    "lily-pond"
+  ]
+}

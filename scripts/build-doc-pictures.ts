@@ -26,6 +26,7 @@ const MODELS = [
     'drink',
   ],
   ...['hat', 'ice-cream', 'slush', 'souvenir-bag', 'toy-monkey'],
+  ...['cuddly-mole', 'mint-tea', 'pizza-slice', 'popcorn', 'smoothie', 'umbrella-hat'],
   ...['balloon-bunch', 'litter', 'park-gate', 'season-pumpkins', 'season-tree', 'sick'],
 ];
 
@@ -69,6 +70,8 @@ const CAMERAS: Readonly<Record<string, string>> = {
   balloon: '0,12,4.2',
   'cuddly-bear': '205,15,4',
   hat: '0,18,4.6',
+  'cuddly-mole': '205,15,4',
+  'umbrella-hat': '0,18,4.6',
   'souvenir-bag': '30,18,3.2',
 };
 

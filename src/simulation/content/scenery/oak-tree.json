@@ -11,5 +11,6 @@
   "solid": 0.4,
   "cost": 6000,
   "colour": "#4c8b45",
-  "placing": "ground"
+  "placing": "ground",
+  "anywhere": true
 }

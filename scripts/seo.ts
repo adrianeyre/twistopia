@@ -28,7 +28,7 @@ export const llmsTxt = (): string => `# Twistopia
 
 > ${DESCRIPTION}
 
-There are 200 rides, of which 50 are roller coasters, and 14 stalls. Career, Sandbox and five Challenges are three ways to play. Parks are saved in the browser. There is no account, no download and no tracking. It works with a keyboard and mouse or by touch, and needs a current version of Chrome, Edge, Firefox or Safari, with WebGL 2.
+There are 200 rides, of which 50 are roller coasters, and 20 stalls. Career, Sandbox and five Challenges are three ways to play. Parks are saved in the browser. There is no account, no download and no tracking. It works with a keyboard and mouse or by touch, and needs a current version of Chrome, Edge, Firefox or Safari, with WebGL 2.
 
 - [Play Twistopia](${SITE}/)
 - [Source code and documentation](${REPOSITORY})

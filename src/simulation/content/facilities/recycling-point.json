@@ -1,0 +1,39 @@
+{
+  "id": "recycling-point",
+  "name": "Recycling Point",
+  "description": "Visitors go further to use it than a bin, and the park is paid for what they bring.",
+  "model": "recycling-point",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.3,
+  "cost": 34000,
+  "runningCost": 10,
+  "colour": "#3c9a5f",
+  "serves": "recycling",
+  "capacity": 45,
+  "seconds": 2,
+  "places": [
+    {
+      "x": -0.8,
+      "y": 0,
+      "z": 1.35
+    },
+    {
+      "x": 0.0,
+      "y": 0,
+      "z": 1.35
+    },
+    {
+      "x": 0.8,
+      "y": 0,
+      "z": 1.35
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 10000,
+    "after": ["bin"]
+  }
+}

@@ -14,5 +14,6 @@
   "light": {
     "colour": "#cfe4ff",
     "radius": 6
-  }
+  },
+  "anywhere": true
 }

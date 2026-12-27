@@ -12,6 +12,7 @@ import {
   isInspectionDue,
   releaseHold,
 } from '../rides/reliability.ts';
+import { takesRubbish } from '../services.ts';
 import { buildingsOf, findObject, layoutOf, roll } from '../state.ts';
 import type { ParkState } from '../state.ts';
 import { placeOnTile } from '../visitors/crowd.ts';
@@ -209,7 +210,7 @@ function workFor(state: ParkState, role: Role): Task[][] {
       if (object.kind !== 'facility') return [];
       const { serves, capacity } = facilityDefinition(object.definition);
       const rubbish = state.facilities[object.id]?.rubbish ?? 0;
-      const isFull = serves === 'litter' && rubbish >= capacity * STAFF_SETTINGS.emptyAt;
+      const isFull = takesRubbish(serves) && rubbish >= capacity * STAFF_SETTINGS.emptyAt;
       return isFull ? [{ kind: 'empty', id: object.id }] : [];
     });
     const dirty = Object.keys(state.litter).map((key): Task => ({

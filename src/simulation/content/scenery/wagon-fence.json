@@ -1,0 +1,14 @@
+{
+  "id": "wagon-fence",
+  "name": "Wagon-Wheel Fence",
+  "description": "Rough rails with half a wagon wheel in every length.",
+  "model": "wagon-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 1300,
+  "colour": "#8f5f35",
+  "placing": "edge"
+}

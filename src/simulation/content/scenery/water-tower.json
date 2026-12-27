@@ -1,0 +1,14 @@
+{
+  "id": "water-tower",
+  "name": "Water Tower",
+  "description": "A leaky wooden tank on tall legs, with a wind pump beside it.",
+  "model": "water-tower",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 7.7,
+  "cost": 30000,
+  "colour": "#a8683a",
+  "placing": "ground"
+}

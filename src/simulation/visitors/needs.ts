@@ -82,8 +82,30 @@ export const CHOOSING = {
   playAgain: 0.6,
   /** Food that takes away less of a need than this is not what a Visitor looks for to meet it. */
   worthwhile: 15,
+} as const;
+
+/** What each kind of Facility does, apart from those that simply meet one need in full. */
+export const SERVICE_SETTINGS = {
   /** Tiles that somebody walks to reach a bin. */
-  binReach: 10,
+  litter: { reach: 10 },
+  /** Pennies that the park gets for each thing, and the happiness of having done some good. */
+  recycling: { reach: 20, worth: 15, happiness: 3 },
+  water: { thirst: 30, toilet: 6 },
+  /** `from` is the tiredness at which somebody would rather eat sitting down. */
+  picnic: { from: 20, tiredness: 40, happiness: 6 },
+  /** Somebody with fewer pennies than this takes out some more. */
+  cash: { below: 1_500, pennies: 3_000 },
+  /** `most` is as happy as it can make anybody. */
+  shelter: { happiness: 5, most: 75 },
+  lockers: { tiredness: 15 },
+  cooling: { from: 35, thirst: 15, happiness: 4, most: 85 },
+  quiet: { below: 45, happiness: 22, most: 65, tiredness: 20 },
+  /** Happiness for each complaint that somebody listens to. */
+  help: { complaints: 2, happiness: 4 },
+  /** The share of Visitors whose phone runs down, and when in the visit it matters, in seconds. */
+  charging: { share: 0.5, within: 75, happiness: 50, seconds: 60 },
+  /** Metres per second. */
+  spa: { below: 1.45, pace: 1.8, tiredness: 10 },
 } as const;
 
 export interface Needs {

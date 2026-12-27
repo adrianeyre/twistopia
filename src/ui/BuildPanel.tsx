@@ -14,6 +14,7 @@ import {
   THEMES,
   blueprint,
 } from '../simulation/content/catalogue.ts';
+import type { SceneryDefinition } from '../simulation/content/schema.ts';
 import { LEVEL_HEIGHT, turned } from '../simulation/grid.ts';
 import { formatMoney } from '../simulation/money.ts';
 import { buildLock } from '../simulation/research.ts';
@@ -111,17 +112,24 @@ const zones = (): Entry[] => [
   zone(null, 'Clear zone', 'Drag over an area to make it plain again.', '#c9b592'),
 ];
 
-/** Scenery that suits anywhere, and then the scenery of each theme together. */
+/**
+ * Scenery that suits anywhere, and then the scenery of each theme together. A piece that several
+ * themes share is listed with each of them.
+ */
 function scenery(): Entry[] {
-  const list = SCENERY.map((definition) => {
-    const theme = THEMES.find(({ fence, lamp, scenery: others }) =>
-      [fence, lamp, ...others].includes(definition.id),
-    );
-    return { ...entry('scenery')(definition), group: theme?.name ?? 'Anywhere' };
-  });
-  return ['Anywhere', ...THEMES.map(({ name }) => name)].flatMap((group) =>
-    list.filter((each) => each.group === group),
-  );
+  const themed = THEMES.map(({ name, fence, lamp, scenery: others }) => ({
+    group: name,
+    ids: new Set([fence, lamp, ...others]),
+  }));
+  const listed = (group: string, isIn: (definition: SceneryDefinition) => boolean): Entry[] =>
+    SCENERY.filter(isIn).map((definition) => ({ ...entry('scenery')(definition), group }));
+  return [
+    ...listed(
+      'Anywhere',
+      ({ id, anywhere }) => anywhere === true || !themed.some(({ ids }) => ids.has(id)),
+    ),
+    ...themed.flatMap(({ group, ids }) => listed(group, ({ id }) => ids.has(id))),
+  ];
 }
 
 /** Read when it is opened, so a new definition appears here by itself. */

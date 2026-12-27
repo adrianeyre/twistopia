@@ -1,0 +1,45 @@
+{
+  "id": "tea-stall",
+  "name": "Mint Teapot",
+  "description": "Peppermint tea that settles the stomach after a wild Ride.",
+  "model": "tea-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.8,
+  "cost": 58000,
+  "runningCost": 55,
+  "colour": "#3f9a86",
+  "serviceSeconds": 4,
+  "product": {
+    "kind": "drink",
+    "name": "Mint tea",
+    "cost": 45,
+    "price": 340,
+    "worth": 400,
+    "model": "mint-tea",
+    "lasts": 55,
+    "bites": 6,
+    "satisfies": {
+      "hunger": 0,
+      "thirst": 34,
+      "tiredness": 12,
+      "nausea": 45
+    },
+    "demand": {
+      "sunny": 0.7,
+      "cloudy": 1.1,
+      "rainy": 1.5
+    },
+    "stock": 50
+  },
+  "research": {
+    "cost": 12000,
+    "after": ["coffee-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

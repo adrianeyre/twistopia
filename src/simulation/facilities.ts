@@ -1,16 +1,12 @@
 import type { PlacedFacility } from './building/objects.ts';
 import { STEPS_PER_SECOND, STEP_SECONDS } from './calendar.ts';
 import { facilityDefinition } from './content/catalogue.ts';
-import type { FacilityDefinition } from './content/schema.ts';
+import { SERVICES, takesRubbish } from './services.ts';
 import { buildingsOf, layoutOf } from './state.ts';
 import type { FacilityState, ParkState } from './state.ts';
 import { sendBackToPath, visitorOf } from './visitors/crowd.ts';
-import { NEEDS } from './visitors/needs.ts';
-import { think } from './visitors/thoughts.ts';
 import { moveTowards } from './visitors/visitor.ts';
 import type { Visitor } from './visitors/visitor.ts';
-
-export type Service = FacilityDefinition['serves'];
 
 export const createFacilityRuntime = (): FacilityState => ({ users: [], used: 0, rubbish: 0 });
 
@@ -19,7 +15,7 @@ function freePlace(state: ParkState, facility: PlacedFacility): number | undefin
   const { capacity } = facilityDefinition(facility.definition);
   const taken = new Set(state.facilities[facility.id]?.users.map(({ place }) => place));
   // A bin's capacity is rubbish, not people, and anybody can reach it.
-  if (facilityDefinition(facility.definition).serves === 'litter') return taken.size;
+  if (takesRubbish(facilityDefinition(facility.definition).serves)) return taken.size;
   return Array.from({ length: capacity }, (_, place) => place).find((place) => !taken.has(place));
 }
 
@@ -46,31 +42,6 @@ export function clearFacility(state: ParkState, id: number): void {
   for (const { who } of runtime?.users.splice(0) ?? []) sendBackToPath(state, who);
 }
 
-/** Does for a Visitor what the Facility is there for. */
-function serve(state: ParkState, runtime: FacilityState, serves: Service, visitor: Visitor): void {
-  const { needs } = visitor;
-  runtime.used++;
-  switch (serves) {
-    case 'toilet':
-      needs.toilet = 0;
-      break;
-    case 'rest':
-      needs.tiredness = Math.max(0, needs.tiredness - 60);
-      break;
-    case 'first-aid':
-      needs.nausea = 0;
-      break;
-    case 'litter':
-      if (visitor.dropAt !== null) runtime.rubbish++;
-      visitor.dropAt = null;
-      break;
-    case 'map':
-      visitor.knowsPark = true;
-      think(state, visitor, 'found-map');
-      break;
-  }
-}
-
 /** Turns somebody at a Facility to face the path, or the Facility itself. */
 function face(state: ParkState, facility: PlacedFacility, visitor: Visitor, outwards: boolean) {
   const entry = layoutOf(state).facility(facility.id)?.entry;
@@ -87,7 +58,7 @@ export function stepFacilities(state: ParkState): void {
     if (facility.kind !== 'facility') continue;
     const runtime = state.facilities[facility.id];
     if (!runtime || runtime.users.length === 0) continue;
-    const { serves, seconds, pose } = facilityDefinition(facility.definition);
+    const { serves, seconds, pose, places } = facilityDefinition(facility.definition);
     const finished = new Set<number>();
     for (const user of runtime.users) {
       const visitor = visitorOf(state, user.who);
@@ -102,9 +73,12 @@ export function stepFacilities(state: ParkState): void {
         user.since = state.step;
         visitor.activity = pose === 'sit' ? 'sitting' : pose === 'inside' ? 'inside' : 'using';
         face(state, facility, visitor, pose !== 'stand');
+        const turn = places[user.place % places.length]?.turn ?? 0;
+        visitor.heading += (turn * Math.PI) / 180;
       }
       if (state.step - user.since < seconds * STEPS_PER_SECOND) continue;
-      serve(state, runtime, serves, visitor);
+      runtime.used++;
+      SERVICES[serves].give(visitor, { state, facility, runtime, visitor });
       finished.add(user.who);
       sendBackToPath(state, user.who);
     }
@@ -117,10 +91,3 @@ export function stepFacilities(state: ParkState): void {
     }
   }
 }
-
-/** Which kind of Facility meets each need. */
-export const SERVICE_FOR = {
-  tiredness: 'rest',
-  nausea: 'first-aid',
-  toilet: 'toilet',
-} as const satisfies Partial<Record<keyof typeof NEEDS.perMinute, Service>>;

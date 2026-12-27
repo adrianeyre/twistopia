@@ -93,6 +93,13 @@ export interface ThoughtCount {
 /** Thoughts older than this no longer count, in steps. */
 const RECENT = 90 * 60;
 
+/** How many things have gone wrong for a Visitor lately. */
+export const complaintsOf = (
+  { step }: Pick<ParkState, 'step'>,
+  { thoughts }: Pick<Visitor, 'thoughts'>,
+): number =>
+  thoughts.filter((thought) => !isGoodThought(thought) && step - thought.step < RECENT).length;
+
 /** The most common thoughts in the park now, with the most common first. */
 export function commonThoughts({ visitors, step }: ParkState, most = 8): ThoughtCount[] {
   const counts = new Map<string, { text: string; good: boolean; count: number }>();

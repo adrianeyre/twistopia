@@ -2,7 +2,7 @@
 
 # 3D models
 
-Everything in Twistopia that has a 3D model: 322 pages for 425 files. Each page has a picture, the numbers that the game uses, and the size and parts of its files.
+Everything in Twistopia that has a 3D model: 359 pages for 462 files. Each page has a picture, the numbers that the game uses, and the size and parts of its files.
 
 Every model is [built by code](../guides/models-and-materials.md).
 
@@ -262,22 +262,28 @@ Everything that is not a Coaster, from carousels to walk-throughs.
 
 Where Visitors buy food, drink and keepsakes, or play a game.
 
-| Name                                           | About                                                                      |
-| ---------------------------------------------- | -------------------------------------------------------------------------- |
-| [Balloon Barrow](stalls/balloon-stall.md)      | Bright balloons on strings, which can be seen all over the park.           |
-| [Burger Bar](stalls/burger-stall.md)           | Burgers grilled to order.                                                  |
-| [Candyfloss Cart](stalls/candyfloss-stall.md)  | Spun sugar that fills nobody up, but cheers everybody up.                  |
-| [Chip Van](stalls/chip-stall.md)               | Hot, salty chips from an old van. They make people thirsty.                |
-| [Coconut Shy](stalls/coconut-shy.md)           | Throw a ball at the coconuts. They are harder to knock off than they look. |
-| [Coffee Cup](stalls/coffee-stall.md)           | Hot coffee that wakes tired Visitors up. It sells best in the rain.        |
-| [Doughnut Dome](stalls/doughnut-stall.md)      | Warm ring doughnuts, iced and covered in sprinkles.                        |
-| [Drinks Kiosk](stalls/drinks-stall.md)         | Cold drinks with a stripy straw.                                           |
-| [Hat Stand](stalls/hat-stall.md)               | Silly hats and smart hats, which people wear for the rest of the day.      |
-| [Hook-a-Duck](stalls/hook-a-duck.md)           | Fish out a floating duck, and sometimes win a cuddly one.                  |
-| [Ice Cream Parlour](stalls/ice-cream-stall.md) | Whipped ice cream in a crisp cone.                                         |
-| [Shooting Gallery](stalls/shooting-gallery.md) | Knock down tin stars and ducks with a cork gun.                            |
-| [Slush Igloo](stalls/slush-stall.md)           | Icy fruit slush for hot days. Hardly anybody wants one in the rain.        |
-| [Souvenir Chalet](stalls/souvenir-stall.md)    | Gifts to take home, in a smart bag.                                        |
+| Name                                           | About                                                                          |
+| ---------------------------------------------- | ------------------------------------------------------------------------------ |
+| [Balloon Barrow](stalls/balloon-stall.md)      | Bright balloons on strings, which can be seen all over the park.               |
+| [Burger Bar](stalls/burger-stall.md)           | Burgers grilled to order.                                                      |
+| [Candyfloss Cart](stalls/candyfloss-stall.md)  | Spun sugar that fills nobody up, but cheers everybody up.                      |
+| [Chip Van](stalls/chip-stall.md)               | Hot, salty chips from an old van. They make people thirsty.                    |
+| [Coconut Shy](stalls/coconut-shy.md)           | Throw a ball at the coconuts. They are harder to knock off than they look.     |
+| [Coffee Cup](stalls/coffee-stall.md)           | Hot coffee that wakes tired Visitors up. It sells best in the rain.            |
+| [Doughnut Dome](stalls/doughnut-stall.md)      | Warm ring doughnuts, iced and covered in sprinkles.                            |
+| [Drinks Kiosk](stalls/drinks-stall.md)         | Cold drinks with a stripy straw.                                               |
+| [Hat Stand](stalls/hat-stall.md)               | Silly hats and smart hats, which people wear for the rest of the day.          |
+| [Hook-a-Duck](stalls/hook-a-duck.md)           | Fish out a floating duck, and sometimes win a cuddly one.                      |
+| [Ice Cream Parlour](stalls/ice-cream-stall.md) | Whipped ice cream in a crisp cone.                                             |
+| [Mole Mallet](stalls/mole-mallet.md)           | Six moles, one mallet and very little time. The moles usually win.             |
+| [Pizza Oven](stalls/pizza-stall.md)            | Slices from a wood-fired oven. One of them fills almost anybody up.            |
+| [Popcorn Box](stalls/popcorn-stall.md)         | A cheap, giant box of popcorn that lasts for ages and makes people thirsty.    |
+| [Shooting Gallery](stalls/shooting-gallery.md) | Knock down tin stars and ducks with a cork gun.                                |
+| [Slush Igloo](stalls/slush-stall.md)           | Icy fruit slush for hot days. Hardly anybody wants one in the rain.            |
+| [Smoothie Pineapple](stalls/smoothie-stall.md) | Thick fruit smoothies from inside a pineapple. They are food and drink in one. |
+| [Souvenir Chalet](stalls/souvenir-stall.md)    | Gifts to take home, in a smart bag.                                            |
+| [Mint Teapot](stalls/tea-stall.md)             | Peppermint tea that settles the stomach after a wild Ride.                     |
+| [Umbrella Stand](stalls/umbrella-stall.md)     | Umbrella hats that keep the rain off for the rest of the day.                  |
 
 ## Things to buy and win
 
@@ -296,85 +302,116 @@ What each Stall sells. People carry them round the park.
 | [Hat](products/hat.md)                   | Sold at the Hat Stand.             |
 | [Cuddly duck](products/cuddly-duck.md)   | The prize at the Hook-a-Duck.      |
 | [Ice cream](products/ice-cream.md)       | Sold at the Ice Cream Parlour.     |
+| [Cuddly mole](products/cuddly-mole.md)   | The prize at the Mole Mallet.      |
+| [Pizza slice](products/pizza-slice.md)   | Sold at the Pizza Oven.            |
+| [Popcorn](products/popcorn.md)           | Sold at the Popcorn Box.           |
 | [Cuddly bear](products/cuddly-bear.md)   | The prize at the Shooting Gallery. |
 | [Slush](products/slush.md)               | Sold at the Slush Igloo.           |
+| [Smoothie](products/smoothie.md)         | Sold at the Smoothie Pineapple.    |
 | [Souvenir bag](products/souvenir-bag.md) | Sold at the Souvenir Chalet.       |
+| [Mint tea](products/mint-tea.md)         | Sold at the Mint Teapot.           |
+| [Umbrella hat](products/umbrella-hat.md) | Sold at the Umbrella Stand.        |
 
 ## Facilities
 
 What keeps Visitors comfortable and the park clean.
 
-| Name                                 | About                                                   |
-| ------------------------------------ | ------------------------------------------------------- |
-| [Bench](facilities/bench.md)         | Somewhere to sit down for a moment.                     |
-| [Bin](facilities/bin.md)             | Keeps rubbish off the paths until a cleaner empties it. |
-| [First Aid](facilities/first-aid.md) | A nurse helps Visitors who feel ill.                    |
-| [Park Map](facilities/park-map.md)   | Shows Visitors the Rides that are too far away to see.  |
-| [Toilets](facilities/toilets.md)     | A small tiled block with room for six people.           |
+| Name                                                 | About                                                                               |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| [Bench](facilities/bench.md)                         | Somewhere to sit down for a moment.                                                 |
+| [Bin](facilities/bin.md)                             | Keeps rubbish off the paths until a cleaner empties it.                             |
+| [Cash Machine](facilities/cash-machine.md)           | Visitors who are nearly out of money take out some more to spend.                   |
+| [Drinking Fountain](facilities/drinking-fountain.md) | Free water for thirsty Visitors. It does less than a drink from a Stall.            |
+| [First Aid](facilities/first-aid.md)                 | A nurse helps Visitors who feel ill.                                                |
+| [Foot Spa](facilities/foot-spa.md)                   | Warm bubbles for tired feet. Slow Visitors walk faster for the rest of the day.     |
+| [Help Desk](facilities/help-desk.md)                 | Somebody kind listens to complaints, puts things right and explains the park.       |
+| [Lockers](facilities/lockers.md)                     | Somewhere to leave a prize or a bag, so that there is an arm free for another.      |
+| [Misting Arch](facilities/misting-arch.md)           | Cool mist for hot Visitors on sunny days.                                           |
+| [Park Map](facilities/park-map.md)                   | Shows Visitors the Rides that are too far away to see.                              |
+| [Phone Point](facilities/phone-point.md)             | Flat phones send people home. A quick charge lets them stay a little longer.        |
+| [Picnic Table](facilities/picnic-table.md)           | Visitors with something to eat or drink sit here to enjoy it.                       |
+| [Quiet Room](facilities/quiet-room.md)               | A calm place for Visitors who have had enough. They come out feeling better.        |
+| [Rain Shelter](facilities/rain-shelter.md)           | A dry place to wait for the rain to stop, with a cup of good cheer.                 |
+| [Recycling Point](facilities/recycling-point.md)     | Visitors go further to use it than a bin, and the park is paid for what they bring. |
+| [Toilets](facilities/toilets.md)                     | A small tiled block with room for six people.                                       |
 
 ## Scenery
 
 Plants, lights, fences and decorations.
 
-| Name                                            | About                                                                                  |
-| ----------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [Alien Plant](scenery/alien-plant.md)           | It has three eyes, and it is as curious about you as you are about it.                 |
-| [Astronaut Statue](scenery/astronaut-statue.md) | A brave explorer who waves to everybody who walks by.                                  |
-| [Bamboo Fence](scenery/bamboo-fence.md)         | Bamboo poles of different heights, tied with cord.                                     |
-| [Banana Plant](scenery/banana-plant.md)         | Broad, torn leaves over a heavy bunch of bananas.                                      |
-| [Banner Pole](scenery/banner-pole.md)           | A long banner in red and blue, with a golden tower on it.                              |
-| [Beached Boat](scenery/beached-boat.md)         | An old rowing boat, pulled up on the sand with its oars.                               |
-| [Castle Tower](scenery/castle-tower.md)         | A round tower with torches at its door and a flag at the very top.                     |
-| [Castle Wall](scenery/castle-wall.md)           | A low stone wall with battlements and painted shields.                                 |
-| [Crow's Nest](scenery/crows-nest.md)            | A tall mast with a lookout, a torn sail and a pirate flag.                             |
-| [Crystal Cluster](scenery/crystal-cluster.md)   | Tall crystals that shine from the inside.                                              |
-| [Firework Battery](scenery/firework-battery.md) | Rows of tubes full of rockets. Every night they light up the sky for everybody nearby. |
-| [Flower Bed](scenery/flower-bed.md)             | A low bed of bright summer flowers.                                                    |
-| [Flower Planter](scenery/flower-planter.md)     | A wooden tub of bright flowers.                                                        |
-| [Giant Anchor](scenery/giant-anchor.md)         | A rusty anchor with its chain, sunk into the sand.                                     |
-| [Globe Lamp](scenery/globe-lamp.md)             | Three glass globes on an iron post.                                                    |
-| [Hay and Barrels](scenery/hay-and-barrels.md)   | Bales, sacks and a barrel of apples, ready for the winter.                             |
-| [Iron Brazier](scenery/iron-brazier.md)         | A basket of glowing coals on a twisted iron post.                                      |
-| [Iron Fence](scenery/iron-fence.md)             | Black railings with gold tips.                                                         |
-| [Jungle Totem](scenery/jungle-totem.md)         | Three carved animals, standing on each other's heads.                                  |
-| [Kapok Tree](scenery/kapok-tree.md)             | A forest giant with roots like walls, and hanging vines.                               |
-| [Knight Statue](scenery/knight-statue.md)       | A knight in full armour, who has leaned on his sword for ages.                         |
-| [Lamp Post](scenery/lamp-post.md)               | An old-fashioned park lamp.                                                            |
-| [Landing Beacon](scenery/landing-beacon.md)     | A bright blue lamp on three legs, so that nobody lands on the flower beds.             |
-| [Lantern Bollard](scenery/lantern-bollard.md)   | A low lantern that lights the edge of a path.                                          |
-| [Laser Fence](scenery/laser-fence.md)           | White posts with three beams of harmless blue light between them.                      |
-| [Lily Pond](scenery/lily-pond.md)               | A still pool with giant lily pads and pink flowers.                                    |
-| [Market Cart](scenery/market-cart.md)           | Fruit, bread and cabbages under a striped awning.                                      |
-| [Moon Buggy](scenery/moon-buggy.md)             | A buggy for two, with room at the back for interesting rocks.                          |
-| [Moon Crater](scenery/moon-crater.md)           | Something fell from the sky, and it is still warm.                                     |
-| [Moon Rocket](scenery/moon-rocket.md)           | A shining rocket on its launch pad, with the ladder down and the lights on.            |
-| [Oak Tree](scenery/oak-tree.md)                 | A leafy tree.                                                                          |
-| [Palm Tree](scenery/palm-tree.md)               | A leaning palm for a sunnier corner.                                                   |
-| [Picket Fence](scenery/picket-fence.md)         | A white wooden fence for the edge of a path.                                           |
-| [Pine Tree](scenery/pine-tree.md)               | A tall evergreen with drooping branches.                                               |
-| [Planet Globe](scenery/planet-globe.md)         | A striped planet with brass rings and one small moon.                                  |
-| [Queue Bunting](scenery/queue-bunting.md)       | Rows of flags over a queue line.                                                       |
-| [Queue Lanterns](scenery/queue-lanterns.md)     | Paper lanterns hung over a queue line.                                                 |
-| [Queue Screen](scenery/queue-screen.md)         | A picture show for people who are waiting.                                             |
-| [Rope Fence](scenery/rope-fence.md)             | Two slack ropes between wooden posts.                                                  |
-| [Ruined Columns](scenery/ruined-columns.md)     | All that is left of an old temple, covered in moss.                                    |
-| [Barrels and Crates](scenery/rum-barrels.md)    | Cargo in a heap, all tied up with rope.                                                |
-| [Satellite Dish](scenery/satellite-dish.md)     | It listens to the stars all day, and to the radio at night.                            |
-| [Ship's Cannon](scenery/ship-cannon.md)         | An iron cannon on its wooden carriage, with a pile of shot.                            |
-| [Ship's Lantern](scenery/ship-lantern.md)       | A brass lantern that hangs from a curved timber.                                       |
-| [Ship's Rail](scenery/ship-rail.md)             | Turned posts and a rope, like the side of a ship.                                      |
-| [Ship's Wheel](scenery/ship-wheel.md)           | A great spoked wheel with brass ends to its handles.                                   |
-| [Siege Catapult](scenery/siege-catapult.md)     | Loaded, wound up and pointing at nobody in particular.                                 |
-| [Silver Birch](scenery/silver-birch.md)         | A slim tree with pale bark and light leaves.                                           |
-| [Skull Rock](scenery/skull-rock.md)             | A huge skull of weathered stone. Its eyes glow at night.                               |
-| [Stone Tiger](scenery/stone-tiger.md)           | A crouching tiger on a carved block. It never moves. Probably.                         |
-| [Stone Well](scenery/stone-well.md)             | A deep well with a tiled roof, and a bucket on a rope.                                 |
-| [Sword in the Stone](scenery/sword-in-stone.md) | Everybody is welcome to give it a pull. Nobody has moved it yet.                       |
-| [Temple Head](scenery/temple-head.md)           | A stone giant who has slept under the vines for centuries.                             |
-| [Tiki Torch](scenery/tiki-torch.md)             | A carved post with a bowl of fire on its head.                                         |
-| [Spiral Topiary](scenery/topiary.md)            | A box tree clipped into a neat spiral.                                                 |
-| [Treasure Chest](scenery/treasure-chest.md)     | A chest that is too full of gold to close.                                             |
-| [Tree Fern](scenery/tree-fern.md)               | A shaggy trunk with a crown of long fronds.                                            |
+| Name                                              | About                                                                                   |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| [Alien Plant](scenery/alien-plant.md)             | It has three eyes, and it is as curious about you as you are about it.                  |
+| [Astronaut Statue](scenery/astronaut-statue.md)   | A brave explorer who waves to everybody who walks by.                                   |
+| [Bamboo Fence](scenery/bamboo-fence.md)           | Bamboo poles of different heights, tied with cord.                                      |
+| [Banana Plant](scenery/banana-plant.md)           | Broad, torn leaves over a heavy bunch of bananas.                                       |
+| [Banner Pole](scenery/banner-pole.md)             | A long banner in red and blue, with a golden tower on it.                               |
+| [Beached Boat](scenery/beached-boat.md)           | An old rowing boat, pulled up on the sand with its oars.                                |
+| [Bone Fence](scenery/bone-fence.md)               | Curved tusks and old bones, tied together with hide.                                    |
+| [Candy Cane Fence](scenery/candy-cane-fence.md)   | Red and white canes in pairs, with a sweet between each pair.                           |
+| [Castle Tower](scenery/castle-tower.md)           | A round tower with torches at its door and a flag at the very top.                      |
+| [Castle Wall](scenery/castle-wall.md)             | A low stone wall with battlements and painted shields.                                  |
+| [Coral Arch](scenery/coral-arch.md)               | A living arch of coral, where clownfish play and a giant clam keeps its pearl.          |
+| [Crow's Nest](scenery/crows-nest.md)              | A tall mast with a lookout, a torn sail and a pirate flag.                              |
+| [Crystal Cluster](scenery/crystal-cluster.md)     | Tall crystals that shine from the inside.                                               |
+| [Dinosaur Skeleton](scenery/dinosaur-skeleton.md) | A complete tyrant lizard, caught in the middle of a roar.                               |
+| [Firework Battery](scenery/firework-battery.md)   | Rows of tubes full of rockets. Every night they light up the sky for everybody nearby.  |
+| [Flower Bed](scenery/flower-bed.md)               | A low bed of bright summer flowers.                                                     |
+| [Flower Planter](scenery/flower-planter.md)       | A wooden tub of bright flowers.                                                         |
+| [Giant Anchor](scenery/giant-anchor.md)           | A rusty anchor with its chain, sunk into the sand.                                      |
+| [Gingerbread House](scenery/gingerbread-house.md) | Iced walls, a chocolate roof and a door that somebody has nibbled.                      |
+| [Globe Lamp](scenery/globe-lamp.md)               | Three glass globes on an iron post.                                                     |
+| [Great Sphinx](scenery/great-sphinx.md)           | A stone lion with the face of a pharaoh, who knows a riddle and will not tell.          |
+| [Hay and Barrels](scenery/hay-and-barrels.md)     | Bales, sacks and a barrel of apples, ready for the winter.                              |
+| [Icicle Fence](scenery/icicle-fence.md)           | Clear blue spikes of ice under a thick cap of snow.                                     |
+| [Iron Brazier](scenery/iron-brazier.md)           | A basket of glowing coals on a twisted iron post.                                       |
+| [Iron Fence](scenery/iron-fence.md)               | Black railings with gold tips.                                                          |
+| [Jellyfish Lamp](scenery/jellyfish-lamp.md)       | A glowing jellyfish that drifts above a twist of seaweed.                               |
+| [Jungle Totem](scenery/jungle-totem.md)           | Three carved animals, standing on each other's heads.                                   |
+| [Kapok Tree](scenery/kapok-tree.md)               | A forest giant with roots like walls, and hanging vines.                                |
+| [Knight Statue](scenery/knight-statue.md)         | A knight in full armour, who has leaned on his sword for ages.                          |
+| [Lamp Post](scenery/lamp-post.md)                 | An old-fashioned park lamp.                                                             |
+| [Landing Beacon](scenery/landing-beacon.md)       | A bright blue lamp on three legs, so that nobody lands on the flower beds.              |
+| [Lantern Bollard](scenery/lantern-bollard.md)     | A low lantern that lights the edge of a path.                                           |
+| [Laser Fence](scenery/laser-fence.md)             | White posts with three beams of harmless blue light between them.                       |
+| [Lily Pond](scenery/lily-pond.md)                 | A still pool with giant lily pads and pink flowers.                                     |
+| [Market Cart](scenery/market-cart.md)             | Fruit, bread and cabbages under a striped awning.                                       |
+| [Moon Buggy](scenery/moon-buggy.md)               | A buggy for two, with room at the back for interesting rocks.                           |
+| [Moon Crater](scenery/moon-crater.md)             | Something fell from the sky, and it is still warm.                                      |
+| [Moon Rocket](scenery/moon-rocket.md)             | A shining rocket on its launch pad, with the ladder down and the lights on.             |
+| [Neon Lamp](scenery/neon-lamp.md)                 | A black post that bends into a ring of pink and blue light.                             |
+| [Neon Tower](scenery/neon-tower.md)               | Lit signs climb a dark tower: a bowl of noodles, a cat and an arrow to who knows where. |
+| [Oak Tree](scenery/oak-tree.md)                   | A leafy tree.                                                                           |
+| [Obelisk](scenery/obelisk.md)                     | A needle of pink stone, carved with pictures and tipped with gold.                      |
+| [Palm Tree](scenery/palm-tree.md)                 | A leaning palm for a sunnier corner.                                                    |
+| [Picket Fence](scenery/picket-fence.md)           | A white wooden fence for the edge of a path.                                            |
+| [Pine Tree](scenery/pine-tree.md)                 | A tall evergreen with drooping branches.                                                |
+| [Planet Globe](scenery/planet-globe.md)           | A striped planet with brass rings and one small moon.                                   |
+| [Queue Bunting](scenery/queue-bunting.md)         | Rows of flags over a queue line.                                                        |
+| [Queue Lanterns](scenery/queue-lanterns.md)       | Paper lanterns hung over a queue line.                                                  |
+| [Queue Screen](scenery/queue-screen.md)           | A picture show for people who are waiting.                                              |
+| [Rope Fence](scenery/rope-fence.md)               | Two slack ropes between wooden posts.                                                   |
+| [Ruined Columns](scenery/ruined-columns.md)       | All that is left of an old temple, covered in moss.                                     |
+| [Barrels and Crates](scenery/rum-barrels.md)      | Cargo in a heap, all tied up with rope.                                                 |
+| [Satellite Dish](scenery/satellite-dish.md)       | It listens to the stars all day, and to the radio at night.                             |
+| [Ship's Cannon](scenery/ship-cannon.md)           | An iron cannon on its wooden carriage, with a pile of shot.                             |
+| [Ship's Lantern](scenery/ship-lantern.md)         | A brass lantern that hangs from a curved timber.                                        |
+| [Ship's Rail](scenery/ship-rail.md)               | Turned posts and a rope, like the side of a ship.                                       |
+| [Ship's Wheel](scenery/ship-wheel.md)             | A great spoked wheel with brass ends to its handles.                                    |
+| [Siege Catapult](scenery/siege-catapult.md)       | Loaded, wound up and pointing at nobody in particular.                                  |
+| [Silver Birch](scenery/silver-birch.md)           | A slim tree with pale bark and light leaves.                                            |
+| [Skull Rock](scenery/skull-rock.md)               | A huge skull of weathered stone. Its eyes glow at night.                                |
+| [Snowman Family](scenery/snowman-family.md)       | A snowman, a snow-child and a sledge that is ready to go.                               |
+| [Stone Tiger](scenery/stone-tiger.md)             | A crouching tiger on a carved block. It never moves. Probably.                          |
+| [Stone Well](scenery/stone-well.md)               | A deep well with a tiled roof, and a bucket on a rope.                                  |
+| [Sword in the Stone](scenery/sword-in-stone.md)   | Everybody is welcome to give it a pull. Nobody has moved it yet.                        |
+| [Temple Head](scenery/temple-head.md)             | A stone giant who has slept under the vines for centuries.                              |
+| [Tiki Torch](scenery/tiki-torch.md)               | A carved post with a bowl of fire on its head.                                          |
+| [Spiral Topiary](scenery/topiary.md)              | A box tree clipped into a neat spiral.                                                  |
+| [Treasure Chest](scenery/treasure-chest.md)       | A chest that is too full of gold to close.                                              |
+| [Tree Fern](scenery/tree-fern.md)                 | A shaggy trunk with a crown of long fronds.                                             |
+| [Wagon-Wheel Fence](scenery/wagon-fence.md)       | Rough rails with half a wagon wheel in every length.                                    |
+| [Water Tower](scenery/water-tower.md)             | A leaky wooden tank on tall legs, with a wind pump beside it.                           |
 
 ## The park itself
 

@@ -43,8 +43,8 @@ export interface Walker {
   previous: number;
   /** Points still to visit in a straight line, for activities that leave the path. */
   route: Vector[];
-  /** Metres per second. */
-  readonly pace: number;
+  /** Metres per second. A foot spa makes a slow walker faster. */
+  pace: number;
 }
 
 /**
