@@ -25,7 +25,7 @@ export function Modal({ title, onClose, children, wide = false, className }: Mod
   return (
     <dialog
       ref={dialog}
-      className={wide ? 'wide' : className}
+      className={[wide && 'wide', className].filter(Boolean).join(' ') || undefined}
       aria-labelledby={id}
       onCancel={(event) => {
         // Escape. The page decides what closing means.

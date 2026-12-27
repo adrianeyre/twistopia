@@ -1,5 +1,5 @@
 import { expect } from '@playwright/test';
-import type { Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 
 export const hud = (page: Page) => page.locator('.hud');
 export const prompt = (page: Page) => page.locator('.bottom-bar');
@@ -40,6 +40,38 @@ export async function startCareer(page: Page, name = 'My career'): Promise<void>
 export async function continuePark(page: Page): Promise<void> {
   await button(page, /^Continue/).click();
   await expect(hud(page)).toHaveAttribute('data-view', 'build');
+}
+
+/** Windows from a large desktop to a small phone, upright and on its side. */
+const WINDOWS = [
+  [1280, 800],
+  [960, 540],
+  [390, 844],
+  [844, 390],
+  [320, 568],
+] as const;
+
+/** Checks that all of a panel, and each of some parts of it, is on the screen in any window. */
+export async function expectToFit(
+  page: Page,
+  panel: Locator,
+  parts: () => Promise<readonly Locator[]>,
+): Promise<void> {
+  const before = page.viewportSize();
+  for (const [width, height] of WINDOWS) {
+    await page.setViewportSize({ width, height });
+    for (const each of [panel, ...(await parts())]) {
+      const name = `${width} by ${height}: ${String(each)}`;
+      const box = await each.boundingBox();
+      expect.soft(box, name).not.toBeNull();
+      if (!box) continue;
+      expect.soft(box.x, name).toBeGreaterThanOrEqual(0);
+      expect.soft(box.y, name).toBeGreaterThanOrEqual(0);
+      expect.soft(box.x + box.width, name).toBeLessThanOrEqual(width);
+      expect.soft(box.y + box.height, name).toBeLessThanOrEqual(height);
+    }
+  }
+  if (before) await page.setViewportSize(before);
 }
 
 /** Where the keyboard cursor starts in a new visit to a park. */

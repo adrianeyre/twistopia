@@ -26,7 +26,7 @@ export function RidePictures() {
         </button>
       </div>
       {isOpen && (
-        <Modal title={`You on ${ride ?? 'a Ride'}`} onClose={close} wide>
+        <Modal title={`You on ${ride ?? 'a Ride'}`} onClose={close} wide className="pictures">
           <ul className="album">
             {pictures.map(({ id, url, file, alt }, index) => (
               <li key={id}>

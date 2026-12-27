@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import {
   button,
   continuePark,
+  expectToFit,
   hud,
   prompt,
   startPark,
@@ -45,6 +46,7 @@ test('photo mode saves a picture to the device, and sends nothing', async ({ pag
   await expect(panel).toBeVisible();
   // Nothing else is in the way of the picture.
   await expect(button(page, 'Select')).toHaveCount(0);
+  await expectToFit(page, panel, () => panel.getByRole('button').all());
   // The tick shows what the park does, which takes a moment.
   const freeze = panel.getByRole('checkbox', { name: 'Freeze the park' });
   await freeze.click();
@@ -81,6 +83,22 @@ test('a drive on the Dodgems has a score, and pictures afterwards', async ({ pag
   await button(page, 'Look at them').click();
   const album = page.getByRole('dialog', { name: 'You on Dodgems' });
   await expect(album.getByRole('img').first()).toBeVisible();
+  // One whole picture, and the way out, without any scrolling.
+  await expectToFit(page, album, () =>
+    Promise.resolve([
+      album.getByRole('heading'),
+      album.getByRole('img').first(),
+      album.getByRole('button', { name: 'Done' }),
+    ]),
+  );
+  for (const [width, height] of [
+    [1280, 800],
+    [390, 844],
+    [844, 390],
+  ] as const) {
+    await page.setViewportSize({ width, height });
+    await page.screenshot({ path: `test-results/album-${width}.png` });
+  }
   const saving = page.waitForEvent('download');
   await album.getByRole('button', { name: 'Save picture 1' }).click();
   expect((await saving).suggestedFilename()).toMatch(/^twistopia-dodgems-1\.png$/);
