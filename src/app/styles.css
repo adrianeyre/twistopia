@@ -1376,8 +1376,8 @@ dialog.pictures > button {
   display: grid;
   gap: 0.4rem;
   /* A whole picture and its button fit in the window at once, whatever its shape. */
-  width: min(28rem, 100%, (100dvh - 17rem) * 4 / 3);
-  min-width: min(12rem, 100%);
+  width: min(28rem, 100%, (100dvh - 18.5rem) * 4 / 3);
+  min-width: min(9rem, 100%);
 }
 
 .album img {

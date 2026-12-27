@@ -88,17 +88,10 @@ test('a drive on the Dodgems has a score, and pictures afterwards', async ({ pag
     Promise.resolve([
       album.getByRole('heading'),
       album.getByRole('img').first(),
+      album.getByRole('button', { name: 'Save picture 1' }),
       album.getByRole('button', { name: 'Done' }),
     ]),
   );
-  for (const [width, height] of [
-    [1280, 800],
-    [390, 844],
-    [844, 390],
-  ] as const) {
-    await page.setViewportSize({ width, height });
-    await page.screenshot({ path: `test-results/album-${width}.png` });
-  }
   const saving = page.waitForEvent('download');
   await album.getByRole('button', { name: 'Save picture 1' }).click();
   expect((await saving).suggestedFilename()).toMatch(/^twistopia-dodgems-1\.png$/);
