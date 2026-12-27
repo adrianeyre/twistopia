@@ -1,0 +1,56 @@
+name: Checks
+
+# Everything that `pnpm run check` does, split into jobs that run side by side. ci.yml calls it for
+# pull requests, and release.yml calls it for main.
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  code:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Types
+            run: pnpm run typecheck
+          - name: Lint
+            run: pnpm run lint
+          - name: Formatting
+            run: pnpm run format:check
+          - name: Content
+            run: >-
+              pnpm run check:assets &&
+              pnpm run check:definitions &&
+              pnpm run check:models &&
+              pnpm run check:docs &&
+              pnpm run check:saves
+          - name: Build
+            run: pnpm run build && pnpm run check:download
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - run: ${{ matrix.run }}
+
+  tests:
+    name: Tests ${{ matrix.part }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - run: pnpm run test --shard=${{ matrix.part }}/${{ strategy.job-total }}

@@ -1,0 +1,31 @@
+name: CI
+
+# Checks every pull request.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+# A new push makes the checks of the last one pointless.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Checks
+    uses: ./.github/workflows/checks.yml
+
+  # One result to ask for in the rules of a branch, however many jobs there are.
+  passed:
+    name: All checks passed
+    needs: checks
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: test "$RESULT" = success
+        env:
+          RESULT: ${{ needs.checks.result }}

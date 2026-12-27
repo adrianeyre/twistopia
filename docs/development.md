@@ -30,7 +30,8 @@ pnpm run test:rides                   # places and rides every Ride in all three
 
 `pnpm run benchmark` builds a park with 2,000 Visitors, and reports how long each simulation step and each frame takes on every graphics setting. Close everything else first. After a build, `node scripts/benchmark.ts --minutes 30` watches the memory over a long visit instead. `pnpm run check:download --list` shows what the first download is made of.
 
-Run them all before opening a pull request. On `main`, GitHub runs `pnpm run check` before each deployment, but not the browser tests.
+Run them all before opening a pull request. GitHub runs everything in `pnpm run check` for each pull request, and again on `main` before each release. It splits the work into jobs that run side by side, in [`checks.yml`](../.github/workflows/checks.yml). It does not run the browser tests.
+
 ---
 
 [Project structure](project-structure.md) · [Contributing](../CONTRIBUTING.md) · [Back to the README](../README.md)

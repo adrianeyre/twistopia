@@ -1,6 +1,6 @@
 name: Deploy
 
-# Checks, builds and publishes the game. See docs/guides/releasing.md.
+# Builds and publishes the game. See docs/guides/releasing.md.
 
 on:
   # release.yml calls this after every merge, once package.json has its new version.
@@ -26,10 +26,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # release.yml has already checked the commit that it hands over.
+  check:
+    name: Check
+    if: ${{ github.event_name == 'workflow_dispatch' }}
+    permissions:
+      contents: read
+    uses: ./.github/workflows/checks.yml
+
   build:
-    name: Check and build
+    name: Build
+    needs: check
     # GitHub Pages needs a public repository, so until then there is nothing to do.
-    if: ${{ !github.event.repository.private && github.ref == 'refs/heads/main' }}
+    if: ${{ !failure() && !cancelled() && !github.event.repository.private && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
@@ -39,12 +48,8 @@ jobs:
         with:
           ref: ${{ inputs.commit || github.sha }}
           persist-credentials: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: 24
-      - run: npm ci
-      # Ends with the build and the size of the first download.
-      - run: npm run check
+      - uses: ./.github/actions/setup
+      - run: pnpm run build && pnpm run check:download
       - name: Keep the files of earlier versions, for tabs that are still open
         env:
           SITE: ${{ inputs.first && '--first' || 'https://twistopia.adrianeyre.co.uk' }}
@@ -56,6 +61,7 @@ jobs:
   deploy:
     name: Deploy
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

@@ -19,11 +19,11 @@ The settings are in `.releaserc.json`. If you protect `main` with a rule, let Gi
 
 ## What a deployment does
 
-1. Runs `pnpm run check`, which also builds the site. The browser tests are not part of it, so run them before you merge.
+1. Builds the site. [`checks.yml`](../../.github/workflows/checks.yml) has already run everything in `pnpm run check`, in jobs side by side. The browser tests are not part of it, so run them before you merge.
 2. Adds the files of earlier versions, with `scripts/keep-old-files.ts`.
 3. Publishes everything at once.
 
-To deploy `main` again without a release, use **Actions → Deploy → Run workflow**.
+To deploy `main` again without a release, use **Actions → Deploy → Run workflow**. That runs the checks first.
 
 To go back to an earlier version, revert the commit on `main`. Do not go back past a change to `SAVE_VERSION`, because the older version could not open newer parks.
 

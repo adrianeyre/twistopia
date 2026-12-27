@@ -1,0 +1,19 @@
+name: Set up
+description: Installs pnpm, Node.js and every package. Check the code out first.
+
+inputs:
+  scripts:
+    description: Whether packages may run scripts of their own while they are installed
+    default: 'true'
+
+runs:
+  using: composite
+  steps:
+    # The version is in package.json.
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version-file: .nvmrc
+        cache: pnpm
+    - run: pnpm install --frozen-lockfile ${{ inputs.scripts == 'false' && '--ignore-scripts' || '' }}
+      shell: bash
