@@ -6,7 +6,8 @@ import { runUntil } from './testing/parks.ts';
 
 const MONTH = STEPS_PER_MONTH / 60;
 
-describe('each scenario', () => {
+// Each one plays for months or years, which can take a slow computer more than a minute.
+describe('each scenario', { timeout: 180_000 }, () => {
   it.each(SCENARIOS.map(({ id }) => id))('%s is lost by somebody who does nothing', (id) => {
     const state = createChallenge({ scenario: id, name: 'Test' });
     runUntil(state, () => state.failed, MONTH * 61);
