@@ -1,0 +1,15 @@
+{
+  "id": "oak-tree",
+  "name": "Oak Tree",
+  "description": "A leafy tree.",
+  "model": "oak-tree",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 7,
+  "solid": 0.4,
+  "cost": 6000,
+  "colour": "#4c8b45",
+  "placing": "ground"
+}

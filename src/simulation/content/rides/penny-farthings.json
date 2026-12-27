@@ -1,0 +1,62 @@
+{
+  "id": "penny-farthings",
+  "name": "Penny Farthings",
+  "description": "High bicycles that roll over the hills of a little cycle track, under one enormous wheel.",
+  "engine": "carousel",
+  "model": "penny-farthings",
+  "size": { "width": 5, "depth": 5 },
+  "height": 9.4,
+  "capacity": 16,
+  "duration": 80,
+  "cost": 540000,
+  "runningCost": 260,
+  "price": 650,
+  "excitement": 4.5,
+  "intensity": 2.4,
+  "nausea": 1.5,
+  "entrance": { "x": 1, "z": 5 },
+  "exit": { "x": 3, "z": 5 },
+  "colour": "#8c3b2e",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 11,
+    "deckHeight": 0.4,
+    "rows": [
+      {
+        "radius": 5.1,
+        "seats": 10,
+        "offset": 0,
+        "saddleHeight": 1.62,
+        "rise": 0.2,
+        "risesPerTurn": 3,
+        "shapes": [0, 1, 2, 3, 1, 0, 2, 3, 0, 2],
+        "swell": 3,
+        "tilt": { "degrees": 6.7, "pole": 0.2 },
+        "space": { "below": 1.16, "length": 1.75, "width": 0.7 },
+        "rolls": [
+          { "radius": 0.62, "ahead": 0.2, "below": 0.74, "shapes": [0] },
+          { "radius": 0.2, "ahead": -0.8, "below": 1.16, "shapes": [1] }
+        ]
+      },
+      {
+        "radius": 3.4,
+        "seats": 6,
+        "offset": 0,
+        "saddleHeight": 1.62,
+        "rise": 0.2,
+        "risesPerTurn": 2,
+        "shapes": [3, 1, 2, 0, 3, 1],
+        "swell": 2,
+        "tilt": { "degrees": 6.7, "pole": 0.2 },
+        "space": { "below": 1.16, "length": 1.75, "width": 0.7 },
+        "rolls": [
+          { "radius": 0.62, "ahead": 0.2, "below": 0.74, "shapes": [0] },
+          { "radius": 0.2, "ahead": -0.8, "below": 1.16, "shapes": [1] }
+        ]
+      }
+    ]
+  },
+  "research": { "cost": 50000, "after": ["gallopers"] },
+  "light": { "colour": "#ffd9a0", "radius": 11 },
+  "inRain": 0.6
+}

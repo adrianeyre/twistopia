@@ -1,0 +1,43 @@
+{
+  "id": "burger-stall",
+  "name": "Burger Bar",
+  "description": "Burgers grilled to order.",
+  "model": "burger-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.2,
+  "cost": 78000,
+  "runningCost": 90,
+  "colour": "#d9622b",
+  "serviceSeconds": 6,
+  "product": {
+    "kind": "food",
+    "name": "Burger",
+    "cost": 200,
+    "price": 700,
+    "worth": 800,
+    "model": "burger",
+    "lasts": 50,
+    "bites": 8,
+    "satisfies": {
+      "hunger": 65,
+      "thirst": -10
+    },
+    "demand": {
+      "sunny": 1,
+      "cloudy": 1,
+      "rainy": 1.1
+    },
+    "stock": 40
+  },
+  "research": {
+    "cost": 30000,
+    "after": ["ice-cream-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

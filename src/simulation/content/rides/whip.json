@@ -1,0 +1,79 @@
+{
+  "id": "whip",
+  "name": "Whip",
+  "description": "Tin baths clatter round the old gold town, then crack like a whip at both ends.",
+  "engine": "spinner",
+  "model": "whip",
+  "size": {
+    "width": 5,
+    "depth": 4
+  },
+  "height": 7.8,
+  "capacity": 20,
+  "duration": 58,
+  "cost": 320000,
+  "runningCost": 180,
+  "price": 520,
+  "excitement": 4.3,
+  "intensity": 3.8,
+  "nausea": 2.9,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 3,
+    "z": 4
+  },
+  "colour": "#b5672e",
+  "motion": {
+    "easeSeconds": 7,
+    "stages": [
+      {
+        "part": "bath",
+        "shapes": 4,
+        "count": 10,
+        "radius": 2.7,
+        "height": 0.35,
+        "turns": 8,
+        "oval": {
+          "straight": 5,
+          "whip": 62
+        },
+        "space": {
+          "radius": 1.1,
+          "below": 0.05,
+          "above": 1.8
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.05,
+        "y": 0.55,
+        "z": -0.29,
+        "faces": 90
+      },
+      {
+        "x": -0.05,
+        "y": 0.55,
+        "z": 0.29,
+        "faces": 90
+      }
+    ],
+    "bounds": {
+      "inner": 1.55,
+      "outer": 6.4,
+      "floor": 0.3
+    }
+  },
+  "research": {
+    "cost": 32000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffcf94",
+    "radius": 11
+  },
+  "inRain": 0.55
+}

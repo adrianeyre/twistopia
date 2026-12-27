@@ -1,0 +1,240 @@
+{
+  "id": "pelican-plunge",
+  "name": "Pelican Plunge",
+  "description": "A friendly first water Coaster. Float round the harbour and splash down under a hungry pelican.",
+  "style": "water",
+  "theme": {
+    "car": "pelican-plunge-car",
+    "station": "pelican-plunge-station",
+    "track": {
+      "rails": "#fff6e2",
+      "body": "#58a8dc",
+      "ties": "#f0a035",
+      "supports": "#f7f1e2",
+      "braces": "#8fc3e4",
+      "lights": "#fff0c8",
+      "launch": "#f0a035"
+    },
+    "scenes": {
+      "pelican": {
+        "kind": "model",
+        "model": "pelican-plunge-pelican",
+        "width": 12,
+        "length": 10,
+        "height": 12,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 1225800,
+  "runningCost": 717,
+  "price": 800,
+  "excitement": 4.5,
+  "intensity": 3,
+  "nausea": 2.6,
+  "colour": "#58a8dc",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": -90,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 14.5,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": -2,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 90,
+      "slope": -2,
+      "bank": 10
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.7,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.4,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -27
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -27
+    },
+    {
+      "kind": "track",
+      "length": 23.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.7,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": -17,
+      "scene": "pelican"
+    },
+    {
+      "kind": "track",
+      "length": 15,
+      "turn": -90,
+      "slope": 0,
+      "bank": -17
+    },
+    {
+      "kind": "track",
+      "length": 32.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 90000,
+    "after": ["water", "puffin-flyer"]
+  }
+}

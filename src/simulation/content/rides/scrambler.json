@@ -1,0 +1,89 @@
+{
+  "id": "scrambler",
+  "name": "Scrambler",
+  "description": "Hop into an eggshell in a giant frying pan, and let three enormous whisks do the rest.",
+  "engine": "spinner",
+  "model": "scrambler",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 9,
+  "capacity": 24,
+  "duration": 62,
+  "cost": 440000,
+  "runningCost": 240,
+  "price": 650,
+  "excitement": 4.9,
+  "intensity": 4.4,
+  "nausea": 4.8,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#f0c23c",
+  "motion": {
+    "easeSeconds": 8,
+    "stages": [
+      {
+        "part": "hub",
+        "count": 1,
+        "radius": 0,
+        "height": 0,
+        "turns": 7
+      },
+      {
+        "part": "whisk",
+        "count": 3,
+        "radius": 3.3,
+        "height": 0.5,
+        "turns": -16
+      },
+      {
+        "part": "egg",
+        "shapes": 4,
+        "count": 4,
+        "radius": 1.78,
+        "height": 0,
+        "turns": 0,
+        "space": {
+          "radius": 0.88,
+          "below": 0.15,
+          "above": 1.9
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": 0,
+        "y": 0.62,
+        "z": -0.3,
+        "faces": -90
+      },
+      {
+        "x": 0,
+        "y": 0.62,
+        "z": 0.3,
+        "faces": -90
+      }
+    ],
+    "bounds": {
+      "inner": 0.6,
+      "outer": 6,
+      "floor": 0.3
+    }
+  },
+  "research": {
+    "cost": 48000,
+    "after": ["teacups"]
+  },
+  "light": {
+    "colour": "#ffe2a8",
+    "radius": 12
+  },
+  "inRain": 0.55
+}

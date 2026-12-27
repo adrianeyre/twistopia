@@ -1,0 +1,338 @@
+{
+  "id": "night-talon",
+  "name": "Night Talon",
+  "description": "Hang beneath a great black bird of prey as it hunts round a moonlit tower, five times upside down.",
+  "style": "inverted",
+  "theme": {
+    "car": "night-talon-car",
+    "station": "night-talon-station",
+    "track": {
+      "rails": "#c9d2e6",
+      "body": "#23263a",
+      "ties": "#4a5070",
+      "supports": "#3a4166",
+      "braces": "#272c49",
+      "lights": "#d8e4ff",
+      "launch": "#7f9dff"
+    },
+    "scenes": {
+      "tower": {
+        "kind": "model",
+        "model": "night-talon-tower",
+        "width": 14,
+        "length": 14,
+        "height": 26,
+        "across": -15
+      }
+    }
+  },
+  "capacity": 14,
+  "cost": 4560500,
+  "runningCost": 1208,
+  "price": 1700,
+  "excitement": 9.4,
+  "intensity": 9.1,
+  "nausea": 7.5,
+  "colour": "#2a2f4a",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 34,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 46.8,
+      "turn": 0,
+      "slope": 34,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 31.4,
+      "turn": -180,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 5.5,
+      "turn": 0,
+      "slope": -34.8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 42.4,
+      "turn": 0,
+      "slope": -34.8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 100,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 63
+    },
+    {
+      "kind": "track",
+      "length": 26.7,
+      "turn": 90,
+      "slope": 20,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 29.1,
+      "turn": 98,
+      "slope": 0,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 76,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 29.7,
+      "turn": -100,
+      "slope": 10,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 26.7,
+      "turn": -90,
+      "slope": -14,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 11.1,
+      "turn": 0,
+      "slope": -26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13,
+      "turn": 0,
+      "slope": -26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 64,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17,
+      "turn": 0,
+      "slope": 0,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 26.1,
+      "turn": -88,
+      "slope": 0,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 3.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11,
+      "turn": 0,
+      "slope": 25.22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.4,
+      "turn": 0,
+      "slope": 25.22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.1,
+      "turn": 0,
+      "slope": -3.6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -3.6,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 34.17,
+      "turn": -135,
+      "slope": -3.6,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 45.56,
+      "turn": -180,
+      "slope": -3.6,
+      "bank": -56,
+      "scene": "tower"
+    },
+    {
+      "kind": "track",
+      "length": 34.17,
+      "turn": -135,
+      "slope": -3.6,
+      "bank": -56
+    },
+    {
+      "kind": "brakes",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -4.496481007208294,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 3.5,
+      "turn": 0,
+      "slope": -4.496481007208294,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 22,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 260000,
+    "after": ["inverted"]
+  }
+}

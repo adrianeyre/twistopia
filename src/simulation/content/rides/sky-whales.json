@@ -1,0 +1,126 @@
+{
+  "id": "sky-whales",
+  "name": "Sky Whales",
+  "description": "Gentle giants that swim through the clouds, with room for the whole family on every back.",
+  "engine": "arm-lifter",
+  "model": "sky-whales",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 11.5,
+  "capacity": 24,
+  "duration": 88,
+  "cost": 720000,
+  "runningCost": 340,
+  "price": 800,
+  "excitement": 4.7,
+  "intensity": 1.4,
+  "nausea": 1.5,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#4a7fb0",
+  "motion": {
+    "turns": 4,
+    "easeSeconds": 11,
+    "settleSeconds": 10,
+    "hub": {
+      "radius": 1.6,
+      "height": 2.7
+    },
+    "arms": {
+      "count": 6,
+      "length": 5,
+      "radius": 0.16,
+      "low": -17,
+      "high": 30
+    },
+    "rises": 3,
+    "waves": 1,
+    "leverSeconds": 4.5,
+    "lean": 4,
+    "shapes": 3,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": -0.3,
+        "y": 2.02,
+        "z": -0.42,
+        "faces": 0
+      },
+      {
+        "x": 0.3,
+        "y": 2.02,
+        "z": -0.42,
+        "faces": 0
+      },
+      {
+        "x": -0.3,
+        "y": 2.02,
+        "z": 0.42,
+        "faces": 0
+      },
+      {
+        "x": 0.3,
+        "y": 2.02,
+        "z": 0.42,
+        "faces": 0
+      }
+    ],
+    "trims": [
+      {
+        "part": "fin-left",
+        "x": -0.85,
+        "y": 0.75,
+        "z": -0.45,
+        "kind": "rock",
+        "axis": "z",
+        "amount": -16,
+        "perTurn": 4
+      },
+      {
+        "part": "fin-right",
+        "x": 0.85,
+        "y": 0.75,
+        "z": -0.45,
+        "kind": "rock",
+        "axis": "z",
+        "amount": 16,
+        "perTurn": 4
+      },
+      {
+        "part": "tail",
+        "x": 0,
+        "y": 1.05,
+        "z": 1.5,
+        "kind": "rock",
+        "axis": "x",
+        "amount": 14,
+        "perTurn": 4
+      }
+    ],
+    "car": {
+      "length": 4.4,
+      "width": 3,
+      "below": 0.15,
+      "above": 3.4
+    },
+    "floor": 0.3,
+    "middle": 2.4
+  },
+  "research": {
+    "cost": 85000,
+    "after": ["magic-rugs"]
+  },
+  "light": {
+    "colour": "#cfe6ff",
+    "radius": 13
+  },
+  "inRain": 0.6
+}

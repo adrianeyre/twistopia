@@ -1,0 +1,41 @@
+{
+  "id": "dragon-round",
+  "name": "Dragon Round",
+  "description": "Three long dragons ripple round a smoking volcano, each chasing the next one's tail.",
+  "engine": "carousel",
+  "model": "dragon-round",
+  "size": { "width": 6, "depth": 6 },
+  "height": 10.4,
+  "capacity": 18,
+  "duration": 88,
+  "cost": 740000,
+  "runningCost": 360,
+  "price": 800,
+  "excitement": 5.3,
+  "intensity": 3.2,
+  "nausea": 2.9,
+  "entrance": { "x": 1, "z": 6 },
+  "exit": { "x": 4, "z": 6 },
+  "colour": "#5a4a44",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 10,
+    "deckHeight": 0.45,
+    "rows": [
+      {
+        "radius": 5.6,
+        "seats": 18,
+        "offset": 0.5,
+        "saddleHeight": 1.75,
+        "rise": 0.42,
+        "risesPerTurn": 4,
+        "shapes": [3, 2, 1, 2, 1, 0, 7, 6, 5, 6, 5, 4, 11, 10, 9, 10, 9, 8],
+        "swell": 3,
+        "tilt": { "degrees": 15, "pole": 0.05 }
+      }
+    ]
+  },
+  "research": { "cost": 90000, "after": ["star-steeds"] },
+  "light": { "colour": "#ff9d5c", "radius": 13 },
+  "inRain": 0.55
+}

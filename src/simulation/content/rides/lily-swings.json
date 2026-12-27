@@ -1,0 +1,75 @@
+{
+  "id": "lily-swings",
+  "name": "Lily Swings",
+  "description": "Three friends share each water lily, and glide out over a pond of singing frogs.",
+  "engine": "swing",
+  "model": "lily-swings",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 8.9,
+  "capacity": 24,
+  "duration": 80,
+  "cost": 540000,
+  "runningCost": 300,
+  "price": 650,
+  "excitement": 4.2,
+  "intensity": 2.9,
+  "nausea": 2.8,
+  "entrance": {
+    "x": 2,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#e88fb4",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 14,
+    "ringHeight": 4.5,
+    "rows": [
+      {
+        "radius": 4.5,
+        "chairs": 8,
+        "offset": 0,
+        "chain": 3.45
+      }
+    ],
+    "shapes": 2,
+    "chair": {
+      "riders": 3,
+      "width": 1.8,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.5
+    },
+    "floor": 0.35,
+    "climb": {
+      "after": 7,
+      "seconds": 9,
+      "height": 1
+    },
+    "tilt": {
+      "after": 16,
+      "seconds": 10,
+      "degrees": 5,
+      "turns": 2
+    }
+  },
+  "research": {
+    "cost": 55000,
+    "after": ["chair-o-planes"]
+  },
+  "light": {
+    "colour": "#ffc9dd",
+    "radius": 12
+  },
+  "inRain": 0.6
+}

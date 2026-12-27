@@ -1,0 +1,40 @@
+{
+  "id": "ice-cream-stall",
+  "name": "Ice Cream Parlour",
+  "description": "Whipped ice cream in a crisp cone.",
+  "model": "ice-cream-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.2,
+  "cost": 62000,
+  "runningCost": 60,
+  "colour": "#e58fa6",
+  "serviceSeconds": 4,
+  "product": {
+    "kind": "food",
+    "name": "Ice cream",
+    "cost": 80,
+    "price": 400,
+    "worth": 460,
+    "model": "ice-cream",
+    "lasts": 45,
+    "bites": 7,
+    "satisfies": {
+      "hunger": 28,
+      "thirst": 18
+    },
+    "demand": {
+      "sunny": 1.7,
+      "cloudy": 1,
+      "rainy": 0.4
+    },
+    "stock": 40
+  },
+  "research": "start",
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

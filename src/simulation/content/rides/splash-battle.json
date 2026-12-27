@@ -1,0 +1,492 @@
+{
+  "id": "splash-battle",
+  "name": "Splash Battle",
+  "description": "Man the water cannons, and soak the crabs who guard a giant sandcastle. They squirt back!",
+  "engine": "water",
+  "model": "splash-battle",
+  "size": {
+    "width": 10,
+    "depth": 9
+  },
+  "height": 10.5,
+  "capacity": 36,
+  "duration": 65,
+  "cost": 1180000,
+  "runningCost": 480,
+  "price": 700,
+  "excitement": 5.6,
+  "intensity": 2.6,
+  "nausea": 1.2,
+  "entrance": {
+    "x": 3,
+    "z": 9
+  },
+  "exit": {
+    "x": 6,
+    "z": 9
+  },
+  "colour": "#e6c07a",
+  "motion": {
+    "interval": 12,
+    "boarding": 7.4,
+    "boats": 6,
+    "halfWidth": 1.6,
+    "course": [
+      {
+        "x": 0,
+        "y": 0.55,
+        "z": 8.2,
+        "radius": 0,
+        "speed": 1.3
+      },
+      {
+        "x": 12.6,
+        "y": 0.55,
+        "z": 8.2,
+        "radius": 4,
+        "speed": 1.4
+      },
+      {
+        "x": 12.6,
+        "y": 0.55,
+        "z": 2.2,
+        "radius": 3,
+        "speed": 1.3
+      },
+      {
+        "x": 9.3,
+        "y": 0.55,
+        "z": -0.5,
+        "radius": 3,
+        "speed": 1.3
+      },
+      {
+        "x": 9.3,
+        "y": 0.55,
+        "z": -3.8,
+        "radius": 3,
+        "speed": 1.3
+      },
+      {
+        "x": 12.6,
+        "y": 0.55,
+        "z": -6.3,
+        "radius": 2.8,
+        "speed": 1.3
+      },
+      {
+        "x": 12.6,
+        "y": 0.55,
+        "z": -10.8,
+        "radius": 3.1,
+        "speed": 1.4
+      },
+      {
+        "x": -12.6,
+        "y": 0.55,
+        "z": -10.8,
+        "radius": 3.1,
+        "speed": 1.4
+      },
+      {
+        "x": -12.6,
+        "y": 0.55,
+        "z": -6.3,
+        "radius": 2.8,
+        "speed": 1.3
+      },
+      {
+        "x": -9.3,
+        "y": 0.55,
+        "z": -3.8,
+        "radius": 3,
+        "speed": 1.3
+      },
+      {
+        "x": -9.3,
+        "y": 0.55,
+        "z": -0.5,
+        "radius": 3,
+        "speed": 1.3
+      },
+      {
+        "x": -12.6,
+        "y": 0.55,
+        "z": 2.2,
+        "radius": 3,
+        "speed": 1.3
+      },
+      {
+        "x": -12.6,
+        "y": 0.55,
+        "z": 8.2,
+        "radius": 4,
+        "speed": 1.3
+      }
+    ],
+    "boat": {
+      "length": 3.3,
+      "width": 1.9,
+      "round": false,
+      "shapes": 3,
+      "bob": 0.04,
+      "rock": 1.4,
+      "seats": [
+        {
+          "x": -0.3,
+          "y": 0.5,
+          "z": -0.72,
+          "faces": 90
+        },
+        {
+          "x": 0.3,
+          "y": 0.5,
+          "z": -0.72,
+          "faces": -90
+        },
+        {
+          "x": -0.3,
+          "y": 0.5,
+          "z": 0.05,
+          "faces": 90
+        },
+        {
+          "x": 0.3,
+          "y": 0.5,
+          "z": 0.05,
+          "faces": -90
+        },
+        {
+          "x": -0.3,
+          "y": 0.5,
+          "z": 0.82,
+          "faces": 90
+        },
+        {
+          "x": 0.3,
+          "y": 0.5,
+          "z": 0.82,
+          "faces": -90
+        }
+      ]
+    },
+    "splashes": [],
+    "foam": 18,
+    "scenes": [
+      {
+        "part": "crab",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3,
+            "y": 3.05,
+            "z": 3.6,
+            "yaw": 0
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 8,
+            "offset": 0
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2,
+            "offset": 0
+          }
+        ]
+      },
+      {
+        "part": "crab",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3,
+            "y": 3.05,
+            "z": 3.6,
+            "yaw": 0
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 6,
+            "offset": 0.3
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2,
+            "offset": 0.3
+          }
+        ]
+      },
+      {
+        "part": "crab",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0,
+            "y": 5.15,
+            "z": 0.95,
+            "yaw": 0
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 9,
+            "offset": 0.6
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2,
+            "offset": 0.6
+          }
+        ]
+      },
+      {
+        "part": "crab",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5.7,
+            "y": 3.05,
+            "z": -1.4,
+            "yaw": 90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 8,
+            "offset": 0.45
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2,
+            "offset": 0.45
+          }
+        ]
+      },
+      {
+        "part": "crab",
+        "keys": [
+          {
+            "at": 0,
+            "x": -5.7,
+            "y": 3.05,
+            "z": -1.4,
+            "yaw": -90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 9,
+            "offset": 0.2
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2,
+            "offset": 0.2
+          }
+        ]
+      },
+      {
+        "part": "crab",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.4,
+            "y": 3.05,
+            "z": -6.8,
+            "yaw": 180
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 6,
+            "offset": 0.7
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2,
+            "offset": 0.7
+          }
+        ]
+      },
+      {
+        "part": "crab",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.4,
+            "y": 3.05,
+            "z": -6.8,
+            "yaw": 180
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 8,
+            "offset": 0.1
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2,
+            "offset": 0.1
+          }
+        ]
+      },
+      {
+        "part": "squirt",
+        "keys": [
+          {
+            "at": 0,
+            "x": -5.7,
+            "y": 4.05,
+            "z": 3.6,
+            "yaw": 20
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 6,
+            "offset": 0
+          }
+        ]
+      },
+      {
+        "part": "squirt",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5.7,
+            "y": 4.05,
+            "z": 3.6,
+            "yaw": -20
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 6,
+            "offset": 0.25
+          }
+        ]
+      },
+      {
+        "part": "squirt",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5.7,
+            "y": 4.05,
+            "z": -6.8,
+            "yaw": 160
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 6,
+            "offset": 0.5
+          }
+        ]
+      },
+      {
+        "part": "squirt",
+        "keys": [
+          {
+            "at": 0,
+            "x": -5.7,
+            "y": 4.05,
+            "z": -6.8,
+            "yaw": -160
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 6,
+            "offset": 0.75
+          }
+        ]
+      },
+      {
+        "part": "ball",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8.9,
+            "y": 1.05,
+            "z": 4.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 18
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 24,
+            "period": 9
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 115000,
+    "after": ["jungle-cruise-raft"]
+  },
+  "light": {
+    "colour": "#ffdca0",
+    "radius": 17
+  },
+  "inRain": 0.85
+}

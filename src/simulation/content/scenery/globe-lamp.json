@@ -1,0 +1,19 @@
+{
+  "id": "globe-lamp",
+  "name": "Globe Lamp",
+  "description": "Three glass globes on an iron post.",
+  "model": "globe-lamp",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.9,
+  "solid": 0.2,
+  "placing": "ground",
+  "cost": 6500,
+  "colour": "#2f4a4a",
+  "light": {
+    "colour": "#ffe2b0",
+    "radius": 10
+  }
+}

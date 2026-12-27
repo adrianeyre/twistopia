@@ -1,0 +1,18 @@
+{
+  "id": "moon-rocket",
+  "name": "Moon Rocket",
+  "description": "A shining rocket on its launch pad, with the ladder down and the lights on.",
+  "model": "moon-rocket",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 8.5,
+  "cost": 34000,
+  "colour": "#e8442f",
+  "placing": "ground",
+  "light": {
+    "colour": "#8fe8ff",
+    "radius": 8
+  }
+}

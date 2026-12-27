@@ -1,0 +1,14 @@
+{
+  "id": "ship-rail",
+  "name": "Ship's Rail",
+  "description": "Turned posts and a rope, like the side of a ship.",
+  "model": "ship-rail",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 1400,
+  "colour": "#7a4a2a",
+  "placing": "edge"
+}

@@ -1,0 +1,324 @@
+{
+  "id": "kraken-splash",
+  "name": "Kraken Splash",
+  "description": "Sail a longboat over the hills, then plunge between the arms of the Kraken and into its pool.",
+  "style": "water",
+  "theme": {
+    "car": "kraken-splash-car",
+    "station": "kraken-splash-station",
+    "track": {
+      "rails": "#c79a45",
+      "body": "#1f5a63",
+      "ties": "#5f4430",
+      "supports": "#8b6b49",
+      "braces": "#6b4f35",
+      "lights": "#ffdf9a",
+      "launch": "#e6d8b8"
+    },
+    "scenes": {
+      "kraken": {
+        "kind": "model",
+        "model": "kraken-splash-kraken",
+        "width": 26,
+        "length": 27,
+        "height": 15,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 2051600,
+  "runningCost": 919,
+  "price": 1300,
+  "excitement": 7,
+  "intensity": 5.8,
+  "nausea": 3.2,
+  "colour": "#1f7d86",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 27,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 41.7,
+      "turn": 0,
+      "slope": 27,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": -180,
+      "slope": -5,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.1,
+      "turn": 0,
+      "slope": -44,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17.4,
+      "turn": 0,
+      "slope": -44,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.5,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.5,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 41.7,
+      "turn": 180,
+      "slope": -3,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 9.6,
+      "turn": 0,
+      "slope": -26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": 0,
+      "slope": -26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.9,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.7,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 31,
+      "turn": -180,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17,
+      "turn": 0,
+      "slope": -40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 28,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "kraken"
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": -17
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -17
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 34.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 180000,
+    "after": ["water"]
+  }
+}

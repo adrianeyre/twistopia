@@ -1,0 +1,333 @@
+{
+  "id": "falcon-glide",
+  "name": "Falcon Glide",
+  "description": "A long, graceful flight that stoops past the cliffs and wheels round the tower of an old falconer.",
+  "style": "flying",
+  "theme": {
+    "car": "falcon-glide-car",
+    "station": "falcon-glide-station",
+    "track": {
+      "rails": "#f3e6c8",
+      "body": "#8c3a2a",
+      "ties": "#c9a26a",
+      "supports": "#8e8373",
+      "braces": "#6d6457",
+      "lights": "#ffe0a0",
+      "launch": "#ffb84a"
+    },
+    "scenes": {
+      "cliffs": {
+        "kind": "model",
+        "model": "falcon-glide-cliffs",
+        "width": 16,
+        "length": 26,
+        "height": 20,
+        "across": 0
+      },
+      "tower": {
+        "kind": "model",
+        "model": "falcon-glide-tower",
+        "width": 13,
+        "length": 13,
+        "height": 21,
+        "across": 24
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 4636000,
+  "runningCost": 1302,
+  "price": 1850,
+  "excitement": 9.2,
+  "intensity": 8.2,
+  "nausea": 4.9,
+  "colour": "#8c3a2a",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 31,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 63.3,
+      "turn": 0,
+      "slope": 31,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 39.1,
+      "turn": -160,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.5,
+      "turn": 0,
+      "slope": -28.799999999999997,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 60,
+      "turn": 0,
+      "slope": -28.799999999999997,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.8,
+      "turn": 0,
+      "slope": 30.08888401669903,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.5,
+      "turn": 0,
+      "slope": 30.08888401669903,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 26.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 52
+    },
+    {
+      "kind": "track",
+      "length": 71.2,
+      "turn": 170,
+      "slope": -6,
+      "bank": 52,
+      "scene": "tower"
+    },
+    {
+      "kind": "track",
+      "length": 25,
+      "turn": 0,
+      "slope": -24.069723692235133,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.3,
+      "turn": 0,
+      "slope": -24.069723692235133,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": -61,
+      "scene": "cliffs"
+    },
+    {
+      "kind": "track",
+      "length": 38.1,
+      "turn": -95,
+      "slope": 17,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 38.1,
+      "turn": -95,
+      "slope": -12,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 6.8,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.7,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 76,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 33,
+      "turn": -90,
+      "slope": 0,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.9,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.1,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.7,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18.1,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 32.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 29.8,
+      "turn": -90,
+      "slope": 0,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 7.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 41,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 300000,
+    "after": ["sky-manta"]
+  }
+}

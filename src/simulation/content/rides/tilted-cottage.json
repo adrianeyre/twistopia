@@ -1,0 +1,557 @@
+{
+  "id": "tilted-cottage",
+  "name": "Tilted Cottage",
+  "description": "Nothing is level in this crooked little house. Balls roll uphill, and a bear has slept through it all.",
+  "engine": "walk-through",
+  "model": "tilted-cottage",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 13,
+  "capacity": 13,
+  "duration": 88,
+  "cost": 390000,
+  "runningCost": 220,
+  "price": 460,
+  "excitement": 3.7,
+  "intensity": 1.8,
+  "nausea": 1.6,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#d98a4a",
+  "motion": {
+    "interval": 7,
+    "wall": {
+      "thick": 0.3,
+      "height": 5
+    },
+    "walls": [
+      {
+        "from": [-6.5, 3.5],
+        "to": [-5.6, 3.5]
+      },
+      {
+        "from": [-3.4, 3.5],
+        "to": [3.4, 3.5]
+      },
+      {
+        "from": [5.6, 3.5],
+        "to": [6.5, 3.5]
+      },
+      {
+        "from": [-6.5, -7.5],
+        "to": [6.5, -7.5]
+      },
+      {
+        "from": [-6.5, -7.5],
+        "to": [-6.5, 3.5]
+      },
+      {
+        "from": [6.5, -7.5],
+        "to": [6.5, 3.5]
+      },
+      {
+        "from": [-6.5, -1],
+        "to": [-5.05, -1]
+      },
+      {
+        "from": [-2.95, -1],
+        "to": [-0.55, -1]
+      },
+      {
+        "from": [1.55, -1],
+        "to": [3.95, -1]
+      },
+      {
+        "from": [6.05, -1],
+        "to": [6.5, -1]
+      },
+      {
+        "from": [-1.5, -1],
+        "to": [-1.5, 3.5]
+      },
+      {
+        "from": [-1.5, -7.5],
+        "to": [-1.5, -6.55]
+      },
+      {
+        "from": [-1.5, -4.45],
+        "to": [-1.5, -1]
+      },
+      {
+        "from": [3, -7.5],
+        "to": [3, -3.65]
+      },
+      {
+        "from": [3, -1.55],
+        "to": [3, -1]
+      },
+      {
+        "from": [-6.1, 0.6],
+        "to": [-6.1, 0.6],
+        "thick": 0.6,
+        "top": 3
+      },
+      {
+        "from": [-1.95, 0.9],
+        "to": [-1.95, 1.9],
+        "thick": 0.6,
+        "top": 1.7
+      },
+      {
+        "from": [-5.2, -4.6],
+        "to": [-4.6, -4.6],
+        "thick": 0.9,
+        "top": 2
+      },
+      {
+        "from": [-6.0, -7.1],
+        "to": [-2.4, -7.1],
+        "thick": 0.6,
+        "top": 2.2
+      },
+      {
+        "from": [-6.1, -2.9],
+        "to": [-6.1, -2.1],
+        "thick": 0.7,
+        "top": 2.3
+      },
+      {
+        "from": [0.1, -7.15],
+        "to": [1.5, -7.15],
+        "thick": 0.6,
+        "top": 2.6
+      },
+      {
+        "from": [2.2, -5.3],
+        "to": [2.2, -5.3],
+        "thick": 0.9,
+        "top": 1.6
+      },
+      {
+        "from": [-1.1, -3.3],
+        "to": [-1.1, -2.2],
+        "thick": 0.6,
+        "top": 2.1
+      },
+      {
+        "from": [5.5, -6.2],
+        "to": [5.7, -6.2],
+        "thick": 1.5,
+        "top": 2
+      },
+      {
+        "from": [6.15, -3.3],
+        "to": [6.15, -2.7],
+        "thick": 0.6,
+        "top": 3
+      },
+      {
+        "from": [0.2, 1.9],
+        "to": [0.2, 1.9],
+        "thick": 0.9,
+        "top": 1.6
+      },
+      {
+        "from": [1.6, 3.15],
+        "to": [2.8, 3.15],
+        "thick": 0.4,
+        "top": 2.4
+      }
+    ],
+    "pace": 0.95,
+    "lane": 0.28,
+    "floors": [
+      {
+        "from": [-6.5, 3.5],
+        "to": [6.5, 9],
+        "height": 0.1
+      },
+      {
+        "from": [-6.5, -1],
+        "to": [-1.5, 3.5],
+        "height": 0.9,
+        "slope": {
+          "along": "z",
+          "height": 0.1
+        }
+      },
+      {
+        "from": [-6.5, -7.5],
+        "to": [-1.5, -1],
+        "height": 1.4,
+        "slope": {
+          "along": "x",
+          "height": 0.4
+        }
+      },
+      {
+        "from": [-1.5, -7.5],
+        "to": [3, -1],
+        "height": 0.2,
+        "slope": {
+          "along": "z",
+          "height": 0.93
+        }
+      },
+      {
+        "from": [3, -7.5],
+        "to": [6.5, -1],
+        "height": 1.3,
+        "slope": {
+          "along": "z",
+          "height": 0.7
+        }
+      },
+      {
+        "from": [-1.5, -1],
+        "to": [6.5, 3.5],
+        "height": 0.7,
+        "slope": {
+          "along": "z",
+          "height": 0.1
+        }
+      }
+    ],
+    "places": {
+      "gate": [-4.5, 0.1, 7.4],
+      "porch": [-4.5, 0.1, 4.9],
+      "hall": [-4.2, 0.509, 1.2],
+      "hd": [-4, 0.896, -0.98],
+      "kitchen": [-3.4, 0.78, -3],
+      "kd": [-1.55, 0.41, -5.5],
+      "parlour": [0.4, 0.458, -5.2],
+      "pd": [2.95, 0.75, -2.6],
+      "bed": [4.2, 0.94, -3.6],
+      "bd": [5, 0.697, -0.98],
+      "garden": [4, 0.433, 1],
+      "mid": [0.6, 0.75, -2.6],
+      "md": [0.5, 0.697, -0.98],
+      "nook": [1.7, 0.487, 0.6],
+      "out": [4.5, 0.1, 4.9],
+      "exit": [4.5, 0.1, 7.4],
+      "clock": [-5.2, 0.296, 2.4],
+      "stove": [-5.2, 1.14, -3.2],
+      "ball": [-3.1, 0.72, -6.1],
+      "bear": [3.8, 1.198, -6.4],
+      "chair": [-0.9, 0.487, 0.6]
+    },
+    "links": [
+      {
+        "from": "gate",
+        "to": "porch"
+      },
+      {
+        "from": "porch",
+        "to": "hall"
+      },
+      {
+        "from": "hall",
+        "to": "hd"
+      },
+      {
+        "from": "hd",
+        "to": "kitchen"
+      },
+      {
+        "from": "kitchen",
+        "to": "kd"
+      },
+      {
+        "from": "kd",
+        "to": "parlour"
+      },
+      {
+        "from": "parlour",
+        "to": "pd"
+      },
+      {
+        "from": "pd",
+        "to": "bed"
+      },
+      {
+        "from": "bed",
+        "to": "bd"
+      },
+      {
+        "from": "bd",
+        "to": "garden"
+      },
+      {
+        "from": "garden",
+        "to": "out"
+      },
+      {
+        "from": "out",
+        "to": "exit"
+      },
+      {
+        "from": "parlour",
+        "to": "mid"
+      },
+      {
+        "from": "mid",
+        "to": "md"
+      },
+      {
+        "from": "md",
+        "to": "nook"
+      },
+      {
+        "from": "nook",
+        "to": "garden"
+      },
+      {
+        "from": "mid",
+        "to": "pd"
+      },
+      {
+        "from": "hall",
+        "to": "clock"
+      },
+      {
+        "from": "kitchen",
+        "to": "stove"
+      },
+      {
+        "from": "kitchen",
+        "to": "ball"
+      },
+      {
+        "from": "bed",
+        "to": "bear"
+      },
+      {
+        "from": "nook",
+        "to": "chair"
+      }
+    ],
+    "start": "gate",
+    "end": "exit",
+    "pauses": {
+      "clock": 2,
+      "stove": 2,
+      "ball": 4,
+      "bear": 3.5,
+      "chair": 2,
+      "mid": 1.5
+    },
+    "variety": 24,
+    "wrong": 0.5,
+    "avatar": {
+      "start": [-4.5, 0.278, 2.5],
+      "faces": 0,
+      "out": [4.5, 2.6],
+      "within": 0.7
+    },
+    "actors": [
+      {
+        "part": "weathercock",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3.2,
+            "y": 11.15,
+            "z": -2.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 26
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 7
+          }
+        ]
+      },
+      {
+        "part": "smoke",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3.4,
+            "y": 10.9,
+            "z": -3.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.18,
+            "period": 6
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 5,
+            "period": 9
+          }
+        ]
+      },
+      {
+        "part": "inside-ball",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4,
+            "y": 2.47,
+            "z": -7.1
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "x",
+            "amount": 1.5,
+            "period": 9
+          }
+        ]
+      },
+      {
+        "part": "inside-lamp",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4,
+            "y": 3.95,
+            "z": 1.3
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 4,
+            "period": 6
+          }
+        ]
+      },
+      {
+        "part": "inside-lamp",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0.8,
+            "y": 3.6,
+            "z": -4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 4,
+            "period": 7
+          }
+        ]
+      },
+      {
+        "part": "inside-lamp",
+        "keys": [
+          {
+            "at": 0,
+            "x": 4.6,
+            "y": 3.5,
+            "z": 1.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 4,
+            "period": 6.5
+          }
+        ]
+      },
+      {
+        "part": "inside-pendulum",
+        "keys": [
+          {
+            "at": 0,
+            "x": -6.0,
+            "y": 2.45,
+            "z": 0.6,
+            "yaw": 90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 9,
+            "period": 2.4
+          }
+        ]
+      },
+      {
+        "part": "inside-bear",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5.5,
+            "y": 1.8,
+            "z": -6.2,
+            "pitch": 5.3
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.025,
+            "period": 4.2
+          }
+        ]
+      },
+      {
+        "part": "inside-rocker",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0.2,
+            "y": 0.313,
+            "z": 1.9,
+            "yaw": 20
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 3.2
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 70000,
+    "after": ["fun-house"]
+  },
+  "light": {
+    "colour": "#ffcf8a",
+    "radius": 13
+  },
+  "inRain": 1,
+  "interior": {
+    "from": [-6.5, 0, -7.5],
+    "to": [6.5, 5, 3.5],
+    "brightness": 1
+  }
+}

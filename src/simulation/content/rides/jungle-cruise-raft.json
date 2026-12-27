@@ -1,0 +1,396 @@
+{
+  "id": "jungle-cruise-raft",
+  "name": "Jungle Cruise Raft",
+  "description": "Drift past hippos, crocodiles and a lost temple on a raft with a thatched roof.",
+  "engine": "water",
+  "model": "jungle-cruise-raft",
+  "size": {
+    "width": 10,
+    "depth": 9
+  },
+  "height": 9.5,
+  "capacity": 32,
+  "duration": 69,
+  "cost": 980000,
+  "runningCost": 430,
+  "price": 600,
+  "excitement": 4.4,
+  "intensity": 1.6,
+  "nausea": 1.0,
+  "entrance": {
+    "x": 3,
+    "z": 9
+  },
+  "exit": {
+    "x": 6,
+    "z": 9
+  },
+  "colour": "#3f7d4a",
+  "motion": {
+    "interval": 20,
+    "boarding": 11,
+    "boats": 4,
+    "halfWidth": 1.6,
+    "course": [
+      {
+        "x": 0,
+        "y": 0.5,
+        "z": 7.6,
+        "radius": 0,
+        "speed": 1.4
+      },
+      {
+        "x": 12.4,
+        "y": 0.5,
+        "z": 7.6,
+        "radius": 3.2,
+        "speed": 1.5
+      },
+      {
+        "x": 12.4,
+        "y": 0.5,
+        "z": 1.6,
+        "radius": 2.8,
+        "speed": 1.5
+      },
+      {
+        "x": 2.2,
+        "y": 0.5,
+        "z": 1.2,
+        "radius": 2.6,
+        "speed": 1.5
+      },
+      {
+        "x": 2.2,
+        "y": 0.5,
+        "z": -4.4,
+        "radius": 2.6,
+        "speed": 1.5
+      },
+      {
+        "x": 12.4,
+        "y": 0.5,
+        "z": -4.8,
+        "radius": 2.6,
+        "speed": 1.5
+      },
+      {
+        "x": 12.4,
+        "y": 0.5,
+        "z": -10.9,
+        "radius": 2.8,
+        "speed": 1.5
+      },
+      {
+        "x": -12.4,
+        "y": 0.5,
+        "z": -10.9,
+        "radius": 3.2,
+        "speed": 1.5
+      },
+      {
+        "x": -12.4,
+        "y": 0.5,
+        "z": -4.2,
+        "radius": 2.8,
+        "speed": 1.5
+      },
+      {
+        "x": -4.4,
+        "y": 0.5,
+        "z": -4.2,
+        "radius": 2.8,
+        "speed": 1.5
+      },
+      {
+        "x": -4.4,
+        "y": 0.5,
+        "z": 1.6,
+        "radius": 2.8,
+        "speed": 1.5
+      },
+      {
+        "x": -12.4,
+        "y": 0.5,
+        "z": 1.6,
+        "radius": 2.8,
+        "speed": 1.5
+      },
+      {
+        "x": -12.4,
+        "y": 0.5,
+        "z": 7.6,
+        "radius": 2.8,
+        "speed": 1.4
+      }
+    ],
+    "boat": {
+      "length": 3.9,
+      "width": 2.0,
+      "round": false,
+      "shapes": 2,
+      "bob": 0.03,
+      "rock": 1.0,
+      "seats": [
+        {
+          "x": -0.45,
+          "y": 0.52,
+          "z": -1.15,
+          "faces": 0
+        },
+        {
+          "x": 0.45,
+          "y": 0.52,
+          "z": -1.15,
+          "faces": 0
+        },
+        {
+          "x": -0.45,
+          "y": 0.52,
+          "z": -0.4,
+          "faces": 0
+        },
+        {
+          "x": 0.45,
+          "y": 0.52,
+          "z": -0.4,
+          "faces": 0
+        },
+        {
+          "x": -0.45,
+          "y": 0.52,
+          "z": 0.35,
+          "faces": 0
+        },
+        {
+          "x": 0.45,
+          "y": 0.52,
+          "z": 0.35,
+          "faces": 0
+        },
+        {
+          "x": -0.45,
+          "y": 0.52,
+          "z": 1.1,
+          "faces": 0
+        },
+        {
+          "x": 0.45,
+          "y": 0.52,
+          "z": 1.1,
+          "faces": 0
+        }
+      ]
+    },
+    "splashes": [],
+    "foam": 16,
+    "scenes": [
+      {
+        "part": "hippo",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8.2,
+            "y": 0.46,
+            "z": -1.7,
+            "yaw": 160
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.09,
+            "period": 8
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 4,
+            "period": 8,
+            "offset": 0.2
+          }
+        ]
+      },
+      {
+        "part": "hippo",
+        "keys": [
+          {
+            "at": 0,
+            "x": 9.1,
+            "y": 0.42,
+            "z": -2.0,
+            "yaw": -35
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.12,
+            "period": 10,
+            "offset": 0.4
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 6,
+            "period": 16
+          }
+        ]
+      },
+      {
+        "part": "croc-jaw",
+        "keys": [
+          {
+            "at": 0,
+            "x": 6.102,
+            "y": 1.1,
+            "z": -7.836,
+            "yaw": 51.57,
+            "pitch": 4
+          },
+          {
+            "at": 5,
+            "x": 6.102,
+            "y": 1.1,
+            "z": -7.836,
+            "yaw": 51.57,
+            "pitch": 4
+          },
+          {
+            "at": 6.5,
+            "x": 6.102,
+            "y": 1.1,
+            "z": -7.836,
+            "yaw": 51.57,
+            "pitch": 34
+          },
+          {
+            "at": 9.2,
+            "x": 6.102,
+            "y": 1.1,
+            "z": -7.836,
+            "yaw": 51.57,
+            "pitch": 34
+          },
+          {
+            "at": 10,
+            "x": 6.102,
+            "y": 1.1,
+            "z": -7.836,
+            "yaw": 51.57,
+            "pitch": 4
+          }
+        ],
+        "loops": true
+      },
+      {
+        "part": "elephant-head",
+        "keys": [
+          {
+            "at": 0,
+            "x": 7.4,
+            "y": 2.55,
+            "z": 4.7,
+            "yaw": 126.05
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 16,
+            "period": 10
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 8
+          }
+        ]
+      },
+      {
+        "part": "monkey",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.6,
+            "y": 4.6,
+            "z": -7.3,
+            "yaw": 200
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 20,
+            "period": 4
+          }
+        ]
+      },
+      {
+        "part": "parrot",
+        "keys": [
+          {
+            "at": 0,
+            "x": -1.1,
+            "y": 7.6,
+            "z": -1.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 10
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.35,
+            "period": 5
+          }
+        ]
+      },
+      {
+        "part": "parrot",
+        "keys": [
+          {
+            "at": 0,
+            "x": 1.6,
+            "y": 6.9,
+            "z": -3.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 10,
+            "offset": 0.45
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.3,
+            "period": 4
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 90000,
+    "after": ["helter-skelter"]
+  },
+  "light": {
+    "colour": "#ffcf8a",
+    "radius": 16
+  },
+  "inRain": 0.8
+}

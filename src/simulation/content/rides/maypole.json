@@ -1,0 +1,64 @@
+{
+  "id": "maypole",
+  "name": "Maypole",
+  "description": "Long ribbons carry you wide round a village maypole, over a green full of daisies.",
+  "engine": "swing",
+  "model": "maypole",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 11.6,
+  "capacity": 12,
+  "duration": 70,
+  "cost": 260000,
+  "runningCost": 160,
+  "price": 450,
+  "excitement": 3.6,
+  "intensity": 2.6,
+  "nausea": 2.3,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#e98ba3",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 14,
+    "ringHeight": 7.4,
+    "rows": [
+      {
+        "radius": 2.35,
+        "chairs": 12,
+        "offset": 0,
+        "chain": 6.4
+      }
+    ],
+    "shapes": 6,
+    "chair": {
+      "riders": 1,
+      "width": 0.6,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 0.7
+    },
+    "floor": 0.3
+  },
+  "research": {
+    "cost": 32000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffe0b8",
+    "radius": 9
+  },
+  "inRain": 0.45
+}

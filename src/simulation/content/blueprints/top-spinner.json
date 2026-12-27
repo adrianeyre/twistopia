@@ -1,0 +1,338 @@
+{
+  "id": "top-spinner",
+  "name": "Top Spinner",
+  "description": "Wind up a painted top and send it humming round the toy shop, through the blocks and off the shelf.",
+  "style": "spinning",
+  "theme": {
+    "car": "top-spinner-car",
+    "station": "top-spinner-station",
+    "track": {
+      "rails": "#e23b32",
+      "body": "#f7c531",
+      "ties": "#2f73c8",
+      "supports": "#3fa35a",
+      "braces": "#f3e8cc",
+      "lights": "#fff0b8",
+      "launch": "#e23b32"
+    },
+    "scenes": {
+      "blocks": {
+        "kind": "model",
+        "model": "top-spinner-blocks",
+        "width": 12,
+        "length": 12,
+        "height": 14,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 1314900,
+  "runningCost": 614,
+  "price": 1150,
+  "excitement": 7.2,
+  "intensity": 5.3,
+  "nausea": 6.8,
+  "colour": "#e23b32",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 13,
+      "turn": -90,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 32,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": -2,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 90,
+      "slope": -2,
+      "bank": 11
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": -2,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": -2,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18.8,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.2,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 15.5,
+      "turn": 90,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 14.3,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20.4,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 26.7,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "blocks"
+    },
+    {
+      "kind": "track",
+      "length": 9.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.4,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.2,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.3,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 21.2,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 19.8,
+      "turn": 90,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 18.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.4,
+      "turn": 0,
+      "slope": -6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 41.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 160000,
+    "after": ["dizzy-mouse", "pips-express"]
+  }
+}

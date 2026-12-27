@@ -1,0 +1,375 @@
+{
+  "id": "albatross",
+  "name": "Albatross",
+  "description": "Skim the waves on wide white wings, past the lighthouse and right through the hold of a tall ship.",
+  "style": "flying",
+  "theme": {
+    "car": "albatross-car",
+    "station": "albatross-station",
+    "track": {
+      "rails": "#f7f7f2",
+      "body": "#1f3b57",
+      "ties": "#e0b04a",
+      "supports": "#e9e4d4",
+      "braces": "#c23b32",
+      "lights": "#fff0c0",
+      "launch": "#6fc7ff"
+    },
+    "scenes": {
+      "ship": {
+        "kind": "model",
+        "model": "albatross-ship",
+        "width": 13,
+        "length": 30,
+        "height": 24,
+        "across": 0
+      },
+      "lighthouse": {
+        "kind": "model",
+        "model": "albatross-lighthouse",
+        "width": 14,
+        "length": 14,
+        "height": 25,
+        "across": -17
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 4120700,
+  "runningCost": 1238,
+  "price": 1700,
+  "excitement": 9.1,
+  "intensity": 8.7,
+  "nausea": 5.8,
+  "colour": "#1f3b57",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 33,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 42.8,
+      "turn": 0,
+      "slope": 33,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 20.9,
+      "turn": -100,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.2,
+      "turn": 0,
+      "slope": -32.4,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 43.4,
+      "turn": 0,
+      "slope": -32.4,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.4,
+      "turn": 0,
+      "slope": 20.911893612605205,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.9,
+      "turn": 0,
+      "slope": 20.911893612605205,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.7,
+      "turn": 0,
+      "slope": -22.137609890473477,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.7,
+      "turn": 0,
+      "slope": -22.137609890473477,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -62
+    },
+    {
+      "kind": "track",
+      "length": 29.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -62
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "ship"
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 84,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.7,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -3.6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.1,
+      "turn": 0,
+      "slope": -3.6,
+      "bank": -51
+    },
+    {
+      "kind": "track",
+      "length": 34,
+      "turn": -130,
+      "slope": -3.6,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 47.1,
+      "turn": -180,
+      "slope": -3.6,
+      "bank": -57,
+      "scene": "lighthouse"
+    },
+    {
+      "kind": "track",
+      "length": 34,
+      "turn": -130,
+      "slope": -3.6,
+      "bank": -57
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -2.938898133611879,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": -2.938898133611879,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 64,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15,
+      "turn": 0,
+      "slope": 0,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 25.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 0,
+      "slope": -12.882788498311442,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.3,
+      "turn": 0,
+      "slope": -12.882788498311442,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 30,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 280000,
+    "after": ["sky-manta"]
+  }
+}

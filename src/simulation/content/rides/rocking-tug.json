@@ -1,0 +1,63 @@
+{
+  "id": "rocking-tug",
+  "name": "Rocking Tug",
+  "description": "A cheerful little tug spins about as she rocks up and over the harbour waves.",
+  "engine": "pendulum",
+  "model": "rocking-tug",
+  "size": {
+    "width": 5,
+    "depth": 4
+  },
+  "height": 6.6,
+  "capacity": 12,
+  "duration": 62,
+  "cost": 400000,
+  "runningCost": 240,
+  "price": 550,
+  "excitement": 4.1,
+  "intensity": 2.9,
+  "nausea": 3.9,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 3,
+    "z": 4
+  },
+  "colour": "#d8432f",
+  "motion": {
+    "maxAngle": 34,
+    "period": 4.8,
+    "buildUpSeconds": 18,
+    "slowDownSeconds": 16,
+    "axleHeight": 8.3,
+    "disc": {
+      "y": -6.55,
+      "radius": 1.75,
+      "seats": 12,
+      "turns": 5,
+      "easeSeconds": 12,
+      "faces": "in"
+    },
+    "hull": {
+      "halfLength": 3.2,
+      "halfWidth": 3.2,
+      "below": 7.9
+    },
+    "frame": {
+      "legZ": 3.6,
+      "footX": 5,
+      "platformTop": 1.3
+    }
+  },
+  "research": {
+    "cost": 36000,
+    "after": ["helter-skelter"]
+  },
+  "light": {
+    "colour": "#ffe0a6",
+    "radius": 10
+  },
+  "inRain": 0.7
+}

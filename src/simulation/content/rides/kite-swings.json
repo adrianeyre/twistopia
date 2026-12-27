@@ -1,0 +1,75 @@
+{
+  "id": "kite-swings",
+  "name": "Kite Swings",
+  "description": "Seats for two hang under bright kites, which dip and soar as if the wind had caught them.",
+  "engine": "swing",
+  "model": "kite-swings",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 13.4,
+  "capacity": 16,
+  "duration": 78,
+  "cost": 480000,
+  "runningCost": 260,
+  "price": 650,
+  "excitement": 4.7,
+  "intensity": 3.7,
+  "nausea": 3.6,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#f2734a",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 12,
+    "ringHeight": 5.3,
+    "rows": [
+      {
+        "radius": 3.9,
+        "chairs": 8,
+        "offset": 0,
+        "chain": 4.3
+      }
+    ],
+    "shapes": 4,
+    "chair": {
+      "riders": 2,
+      "width": 1.2,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.2
+    },
+    "floor": 0.35,
+    "climb": {
+      "after": 6,
+      "seconds": 8,
+      "height": 1.4
+    },
+    "tilt": {
+      "after": 14,
+      "seconds": 10,
+      "degrees": 14,
+      "turns": 2
+    }
+  },
+  "research": {
+    "cost": 60000,
+    "after": ["chair-o-planes"]
+  },
+  "light": {
+    "colour": "#ffe2b0",
+    "radius": 10
+  },
+  "inRain": 0.5
+}

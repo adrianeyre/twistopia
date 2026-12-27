@@ -1,0 +1,80 @@
+{
+  "id": "grand-wheel",
+  "name": "Grand Wheel",
+  "description": "A towering white wheel that never stops turning. See the whole park from the top.",
+  "engine": "big-wheel",
+  "model": "grand-wheel",
+  "size": {
+    "width": 12,
+    "depth": 5
+  },
+  "height": 36,
+  "capacity": 64,
+  "duration": 154,
+  "cost": 1450000,
+  "runningCost": 620,
+  "price": 1000,
+  "excitement": 5.4,
+  "intensity": 2.2,
+  "nausea": 1.3,
+  "entrance": {
+    "x": 4,
+    "z": 5
+  },
+  "exit": {
+    "x": 7,
+    "z": 5
+  },
+  "colour": "#e8ecef",
+  "motion": {
+    "interval": 10,
+    "boarding": 6,
+    "radius": 15.6,
+    "axleHeight": 18.5,
+    "cabins": 16,
+    "loading": "moving",
+    "shapes": 4,
+    "seats": [
+      {
+        "x": -0.8,
+        "y": -1.75,
+        "z": -0.38,
+        "faces": -90
+      },
+      {
+        "x": -0.8,
+        "y": -1.75,
+        "z": 0.38,
+        "faces": -90
+      },
+      {
+        "x": 0.8,
+        "y": -1.75,
+        "z": -0.38,
+        "faces": 90
+      },
+      {
+        "x": 0.8,
+        "y": -1.75,
+        "z": 0.38,
+        "faces": 90
+      }
+    ],
+    "cabin": {
+      "width": 2.4,
+      "depth": 2,
+      "above": 0.3,
+      "below": 2.4
+    },
+    "gap": 2.4
+  },
+  "research": {
+    "cost": 140000,
+    "after": ["balloon-wheel"]
+  },
+  "light": {
+    "colour": "#dfe9ff",
+    "radius": 18
+  },
+  "inRain": 0.85
+}

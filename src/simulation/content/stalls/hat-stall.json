@@ -1,0 +1,39 @@
+{
+  "id": "hat-stall",
+  "name": "Hat Stand",
+  "description": "Silly hats and smart hats, which people wear for the rest of the day.",
+  "model": "hat-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4,
+  "cost": 64000,
+  "runningCost": 55,
+  "colour": "#5a3f8f",
+  "serviceSeconds": 6,
+  "product": {
+    "kind": "keepsake",
+    "name": "Hat",
+    "cost": 250,
+    "price": 900,
+    "worth": 1050,
+    "model": "hat",
+    "place": "head",
+    "appeal": 0.32,
+    "demand": {
+      "sunny": 1.4,
+      "cloudy": 0.9,
+      "rainy": 0.8
+    },
+    "stock": 40
+  },
+  "research": {
+    "cost": 20000,
+    "after": ["balloon-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

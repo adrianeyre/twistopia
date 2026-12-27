@@ -1,0 +1,40 @@
+{
+  "id": "hook-a-duck",
+  "name": "Hook-a-Duck",
+  "description": "Fish out a floating duck, and sometimes win a cuddly one.",
+  "model": "hook-a-duck",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.7,
+  "cost": 72000,
+  "runningCost": 55,
+  "colour": "#f2c230",
+  "serviceSeconds": 9,
+  "product": {
+    "kind": "game",
+    "name": "Cuddly duck",
+    "cost": 500,
+    "price": 300,
+    "worth": 340,
+    "model": "cuddly-duck",
+    "place": "arm",
+    "appeal": 0.5,
+    "chance": 0.35,
+    "demand": {
+      "sunny": 1.1,
+      "cloudy": 1,
+      "rainy": 0.6
+    },
+    "stock": 30
+  },
+  "research": {
+    "cost": 18000,
+    "after": ["drinks-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "comet-chains",
+  "name": "Comet Chains",
+  "description": "A blazing comet whips its chairs round so fast that they fly out almost flat.",
+  "engine": "swing",
+  "model": "comet-chains",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 14.5,
+  "capacity": 24,
+  "duration": 84,
+  "cost": 920000,
+  "runningCost": 460,
+  "price": 900,
+  "excitement": 6.1,
+  "intensity": 6,
+  "nausea": 5,
+  "entrance": {
+    "x": 2,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#3a2f8f",
+  "motion": {
+    "turns": 16,
+    "easeSeconds": 16,
+    "ringHeight": 5.6,
+    "rows": [
+      {
+        "radius": 3.6,
+        "chairs": 12,
+        "offset": 0,
+        "chain": 4.6
+      }
+    ],
+    "shapes": 3,
+    "chair": {
+      "riders": 2,
+      "width": 1.2,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.6
+    },
+    "floor": 0.35,
+    "climb": {
+      "after": 6,
+      "seconds": 10,
+      "height": 3.2
+    }
+  },
+  "research": {
+    "cost": 110000,
+    "after": ["wave-swinger"]
+  },
+  "light": {
+    "colour": "#b7c4ff",
+    "radius": 13
+  },
+  "inRain": 0.4
+}

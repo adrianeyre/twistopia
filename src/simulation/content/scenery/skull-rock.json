@@ -1,0 +1,18 @@
+{
+  "id": "skull-rock",
+  "name": "Skull Rock",
+  "description": "A huge skull of weathered stone. Its eyes glow at night.",
+  "model": "skull-rock",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 5.8,
+  "cost": 32000,
+  "colour": "#a89f8c",
+  "placing": "ground",
+  "light": {
+    "colour": "#ff9a4a",
+    "radius": 8
+  }
+}

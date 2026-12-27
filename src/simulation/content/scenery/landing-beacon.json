@@ -1,0 +1,19 @@
+{
+  "id": "landing-beacon",
+  "name": "Landing Beacon",
+  "description": "A bright blue lamp on three legs, so that nobody lands on the flower beds.",
+  "model": "landing-beacon",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.8,
+  "solid": 0.45,
+  "cost": 5000,
+  "colour": "#ff7a35",
+  "placing": "ground",
+  "light": {
+    "colour": "#8fe8ff",
+    "radius": 9
+  }
+}

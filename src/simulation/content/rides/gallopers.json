@@ -1,0 +1,58 @@
+{
+  "id": "gallopers",
+  "name": "Gallopers",
+  "description": "A steam-fair carousel of painted horses.",
+  "engine": "carousel",
+  "model": "gallopers",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 8.6,
+  "capacity": 24,
+  "duration": 75,
+  "cost": 450000,
+  "runningCost": 250,
+  "price": 600,
+  "excitement": 3.6,
+  "intensity": 1.8,
+  "nausea": 1.6,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#b3312c",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 9,
+    "deckHeight": 0.45,
+    "rows": [
+      {
+        "radius": 4.8,
+        "seats": 12,
+        "offset": 0,
+        "saddleHeight": 1.2,
+        "rise": 0.26,
+        "risesPerTurn": 4
+      },
+      {
+        "radius": 3.5,
+        "seats": 12,
+        "offset": 0.5,
+        "saddleHeight": 1.2,
+        "rise": 0.26,
+        "risesPerTurn": 4
+      }
+    ]
+  },
+  "research": "start",
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 11
+  },
+  "inRain": 0.95
+}

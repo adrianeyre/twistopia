@@ -1,0 +1,103 @@
+{
+  "id": "honey-pots",
+  "name": "Honey Pots",
+  "description": "Sticky pots waddle round a honeycomb, while a giant dipper drips over the biggest pot of all.",
+  "engine": "spinner",
+  "model": "honey-pots",
+  "size": {
+    "width": 4,
+    "depth": 4
+  },
+  "height": 7.4,
+  "capacity": 24,
+  "duration": 60,
+  "cost": 340000,
+  "runningCost": 190,
+  "price": 540,
+  "excitement": 3.9,
+  "intensity": 2.2,
+  "nausea": 3.4,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 2,
+    "z": 4
+  },
+  "colour": "#e59a1f",
+  "motion": {
+    "easeSeconds": 8,
+    "stages": [
+      {
+        "part": "deck",
+        "count": 1,
+        "radius": 0,
+        "height": 0.4,
+        "turns": 5
+      },
+      {
+        "part": "comb",
+        "count": 8,
+        "radius": 3.15,
+        "height": 0.1,
+        "turns": 0,
+        "hills": {
+          "count": 3,
+          "height": 0.34
+        }
+      },
+      {
+        "part": "pot",
+        "shapes": 4,
+        "count": 1,
+        "radius": 0,
+        "height": 0.08,
+        "turns": -4,
+        "sway": {
+          "degrees": 75,
+          "times": 9
+        },
+        "space": {
+          "radius": 1,
+          "below": 0.05,
+          "above": 1.7
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": 0,
+        "y": 0.5,
+        "z": 0.54,
+        "faces": 0
+      },
+      {
+        "x": 0.46,
+        "y": 0.5,
+        "z": -0.2,
+        "faces": 110
+      },
+      {
+        "x": -0.46,
+        "y": 0.5,
+        "z": -0.2,
+        "faces": -110
+      }
+    ],
+    "bounds": {
+      "inner": 1.4,
+      "outer": 4.6,
+      "floor": 0.35
+    }
+  },
+  "research": {
+    "cost": 28000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffd98a",
+    "radius": 9
+  },
+  "inRain": 0.55
+}

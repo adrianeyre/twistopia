@@ -1,0 +1,15 @@
+{
+  "id": "rum-barrels",
+  "name": "Barrels and Crates",
+  "description": "Cargo in a heap, all tied up with rope.",
+  "model": "rum-barrels",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.6,
+  "solid": 1.1,
+  "cost": 4500,
+  "colour": "#96683a",
+  "placing": "ground"
+}

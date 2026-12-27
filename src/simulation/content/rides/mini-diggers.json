@@ -1,0 +1,92 @@
+{
+  "id": "mini-diggers",
+  "name": "Mini Diggers",
+  "description": "Trundle round a muddy building site on your own digger, with its arm scooping away.",
+  "engine": "driving",
+  "model": "mini-diggers",
+  "size": { "width": 7, "depth": 6 },
+  "height": 11,
+  "capacity": 8,
+  "duration": 72,
+  "cost": 360000,
+  "runningCost": 200,
+  "price": 480,
+  "excitement": 3.4,
+  "intensity": 1.4,
+  "nausea": 0.6,
+  "entrance": { "x": 2, "z": 6 },
+  "exit": { "x": 4, "z": 6 },
+  "colour": "#e8a92c",
+  "motion": {
+    "floor": 0.1,
+    "topSpeed": 1.7,
+    "acceleration": 1.1,
+    "turnRate": 85,
+    "empties": "wait",
+    "car": {
+      "length": 2.2,
+      "width": 1.36,
+      "shapes": 4,
+      "seats": [{ "x": 0, "y": 0.74, "z": 0.24 }],
+      "wheels": [
+        { "part": "sprocket", "x": -0.5, "y": 0.24, "z": -0.6, "radius": 0.24, "steers": false },
+        { "part": "sprocket", "x": 0.5, "y": 0.24, "z": -0.6, "radius": 0.24, "steers": false },
+        { "part": "sprocket", "x": -0.5, "y": 0.24, "z": 0.6, "radius": 0.24, "steers": false },
+        { "part": "sprocket", "x": 0.5, "y": 0.24, "z": 0.6, "radius": 0.24, "steers": false }
+      ],
+      "steering": { "part": "steering-wheel", "x": 0, "y": 1.12, "z": -0.2, "tilt": 40 },
+      "fittings": [
+        {
+          "part": "boom",
+          "keys": [{ "at": 0, "x": -0.44, "y": 0.86, "z": -0.46 }],
+          "moves": [{ "kind": "rock", "axis": "x", "amount": 9, "period": 6 }],
+          "limbs": [
+            {
+              "part": "dipper",
+              "keys": [{ "at": 0, "x": 0, "y": 0.92, "z": -0.42 }],
+              "moves": [{ "kind": "rock", "axis": "x", "amount": 14, "period": 6, "offset": 0.3 }]
+            }
+          ]
+        }
+      ]
+    },
+    "ground": {
+      "kind": "arena",
+      "halfWidth": 9.2,
+      "halfDepth": 4.7,
+      "corner": 1.6,
+      "bounce": 0.3,
+      "marks": [
+        { "x": -6.3, "z": 3, "faces": 0 },
+        { "x": -2.1, "z": 3, "faces": 0 },
+        { "x": 2.1, "z": 3, "faces": 0 },
+        { "x": 6.3, "z": 3, "faces": 0 },
+        { "x": 6.3, "z": -3, "faces": 180 },
+        { "x": 2.1, "z": -3, "faces": 180 },
+        { "x": -2.1, "z": -3, "faces": 180 },
+        { "x": -6.3, "z": -3, "faces": 180 }
+      ]
+    },
+    "actors": [
+      {
+        "part": "jib",
+        "keys": [
+          { "at": 0, "x": -8.4, "y": 8.3, "z": -6.9, "yaw": -8 },
+          { "at": 14, "x": -8.4, "y": 8.3, "z": -6.9, "yaw": -62 },
+          { "at": 18, "x": -8.4, "y": 8.3, "z": -6.9, "yaw": -62 },
+          { "at": 32, "x": -8.4, "y": 8.3, "z": -6.9, "yaw": -8 },
+          { "at": 36, "x": -8.4, "y": 8.3, "z": -6.9, "yaw": -8 }
+        ],
+        "loops": true
+      },
+      {
+        "part": "mixer",
+        "keys": [{ "at": 0, "x": 8.2, "y": 1.35, "z": -6.8, "yaw": 25, "pitch": 28 }],
+        "moves": [{ "kind": "turn", "axis": "z", "amount": 1, "period": 6 }]
+      }
+    ]
+  },
+  "research": { "cost": 35000, "after": ["tractor-trail"] },
+  "light": { "colour": "#ffd9a0", "radius": 12 },
+  "inRain": 0.45
+}

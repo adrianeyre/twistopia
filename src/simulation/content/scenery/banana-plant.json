@@ -1,0 +1,15 @@
+{
+  "id": "banana-plant",
+  "name": "Banana Plant",
+  "description": "Broad, torn leaves over a heavy bunch of bananas.",
+  "model": "banana-plant",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4,
+  "solid": 0.4,
+  "cost": 4200,
+  "colour": "#7fae3c",
+  "placing": "ground"
+}

@@ -1,0 +1,289 @@
+{
+  "id": "pips-express",
+  "name": "Pip's Express",
+  "description": "A bright toy train that puffs through the hill and past the sheep, right on time.",
+  "style": "junior",
+  "theme": {
+    "car": "pips-express-car",
+    "station": "pips-express-station",
+    "track": {
+      "rails": "#c8ced4",
+      "body": "#b0302a",
+      "ties": "#8a5a34",
+      "supports": "#2f73c8",
+      "braces": "#f2b632",
+      "lights": "#ffe9b0",
+      "launch": "#f2b632"
+    },
+    "scenes": {
+      "hill": {
+        "kind": "model",
+        "model": "pips-express-hill",
+        "width": 12,
+        "length": 11,
+        "height": 8,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 643900,
+  "runningCost": 361,
+  "price": 550,
+  "excitement": 4.1,
+  "intensity": 1.9,
+  "nausea": 2.1,
+  "colour": "#2f73c8",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 13,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 11.1,
+      "turn": 0,
+      "slope": 13,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -5
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": -3,
+      "bank": -5
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -3,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.8,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 20
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": 90,
+      "slope": 0,
+      "bank": 20
+    },
+    {
+      "kind": "track",
+      "length": 11,
+      "turn": 0,
+      "slope": 0,
+      "bank": -19,
+      "scene": "hill"
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -19
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 7,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 7,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 58,
+      "turn": 0,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 17,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 45000,
+    "after": ["caterpillar-capers"]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "moon-buggy",
+  "name": "Moon Buggy",
+  "description": "A buggy for two, with room at the back for interesting rocks.",
+  "model": "moon-buggy",
+  "size": {
+    "width": 2,
+    "depth": 1
+  },
+  "height": 2.3,
+  "cost": 9500,
+  "colour": "#ff7a35",
+  "placing": "ground"
+}

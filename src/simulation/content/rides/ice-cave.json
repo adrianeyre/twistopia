@@ -1,0 +1,753 @@
+{
+  "id": "ice-cave",
+  "name": "Ice Cave",
+  "description": "Hop across the floes of a frozen lake, past a woolly mammoth who has been asleep for ages.",
+  "engine": "walk-through",
+  "model": "ice-cave",
+  "size": {
+    "width": 7,
+    "depth": 6
+  },
+  "height": 12,
+  "capacity": 13,
+  "duration": 89,
+  "cost": 610000,
+  "runningCost": 300,
+  "price": 640,
+  "excitement": 4.6,
+  "intensity": 1.8,
+  "nausea": 0.7,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 5,
+    "z": 6
+  },
+  "colour": "#a9dcf2",
+  "motion": {
+    "interval": 7,
+    "wall": {
+      "thick": 0.5,
+      "height": 4.4
+    },
+    "walls": [
+      {
+        "from": [-9.6, 3],
+        "to": [-7.2, 3]
+      },
+      {
+        "from": [-4.8, 3],
+        "to": [4.8, 3]
+      },
+      {
+        "from": [7.2, 3],
+        "to": [9.6, 3]
+      },
+      {
+        "from": [-9.6, -8.1],
+        "to": [9.6, -8.1]
+      },
+      {
+        "from": [-9.6, -8.1],
+        "to": [-9.6, 3]
+      },
+      {
+        "from": [9.6, -8.1],
+        "to": [9.6, 3]
+      },
+      {
+        "from": [-9.6, -3],
+        "to": [-6.6, -3]
+      },
+      {
+        "from": [-4.6, -3],
+        "to": [-3, -3]
+      },
+      {
+        "from": [-3, -8.1],
+        "to": [-3, -7]
+      },
+      {
+        "from": [-3, -5],
+        "to": [-3, 0.3]
+      },
+      {
+        "from": [-3, 2.3],
+        "to": [-3, 3]
+      },
+      {
+        "from": [4.2, -8.1],
+        "to": [4.2, -7]
+      },
+      {
+        "from": [4.2, -5],
+        "to": [4.2, 3]
+      },
+      {
+        "from": [4.2, -1.5],
+        "to": [6.3, -1.5]
+      },
+      {
+        "from": [8.3, -1.5],
+        "to": [9.6, -1.5]
+      },
+      {
+        "from": [-3, -0.6],
+        "to": [1.6, -0.6],
+        "thick": 0.1,
+        "top": 1.1
+      },
+      {
+        "from": [3.2, -0.6],
+        "to": [4.2, -0.6],
+        "thick": 0.1,
+        "top": 1.1
+      },
+      {
+        "from": [-3, -4.4],
+        "to": [1.6, -4.4],
+        "thick": 0.1,
+        "top": 1.1
+      },
+      {
+        "from": [3.2, -4.4],
+        "to": [4.2, -4.4],
+        "thick": 0.1,
+        "top": 1.1
+      },
+      {
+        "from": [1.6, -4.4],
+        "to": [1.6, -0.6],
+        "thick": 0.1,
+        "top": 1.1
+      },
+      {
+        "from": [3.2, -4.4],
+        "to": [3.2, -0.6],
+        "thick": 0.1,
+        "top": 1.1
+      },
+      {
+        "from": [-8.4, -7],
+        "to": [-8.4, -7],
+        "thick": 1.6,
+        "top": 2
+      },
+      {
+        "from": [8.75, -5.4],
+        "to": [8.75, -3.6],
+        "thick": 1.3,
+        "top": 1
+      },
+      {
+        "from": [8.9, 1.2],
+        "to": [8.9, 1.2],
+        "thick": 1.1,
+        "top": 1.6
+      },
+      {
+        "from": [-9, 0.2],
+        "to": [-9, 0.2],
+        "thick": 1,
+        "top": 1.6
+      },
+      {
+        "from": [-6.2, -7.6],
+        "to": [-4.6, -7.6],
+        "thick": 0.7,
+        "top": 1.2
+      }
+    ],
+    "pace": 1.05,
+    "lane": 0.28,
+    "floors": [
+      {
+        "from": [-9.6, -8.1],
+        "to": [9.6, 9],
+        "height": 0.1
+      },
+      {
+        "from": [1.65, -1.34],
+        "to": [3.15, -0.62],
+        "height": 0.26,
+        "bobs": {
+          "amount": 0.05,
+          "period": 3.2,
+          "offset": 0.0
+        }
+      },
+      {
+        "from": [1.65, -2.1],
+        "to": [3.15, -1.38],
+        "height": 0.26,
+        "bobs": {
+          "amount": 0.05,
+          "period": 3.2,
+          "offset": 0.17
+        }
+      },
+      {
+        "from": [1.65, -2.86],
+        "to": [3.15, -2.14],
+        "height": 0.26,
+        "bobs": {
+          "amount": 0.05,
+          "period": 3.2,
+          "offset": 0.34
+        }
+      },
+      {
+        "from": [1.65, -3.62],
+        "to": [3.15, -2.9],
+        "height": 0.26,
+        "bobs": {
+          "amount": 0.05,
+          "period": 3.2,
+          "offset": 0.51
+        }
+      },
+      {
+        "from": [1.65, -4.38],
+        "to": [3.15, -3.66],
+        "height": 0.26,
+        "bobs": {
+          "amount": 0.05,
+          "period": 3.2,
+          "offset": 0.68
+        }
+      }
+    ],
+    "places": {
+      "gate": [-6, 0.1, 7.6],
+      "porch": [-6, 0.1, 4.6],
+      "hall": [-6, 0.1, 1.4],
+      "bend": [-4.8, 0.1, 1.2],
+      "shore": [-1, 0.1, 1.2],
+      "jetty": [2.4, 0.1, 0.7],
+      "first": [2.4, 0.26, -0.6],
+      "last": [2.4, 0.26, -4.4],
+      "bank": [2.4, 0.1, -5.6],
+      "cleft": [4.2, 0.1, -6],
+      "beach": [6, 0.1, -5.8],
+      "arch": [7.3, 0.1, -3],
+      "neck": [7.3, 0.1, -1.5],
+      "den": [6.8, 0.1, 0.5],
+      "mouth": [6, 0.1, 1.8],
+      "out": [6, 0.1, 4.6],
+      "exit": [6, 0.1, 7.6],
+      "notch": [-5.6, 0.1, -3],
+      "grotto": [-5.6, 0.1, -5],
+      "seam": [-4.4, 0.1, -6],
+      "slot": [-3, 0.1, -6],
+      "far": [-0.6, 0.1, -6],
+      "geode": [-7.2, 0.1, -5.4],
+      "alcove": [-8.2, 0.1, -1.6],
+      "rookery": [6.2, 0.1, -3],
+      "igloo": [7.7, 0.1, 1.2]
+    },
+    "links": [
+      {
+        "from": "gate",
+        "to": "porch"
+      },
+      {
+        "from": "porch",
+        "to": "hall"
+      },
+      {
+        "from": "hall",
+        "to": "bend"
+      },
+      {
+        "from": "bend",
+        "to": "shore"
+      },
+      {
+        "from": "shore",
+        "to": "jetty"
+      },
+      {
+        "from": "jetty",
+        "to": "first"
+      },
+      {
+        "from": "first",
+        "to": "last"
+      },
+      {
+        "from": "last",
+        "to": "bank"
+      },
+      {
+        "from": "bank",
+        "to": "cleft"
+      },
+      {
+        "from": "cleft",
+        "to": "beach"
+      },
+      {
+        "from": "beach",
+        "to": "arch"
+      },
+      {
+        "from": "arch",
+        "to": "neck"
+      },
+      {
+        "from": "neck",
+        "to": "den"
+      },
+      {
+        "from": "den",
+        "to": "mouth"
+      },
+      {
+        "from": "mouth",
+        "to": "out"
+      },
+      {
+        "from": "out",
+        "to": "exit"
+      },
+      {
+        "from": "hall",
+        "to": "notch"
+      },
+      {
+        "from": "notch",
+        "to": "grotto"
+      },
+      {
+        "from": "grotto",
+        "to": "seam"
+      },
+      {
+        "from": "seam",
+        "to": "slot"
+      },
+      {
+        "from": "slot",
+        "to": "far"
+      },
+      {
+        "from": "far",
+        "to": "bank"
+      },
+      {
+        "from": "grotto",
+        "to": "geode"
+      },
+      {
+        "from": "hall",
+        "to": "alcove"
+      },
+      {
+        "from": "arch",
+        "to": "rookery"
+      },
+      {
+        "from": "den",
+        "to": "igloo"
+      }
+    ],
+    "start": "gate",
+    "end": "exit",
+    "pauses": {
+      "shore": 2.5,
+      "geode": 3,
+      "beach": 2,
+      "rookery": 2.5,
+      "far": 2,
+      "igloo": 1.5
+    },
+    "variety": 24,
+    "wrong": 0.5,
+    "avatar": {
+      "start": [-6, 0.1, 1.9],
+      "faces": 0,
+      "out": [6, 2.1],
+      "within": 0.7
+    },
+    "actors": [
+      {
+        "part": "inside-floe",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.4,
+            "y": 0.26,
+            "z": -0.98
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.05,
+            "period": 3.2,
+            "offset": 0.0
+          }
+        ]
+      },
+      {
+        "part": "inside-floe",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.4,
+            "y": 0.26,
+            "z": -1.74,
+            "yaw": 180
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.05,
+            "period": 3.2,
+            "offset": 0.17
+          }
+        ]
+      },
+      {
+        "part": "inside-floe",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.4,
+            "y": 0.26,
+            "z": -2.5
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.05,
+            "period": 3.2,
+            "offset": 0.34
+          }
+        ]
+      },
+      {
+        "part": "inside-floe",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.4,
+            "y": 0.26,
+            "z": -3.26,
+            "yaw": 180
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.05,
+            "period": 3.2,
+            "offset": 0.51
+          }
+        ]
+      },
+      {
+        "part": "inside-floe",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.4,
+            "y": 0.26,
+            "z": -4.02
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.05,
+            "period": 3.2,
+            "offset": 0.68
+          }
+        ]
+      },
+      {
+        "part": "inside-penguin",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8.5,
+            "y": 1.0,
+            "z": -4.9,
+            "yaw": -100
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 1.6
+          }
+        ]
+      },
+      {
+        "part": "inside-penguin",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8.8,
+            "y": 1.0,
+            "z": -4.1,
+            "yaw": -70
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 1.4,
+            "offset": 0.4
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 20,
+            "period": 5
+          }
+        ]
+      },
+      {
+        "part": "inside-penguin",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5,
+            "y": 0.1,
+            "z": -2.2,
+            "yaw": 20
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 10,
+            "period": 1.5,
+            "offset": 0.2
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 25,
+            "period": 6
+          }
+        ]
+      },
+      {
+        "part": "inside-slider",
+        "keys": [
+          {
+            "at": 0,
+            "x": 9.0,
+            "y": 1.0,
+            "z": -3.4,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 9.0,
+            "y": 1.0,
+            "z": -3.4,
+            "yaw": 0
+          },
+          {
+            "at": 3.4,
+            "x": 9.0,
+            "y": 1.0,
+            "z": -5.6,
+            "yaw": 0
+          },
+          {
+            "at": 4.4,
+            "x": 9.0,
+            "y": 1.0,
+            "z": -5.6,
+            "yaw": 180
+          },
+          {
+            "at": 6.8,
+            "x": 9.0,
+            "y": 1.0,
+            "z": -3.4,
+            "yaw": 180
+          },
+          {
+            "at": 8,
+            "x": 9.0,
+            "y": 1.0,
+            "z": -3.4,
+            "yaw": 360
+          }
+        ],
+        "loops": true
+      },
+      {
+        "part": "inside-tail",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.5,
+            "y": -0.95,
+            "z": -3.6,
+            "yaw": 30
+          },
+          {
+            "at": 4,
+            "x": -2.5,
+            "y": -0.95,
+            "z": -3.6,
+            "yaw": 30
+          },
+          {
+            "at": 6,
+            "x": -2.5,
+            "y": 0.15,
+            "z": -3.6,
+            "yaw": 30
+          },
+          {
+            "at": 8,
+            "x": -2.5,
+            "y": 0.15,
+            "z": -3.6,
+            "yaw": 30
+          },
+          {
+            "at": 10,
+            "x": -2.5,
+            "y": -0.95,
+            "z": -3.6,
+            "yaw": 30
+          },
+          {
+            "at": 13,
+            "x": -2.5,
+            "y": -0.95,
+            "z": -3.6,
+            "yaw": 30
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.06,
+            "period": 3
+          }
+        ]
+      },
+      {
+        "part": "inside-gem",
+        "keys": [
+          {
+            "at": 0,
+            "x": -8.4,
+            "y": 2.5,
+            "z": -7
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 16
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.08,
+            "period": 4
+          }
+        ]
+      },
+      {
+        "part": "inside-snowflake",
+        "keys": [
+          {
+            "at": 0,
+            "x": -6,
+            "y": 3.2,
+            "z": -0.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 14
+          }
+        ]
+      },
+      {
+        "part": "inside-snowflake",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0.6,
+            "y": 3.3,
+            "z": -6.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": -1,
+            "period": 17
+          }
+        ]
+      },
+      {
+        "part": "inside-snowflake",
+        "keys": [
+          {
+            "at": 0,
+            "x": 6.9,
+            "y": 3.3,
+            "z": 0.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 15
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 80000,
+    "after": ["snowmobiles"]
+  },
+  "light": {
+    "colour": "#a8e4ff",
+    "radius": 13
+  },
+  "inRain": 1,
+  "interior": {
+    "from": [-9.6, 0, -8.1],
+    "to": [9.6, 4.4, 3],
+    "brightness": 1
+  }
+}

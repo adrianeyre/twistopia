@@ -1,0 +1,15 @@
+{
+  "id": "kapok-tree",
+  "name": "Kapok Tree",
+  "description": "A forest giant with roots like walls, and hanging vines.",
+  "model": "kapok-tree",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 12.5,
+  "solid": 1.1,
+  "cost": 14000,
+  "colour": "#3f7a3a",
+  "placing": "ground"
+}

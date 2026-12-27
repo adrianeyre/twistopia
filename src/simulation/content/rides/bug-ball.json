@@ -1,0 +1,41 @@
+{
+  "id": "bug-ball",
+  "name": "Bug Ball",
+  "description": "Beetles, ants and grasshoppers balance on rolling balls at a picnic under a glitter ball.",
+  "engine": "carousel",
+  "model": "bug-ball",
+  "size": { "width": 4, "depth": 4 },
+  "height": 6.9,
+  "capacity": 10,
+  "duration": 65,
+  "cost": 290000,
+  "runningCost": 160,
+  "price": 480,
+  "excitement": 3.7,
+  "intensity": 1.6,
+  "nausea": 1.5,
+  "entrance": { "x": 0, "z": 4 },
+  "exit": { "x": 3, "z": 4 },
+  "colour": "#c8372f",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 9,
+    "deckHeight": 0.2,
+    "rows": [
+      {
+        "radius": 3.5,
+        "seats": 10,
+        "offset": 0,
+        "saddleHeight": 1.8,
+        "rise": 0.16,
+        "risesPerTurn": 4,
+        "shapes": [0, 1, 2, 3, 0, 2, 1, 0, 3, 1],
+        "swell": 4,
+        "rolls": [{ "radius": 0.42, "ahead": 0.02, "below": 1.12, "shapes": [0, 1, 2] }]
+      }
+    ]
+  },
+  "research": { "cost": 28000, "after": ["gallopers"] },
+  "light": { "colour": "#ffd0e4", "radius": 9 },
+  "inRain": 0.6
+}

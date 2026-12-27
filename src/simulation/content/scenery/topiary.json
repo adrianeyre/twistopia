@@ -1,0 +1,15 @@
+{
+  "id": "topiary",
+  "name": "Spiral Topiary",
+  "description": "A box tree clipped into a neat spiral.",
+  "model": "topiary",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.3,
+  "solid": 0.5,
+  "placing": "ground",
+  "cost": 2500,
+  "colour": "#3f7a45"
+}

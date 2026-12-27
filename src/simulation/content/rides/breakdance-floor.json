@@ -1,0 +1,105 @@
+{
+  "id": "breakdance-floor",
+  "name": "Breakdance Floor",
+  "description": "Lace up a giant trainer and spin on records, on a floor that tips to the beat of the boombox.",
+  "engine": "spinner",
+  "model": "breakdance-floor",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 10,
+  "capacity": 32,
+  "duration": 72,
+  "cost": 1050000,
+  "runningCost": 560,
+  "price": 1100,
+  "excitement": 7.1,
+  "intensity": 7,
+  "nausea": 7.4,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#e2388a",
+  "motion": {
+    "easeSeconds": 9,
+    "stages": [
+      {
+        "part": "ram",
+        "count": 1,
+        "radius": 0,
+        "height": 0.5,
+        "turns": 0,
+        "lift": 0.9
+      },
+      {
+        "part": "deck",
+        "count": 1,
+        "radius": 0,
+        "height": 0,
+        "turns": 8,
+        "tilt": {
+          "degrees": 6,
+          "turns": -3
+        }
+      },
+      {
+        "part": "record",
+        "count": 4,
+        "radius": 3.95,
+        "height": 0.12,
+        "turns": -17
+      },
+      {
+        "part": "trainer",
+        "shapes": 4,
+        "count": 4,
+        "radius": 1.6,
+        "height": 0.08,
+        "turns": 6,
+        "sway": {
+          "degrees": 100,
+          "times": 11
+        },
+        "space": {
+          "radius": 1.08,
+          "below": 0.05,
+          "above": 1.8
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.28,
+        "y": 0.72,
+        "z": 0.28,
+        "faces": 0
+      },
+      {
+        "x": 0.28,
+        "y": 0.72,
+        "z": 0.28,
+        "faces": 0
+      }
+    ],
+    "bounds": {
+      "inner": 1.2,
+      "outer": 6.7,
+      "floor": 0.3
+    }
+  },
+  "research": {
+    "cost": 130000,
+    "after": ["waltzer", "scrambler"]
+  },
+  "light": {
+    "colour": "#ff9ad8",
+    "radius": 14
+  },
+  "inRain": 0.5
+}

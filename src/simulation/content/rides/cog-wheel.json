@@ -1,0 +1,130 @@
+{
+  "id": "cog-wheel",
+  "name": "Cog Wheel",
+  "description": "Brass cogs click round behind a giant clock and carry copper cabins through the steam.",
+  "engine": "big-wheel",
+  "model": "cog-wheel",
+  "size": {
+    "width": 8,
+    "depth": 4
+  },
+  "height": 20.2,
+  "capacity": 32,
+  "duration": 74,
+  "cost": 720000,
+  "runningCost": 380,
+  "price": 750,
+  "excitement": 4.6,
+  "intensity": 2.3,
+  "nausea": 1.5,
+  "entrance": {
+    "x": 2,
+    "z": 4
+  },
+  "exit": {
+    "x": 5,
+    "z": 4
+  },
+  "colour": "#b9813a",
+  "motion": {
+    "interval": 10,
+    "boarding": 6,
+    "radius": 8,
+    "axleHeight": 11.05,
+    "cabins": 8,
+    "loading": "stopped",
+    "shapes": 4,
+    "seats": [
+      {
+        "x": -0.76,
+        "y": -1.75,
+        "z": -0.34,
+        "faces": -90
+      },
+      {
+        "x": -0.76,
+        "y": -1.75,
+        "z": 0.34,
+        "faces": -90
+      },
+      {
+        "x": 0.76,
+        "y": -1.75,
+        "z": -0.34,
+        "faces": 90
+      },
+      {
+        "x": 0.76,
+        "y": -1.75,
+        "z": 0.34,
+        "faces": 90
+      }
+    ],
+    "cabin": {
+      "width": 2.4,
+      "depth": 2.1,
+      "above": 0.8,
+      "below": 2.5
+    },
+    "gap": 2.4,
+    "gears": [
+      {
+        "x": -2.45,
+        "y": 6.13,
+        "z": 1.55,
+        "turns": 6
+      },
+      {
+        "x": 2.45,
+        "y": 6.13,
+        "z": 1.55,
+        "turns": 6
+      },
+      {
+        "x": 0,
+        "y": 8.34,
+        "z": 2.35,
+        "turns": -12
+      },
+      {
+        "x": -2.45,
+        "y": 6.13,
+        "z": -1.55,
+        "turns": 6
+      },
+      {
+        "x": 2.45,
+        "y": 6.13,
+        "z": -1.55,
+        "turns": 6
+      },
+      {
+        "x": 0,
+        "y": 8.34,
+        "z": -2.35,
+        "turns": -12
+      },
+      {
+        "x": 0,
+        "y": 11.05,
+        "z": 3.72,
+        "turns": -1
+      },
+      {
+        "x": 0,
+        "y": 11.05,
+        "z": 3.78,
+        "turns": -12
+      }
+    ]
+  },
+  "research": {
+    "cost": 80000,
+    "after": ["balloon-wheel"]
+  },
+  "light": {
+    "colour": "#ffbf73",
+    "radius": 13
+  },
+  "inRain": 0.8
+}

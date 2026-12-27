@@ -1,0 +1,159 @@
+{
+  "id": "cable-cars",
+  "name": "Cable Cars",
+  "description": "Float high above the park in a glass cabin for eight, from a station carved into the crag.",
+  "engine": "transport",
+  "model": "cable-cars",
+  "size": {
+    "width": 6,
+    "depth": 4
+  },
+  "height": 15,
+  "capacity": 40,
+  "duration": 67,
+  "cost": 1380000,
+  "runningCost": 480,
+  "price": 600,
+  "excitement": 4.2,
+  "intensity": 1.6,
+  "nausea": 1.1,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 4,
+    "z": 4
+  },
+  "colour": "#c8372d",
+  "motion": {
+    "interval": 14,
+    "boarding": 11,
+    "loading": "moving",
+    "trains": 16,
+    "speed": {
+      "open": 3,
+      "platform": 0.6,
+      "change": 0.7
+    },
+    "track": {
+      "kind": "cable",
+      "station": 3.6,
+      "open": 13.5,
+      "slope": 0.5,
+      "halfWidth": 1.25,
+      "above": 0.7,
+      "below": 3.3,
+      "colour": "#8e2f2a"
+    },
+    "leaves": {
+      "x": 7,
+      "z": 2
+    },
+    "returns": {
+      "x": -2,
+      "z": 2
+    },
+    "course": [
+      {
+        "x": 8,
+        "z": -4
+      },
+      {
+        "x": 8,
+        "z": -15
+      },
+      {
+        "x": -3,
+        "z": -15
+      },
+      {
+        "x": -3,
+        "z": -4
+      }
+    ],
+    "limits": {
+      "corners": 8,
+      "length": 640,
+      "bend": 3.4,
+      "tightest": 3,
+      "cost": 3200
+    },
+    "train": [
+      {
+        "part": "cabin",
+        "behind": 0,
+        "length": 2.7,
+        "wheelbase": 0,
+        "hangs": true
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.66,
+        "y": -2.5,
+        "z": 0.72,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.22,
+        "y": -2.5,
+        "z": 0.72,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.22,
+        "y": -2.5,
+        "z": 0.72,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.66,
+        "y": -2.5,
+        "z": 0.72,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.66,
+        "y": -2.5,
+        "z": -0.72,
+        "faces": 180,
+        "car": 0
+      },
+      {
+        "x": -0.22,
+        "y": -2.5,
+        "z": -0.72,
+        "faces": 180,
+        "car": 0
+      },
+      {
+        "x": 0.22,
+        "y": -2.5,
+        "z": -0.72,
+        "faces": 180,
+        "car": 0
+      },
+      {
+        "x": 0.66,
+        "y": -2.5,
+        "z": -0.72,
+        "faces": 180,
+        "car": 0
+      }
+    ]
+  },
+  "research": {
+    "cost": 170000,
+    "after": ["chairlift"]
+  },
+  "light": {
+    "colour": "#ffe0b0",
+    "radius": 11
+  },
+  "inRain": 0.95
+}

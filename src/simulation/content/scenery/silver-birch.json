@@ -1,0 +1,15 @@
+{
+  "id": "silver-birch",
+  "name": "Silver Birch",
+  "description": "A slim tree with pale bark and light leaves.",
+  "model": "silver-birch",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 6.6,
+  "solid": 0.25,
+  "placing": "ground",
+  "cost": 3000,
+  "colour": "#8fae5a"
+}

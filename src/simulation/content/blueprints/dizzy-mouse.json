@@ -1,0 +1,373 @@
+{
+  "id": "dizzy-mouse",
+  "name": "Dizzy Mouse",
+  "description": "Tight corners, sudden drops and a hole in the cheese. This mouse never looks where it is going.",
+  "style": "spinning",
+  "theme": {
+    "car": "dizzy-mouse-car",
+    "station": "dizzy-mouse-station",
+    "track": {
+      "rails": "#f6b92c",
+      "body": "#d8792a",
+      "ties": "#fff1cc",
+      "supports": "#8d949d",
+      "braces": "#6c737c",
+      "lights": "#ffe7a0",
+      "launch": "#e2463f"
+    },
+    "scenes": {
+      "cheese": {
+        "kind": "model",
+        "model": "dizzy-mouse-cheese",
+        "width": 12,
+        "length": 12,
+        "height": 14,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 1346600,
+  "runningCost": 588,
+  "price": 950,
+  "excitement": 6.3,
+  "intensity": 3.5,
+  "nausea": 5,
+  "colour": "#f6b92c",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 27,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 24,
+      "turn": 0,
+      "slope": 27,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": -90,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23,
+      "turn": -180,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -1.5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23,
+      "turn": 180,
+      "slope": -1,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -1,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23,
+      "turn": -180,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.4,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23,
+      "turn": 180,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.4,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "cheese"
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.5,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": -90,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 19.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": -90,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.6,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": -90,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 120000,
+    "after": ["spinning"]
+  }
+}

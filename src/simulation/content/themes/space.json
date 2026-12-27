@@ -1,0 +1,35 @@
+{
+  "id": "space",
+  "name": "Space",
+  "description": "A moon base with rockets, craters and plants that nobody has named yet.",
+  "colour": "#7d6bff",
+  "paving": {
+    "path": {
+      "style": "plates",
+      "rows": 4,
+      "tones": ["#aab1c0", "#b4bac8", "#a0a8b8", "#bcc2ce"],
+      "gaps": "#4d5466"
+    },
+    "queue": {
+      "style": "plates",
+      "rows": 6,
+      "tones": ["#5d6486", "#666d90", "#555c7c", "#6c7398"],
+      "gaps": "#2b3049"
+    }
+  },
+  "kerb": "#5b6278",
+  "rail": "#4fd8f5",
+  "post": "#e6eaf2",
+  "fence": "laser-fence",
+  "lamp": "landing-beacon",
+  "scenery": [
+    "moon-crater",
+    "satellite-dish",
+    "crystal-cluster",
+    "alien-plant",
+    "planet-globe",
+    "astronaut-statue",
+    "moon-buggy",
+    "moon-rocket"
+  ]
+}

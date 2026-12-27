@@ -1,0 +1,1229 @@
+{
+  "id": "ghost-manor",
+  "name": "Ghost Manor",
+  "description": "Doom buggies crash through the doors of a haunted house. Somebody is still at home.",
+  "engine": "dark-ride",
+  "model": "ghost-manor",
+  "size": {
+    "width": 7,
+    "depth": 6
+  },
+  "height": 12,
+  "capacity": 24,
+  "duration": 65,
+  "cost": 820000,
+  "runningCost": 420,
+  "price": 800,
+  "excitement": 5.2,
+  "intensity": 3.9,
+  "nausea": 1.4,
+  "entrance": {
+    "x": 2,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#4a3a5a",
+  "motion": {
+    "interval": 12,
+    "boarding": 7,
+    "cars": 6,
+    "wall": {
+      "thick": 0.12,
+      "height": 3.7
+    },
+    "walls": [
+      {
+        "from": [-9.9, 3.5],
+        "to": [-9.3, 3.5]
+      },
+      {
+        "from": [-7.1, 3.5],
+        "to": [7.1, 3.5]
+      },
+      {
+        "from": [9.3, 3.5],
+        "to": [9.9, 3.5]
+      },
+      {
+        "from": [-9.9, -8.5],
+        "to": [9.9, -8.5]
+      },
+      {
+        "from": [-9.9, -8.5],
+        "to": [-9.9, 3.5]
+      },
+      {
+        "from": [9.9, -8.5],
+        "to": [9.9, 3.5]
+      },
+      {
+        "from": [4.64, -5.5],
+        "to": [4.64, 3.5]
+      },
+      {
+        "from": [4.64, -1.2],
+        "to": [6.6, -1.2]
+      },
+      {
+        "from": [-3.5, -5.5],
+        "to": [-3.5, 3.5]
+      },
+      {
+        "from": [-6.72, -5.1],
+        "to": [-6.72, -1.9]
+      },
+      {
+        "from": [-6.72, -1.9],
+        "to": [-3.5, -1.9]
+      }
+    ],
+    "track": [
+      [0, 5.4],
+      [8.2, 5.4],
+      [8.2, -6.8],
+      [3.3, -6.8],
+      [3.3, -0.3],
+      [-2.2, -0.3],
+      [-2.2, -6.8],
+      [-8.2, -6.8],
+      [-8.2, 5.4]
+    ],
+    "bend": 1.4,
+    "rail": 0.1,
+    "easeSeconds": 2.5,
+    "seats": [
+      {
+        "x": -0.32,
+        "y": 0.52,
+        "z": -0.52
+      },
+      {
+        "x": 0.32,
+        "y": 0.52,
+        "z": -0.52
+      },
+      {
+        "x": -0.32,
+        "y": 0.52,
+        "z": 0.2
+      },
+      {
+        "x": 0.32,
+        "y": 0.52,
+        "z": 0.2
+      }
+    ],
+    "car": {
+      "width": 1.3,
+      "length": 1.9
+    },
+    "doors": [
+      {
+        "at": 9.5,
+        "width": 2
+      },
+      {
+        "at": 55.9,
+        "width": 2
+      }
+    ],
+    "scenes": [
+      {
+        "name": "The hall",
+        "at": 10.4,
+        "until": 14.6,
+        "look": [5.3, 1.2],
+        "pace": 0.6,
+        "actors": [
+          {
+            "part": "inside-pendulum",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5.12,
+                "y": 1.95,
+                "z": 1.5,
+                "yaw": 90
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 8,
+                "period": 2
+              }
+            ]
+          },
+          {
+            "part": "inside-axe",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5.16,
+                "y": 1.36,
+                "z": -0.45,
+                "yaw": 90,
+                "pitch": -150
+              },
+              {
+                "at": 1.2,
+                "x": 5.16,
+                "y": 1.36,
+                "z": -0.45,
+                "yaw": 90,
+                "pitch": -150
+              },
+              {
+                "at": 1.7,
+                "x": 5.16,
+                "y": 1.36,
+                "z": -0.45,
+                "yaw": 90,
+                "pitch": -62
+              },
+              {
+                "at": 6,
+                "x": 5.16,
+                "y": 1.36,
+                "z": -0.45,
+                "yaw": 90,
+                "pitch": -62
+              },
+              {
+                "at": 9,
+                "x": 5.16,
+                "y": 1.36,
+                "z": -0.45,
+                "yaw": 90,
+                "pitch": -150
+              }
+            ]
+          },
+          {
+            "part": "inside-wardrobe-left",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5.05,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 180
+              },
+              {
+                "at": 0.6,
+                "x": 5.05,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 180
+              },
+              {
+                "at": 1.6,
+                "x": 5.05,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 290
+              },
+              {
+                "at": 6,
+                "x": 5.05,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 290
+              },
+              {
+                "at": 8,
+                "x": 5.05,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 180
+              }
+            ]
+          },
+          {
+            "part": "inside-wardrobe-right",
+            "keys": [
+              {
+                "at": 0,
+                "x": 6.15,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 180
+              },
+              {
+                "at": 0.6,
+                "x": 6.15,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 180
+              },
+              {
+                "at": 1.6,
+                "x": 6.15,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 70
+              },
+              {
+                "at": 6,
+                "x": 6.15,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 70
+              },
+              {
+                "at": 8,
+                "x": 6.15,
+                "y": 0.14,
+                "z": 2.66,
+                "yaw": 180
+              }
+            ]
+          },
+          {
+            "part": "inside-spirit",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5.6,
+                "y": 0.16,
+                "z": 3.05,
+                "yaw": 180
+              },
+              {
+                "at": 1.2,
+                "x": 5.6,
+                "y": 0.16,
+                "z": 3.05,
+                "yaw": 180
+              },
+              {
+                "at": 3,
+                "x": 5.6,
+                "y": 0.3,
+                "z": 2.0,
+                "yaw": 160
+              },
+              {
+                "at": 5,
+                "x": 5.6,
+                "y": 0.3,
+                "z": 2.0,
+                "yaw": 175
+              },
+              {
+                "at": 6.4,
+                "x": 5.6,
+                "y": 0.16,
+                "z": 3.05,
+                "yaw": 180
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The library",
+        "at": 15.6,
+        "until": 19,
+        "look": [5.2, -3.5],
+        "pace": 0.6,
+        "actors": [
+          {
+            "part": "inside-book",
+            "keys": [
+              {
+                "at": 0,
+                "x": 4.98,
+                "y": 1.72,
+                "z": -4.3,
+                "yaw": 90
+              },
+              {
+                "at": 0.8,
+                "x": 5.9,
+                "y": 1.9,
+                "z": -3.9,
+                "yaw": 60,
+                "pitch": 0,
+                "roll": 20
+              },
+              {
+                "at": 3,
+                "x": 6.3,
+                "y": 1.5,
+                "z": -2.8,
+                "yaw": 200,
+                "pitch": 20,
+                "roll": -20
+              },
+              {
+                "at": 5,
+                "x": 5.8,
+                "y": 2.3,
+                "z": -2.4,
+                "yaw": 320,
+                "pitch": -10,
+                "roll": 15
+              },
+              {
+                "at": 7,
+                "x": 4.98,
+                "y": 1.72,
+                "z": -4.3,
+                "yaw": 450
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.06,
+                "period": 1
+              }
+            ]
+          },
+          {
+            "part": "inside-book",
+            "keys": [
+              {
+                "at": 0,
+                "x": 4.98,
+                "y": 2.22,
+                "z": -3.2,
+                "yaw": 90
+              },
+              {
+                "at": 1.4,
+                "x": 5.7,
+                "y": 2.5,
+                "z": -3.4,
+                "yaw": 120,
+                "pitch": 0,
+                "roll": -15
+              },
+              {
+                "at": 3.6,
+                "x": 6.2,
+                "y": 2.2,
+                "z": -4.4,
+                "yaw": 10,
+                "pitch": 15,
+                "roll": 10
+              },
+              {
+                "at": 6,
+                "x": 5.8,
+                "y": 1.8,
+                "z": -3.6,
+                "yaw": -90,
+                "pitch": 0,
+                "roll": 0
+              },
+              {
+                "at": 8,
+                "x": 4.98,
+                "y": 2.22,
+                "z": -3.2,
+                "yaw": -270
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.07,
+                "period": 1.2
+              }
+            ]
+          },
+          {
+            "part": "inside-book",
+            "keys": [
+              {
+                "at": 0,
+                "x": 4.98,
+                "y": 1.22,
+                "z": -2.4,
+                "yaw": 90
+              },
+              {
+                "at": 2,
+                "x": 5.8,
+                "y": 1.3,
+                "z": -2.6,
+                "yaw": 40,
+                "pitch": 10,
+                "roll": 25
+              },
+              {
+                "at": 4,
+                "x": 6.1,
+                "y": 2.6,
+                "z": -3.4,
+                "yaw": -60,
+                "pitch": 0,
+                "roll": -20
+              },
+              {
+                "at": 7,
+                "x": 5.6,
+                "y": 1.6,
+                "z": -2.7,
+                "yaw": 60
+              },
+              {
+                "at": 9,
+                "x": 4.98,
+                "y": 1.22,
+                "z": -2.4,
+                "yaw": 90
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.05,
+                "period": 1
+              }
+            ]
+          },
+          {
+            "part": "inside-chair",
+            "keys": [
+              {
+                "at": 0,
+                "x": 6.0,
+                "y": 0.02,
+                "z": -4.55,
+                "yaw": 55
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "x",
+                "amount": 9,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-candles",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5.75,
+                "y": 1.55,
+                "z": -3.2
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.14,
+                "period": 4
+              },
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The ballroom",
+        "at": 23.4,
+        "until": 29,
+        "look": [0.55, -3.5],
+        "pace": 0.5,
+        "actors": [
+          {
+            "part": "inside-couple",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.55,
+                "y": 0.05,
+                "z": -3.5
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 12,
+                "offset": 0
+              },
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.06,
+                "period": 2
+              }
+            ]
+          },
+          {
+            "part": "inside-couple",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.55,
+                "y": 0.05,
+                "z": -3.5
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 12,
+                "offset": 0.3333333333333333
+              },
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.06,
+                "period": 2,
+                "offset": 0.3
+              }
+            ]
+          },
+          {
+            "part": "inside-couple",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.55,
+                "y": 0.05,
+                "z": -3.5
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 12,
+                "offset": 0.6666666666666666
+              },
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.06,
+                "period": 2,
+                "offset": 0.6
+              }
+            ]
+          },
+          {
+            "part": "inside-chandelier",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.55,
+                "y": 3.62,
+                "z": -3.5
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "x",
+                "amount": 5,
+                "period": 4
+              },
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 3,
+                "period": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The kitchen",
+        "at": 30.6,
+        "until": 34.4,
+        "look": [0.3, 2.5],
+        "pace": 0.6,
+        "actors": [
+          {
+            "part": "inside-cook",
+            "keys": [
+              {
+                "at": 0,
+                "x": 1.15,
+                "y": 0.02,
+                "z": 2.35,
+                "yaw": 250
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 16,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-ladle",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.3,
+                "y": 1.0,
+                "z": 2.3
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-bubble",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.2,
+                "y": 0.8,
+                "z": 2.2
+              },
+              {
+                "at": 1.9,
+                "x": 0.15,
+                "y": 1.55,
+                "z": 2.15
+              },
+              {
+                "at": 2,
+                "x": 0.2,
+                "y": 0.8,
+                "z": 2.2
+              }
+            ],
+            "loops": true
+          },
+          {
+            "part": "inside-bubble",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.4,
+                "y": 0.78,
+                "z": 2.45
+              },
+              {
+                "at": 2.8,
+                "x": 0.5,
+                "y": 1.9,
+                "z": 2.4
+              },
+              {
+                "at": 3,
+                "x": 0.4,
+                "y": 0.78,
+                "z": 2.45
+              }
+            ],
+            "loops": true
+          },
+          {
+            "part": "inside-saucepan-lid",
+            "keys": [
+              {
+                "at": 0,
+                "x": -1.6,
+                "y": 1.12,
+                "z": 2.9
+              },
+              {
+                "at": 1,
+                "x": -1.6,
+                "y": 1.12,
+                "z": 2.9
+              },
+              {
+                "at": 1.5,
+                "x": -1.6,
+                "y": 1.5,
+                "z": 2.85,
+                "yaw": 60,
+                "pitch": 0,
+                "roll": 25
+              },
+              {
+                "at": 2.2,
+                "x": -1.6,
+                "y": 1.42,
+                "z": 2.85,
+                "yaw": 120,
+                "pitch": 0,
+                "roll": -20
+              },
+              {
+                "at": 3,
+                "x": -1.6,
+                "y": 1.12,
+                "z": 2.9,
+                "yaw": 180
+              },
+              {
+                "at": 6,
+                "x": -1.6,
+                "y": 1.12,
+                "z": 2.9,
+                "yaw": 360
+              }
+            ]
+          },
+          {
+            "part": "inside-pumpkin",
+            "keys": [
+              {
+                "at": 0,
+                "x": 3.1,
+                "y": 0.02,
+                "z": 2.5,
+                "yaw": 200
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 12,
+                "period": 2
+              },
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 5,
+                "period": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The phantom",
+        "at": 35,
+        "until": 39.4,
+        "pace": 0.75,
+        "actors": [
+          {
+            "part": "inside-phantom",
+            "keys": [
+              {
+                "at": 0,
+                "x": -2.2,
+                "y": 2.25,
+                "z": -7.9,
+                "yaw": 0,
+                "pitch": 70
+              },
+              {
+                "at": 1.0,
+                "x": -2.2,
+                "y": 2.25,
+                "z": -7.9,
+                "yaw": 0,
+                "pitch": 70
+              },
+              {
+                "at": 4.6,
+                "x": -2.2,
+                "y": 2.35,
+                "z": 0.4,
+                "yaw": 0,
+                "pitch": 82
+              },
+              {
+                "at": 5.4,
+                "x": -2.2,
+                "y": 2.35,
+                "z": 0.6,
+                "yaw": 180,
+                "pitch": 60
+              },
+              {
+                "at": 8.6,
+                "x": -2.2,
+                "y": 2.25,
+                "z": -7.9,
+                "yaw": 180,
+                "pitch": 70
+              },
+              {
+                "at": 9.6,
+                "x": -2.2,
+                "y": 2.25,
+                "z": -7.9,
+                "yaw": 360,
+                "pitch": 70
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.05,
+                "period": 1.5
+              }
+            ]
+          },
+          {
+            "part": "inside-eyes",
+            "keys": [
+              {
+                "at": 0,
+                "x": -2.2,
+                "y": 1.95,
+                "z": -8.33
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "x",
+                "amount": 0.022,
+                "period": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The crypt",
+        "at": 40.8,
+        "until": 46.2,
+        "look": [-5.2, -3.7],
+        "pace": 0.55,
+        "actors": [
+          {
+            "part": "inside-coffin-lid",
+            "keys": [
+              {
+                "at": 0,
+                "x": -4.62,
+                "y": 0.62,
+                "z": -3.2
+              },
+              {
+                "at": 0.8,
+                "x": -4.62,
+                "y": 0.62,
+                "z": -3.2
+              },
+              {
+                "at": 2.2,
+                "x": -4.62,
+                "y": 0.62,
+                "z": -3.2,
+                "yaw": 0,
+                "pitch": 0,
+                "roll": -78
+              },
+              {
+                "at": 7,
+                "x": -4.62,
+                "y": 0.62,
+                "z": -3.2,
+                "yaw": 0,
+                "pitch": 0,
+                "roll": -78
+              },
+              {
+                "at": 9.5,
+                "x": -4.62,
+                "y": 0.62,
+                "z": -3.2
+              }
+            ]
+          },
+          {
+            "part": "inside-skeleton",
+            "keys": [
+              {
+                "at": 0,
+                "x": -5.0,
+                "y": 0.33,
+                "z": -2.5,
+                "yaw": 180,
+                "pitch": -88
+              },
+              {
+                "at": 1.8,
+                "x": -5.0,
+                "y": 0.33,
+                "z": -2.5,
+                "yaw": 180,
+                "pitch": -88
+              },
+              {
+                "at": 3,
+                "x": -5.0,
+                "y": 0.36,
+                "z": -2.6,
+                "yaw": 180,
+                "pitch": -6
+              },
+              {
+                "at": 6,
+                "x": -5.0,
+                "y": 0.36,
+                "z": -2.6,
+                "yaw": 180,
+                "pitch": -6
+              },
+              {
+                "at": 7,
+                "x": -5.0,
+                "y": 0.33,
+                "z": -2.5,
+                "yaw": 180,
+                "pitch": -88
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 3,
+                "period": 1
+              }
+            ]
+          },
+          {
+            "part": "inside-hand",
+            "keys": [
+              {
+                "at": 0,
+                "x": -6.2,
+                "y": -0.02,
+                "z": -3.4,
+                "yaw": 150
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 14,
+                "period": 2
+              },
+              {
+                "kind": "rock",
+                "axis": "x",
+                "amount": 8,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-wisp",
+            "keys": [
+              {
+                "at": 0,
+                "x": -5.9,
+                "y": 1.5,
+                "z": -4.4
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "x",
+                "amount": 0.4,
+                "period": 6
+              },
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.3,
+                "period": 4
+              }
+            ]
+          },
+          {
+            "part": "inside-wisp",
+            "keys": [
+              {
+                "at": 0,
+                "x": -4.3,
+                "y": 1.8,
+                "z": -4.2
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "z",
+                "amount": 0.4,
+                "period": 4
+              },
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.25,
+                "period": 3,
+                "offset": 0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The attic",
+        "at": 49.2,
+        "until": 54.4,
+        "look": [-5.3, 0.9],
+        "pace": 0.55,
+        "actors": [
+          {
+            "part": "inside-spider",
+            "keys": [
+              {
+                "at": 0,
+                "x": -5.3,
+                "y": 3.1,
+                "z": 1.0
+              },
+              {
+                "at": 0.7,
+                "x": -5.3,
+                "y": 3.1,
+                "z": 1.0
+              },
+              {
+                "at": 1.6,
+                "x": -5.3,
+                "y": 1.25,
+                "z": 1.0
+              },
+              {
+                "at": 2.0,
+                "x": -5.3,
+                "y": 1.45,
+                "z": 1.0
+              },
+              {
+                "at": 6,
+                "x": -5.3,
+                "y": 1.45,
+                "z": 1.0,
+                "yaw": 40
+              },
+              {
+                "at": 9.5,
+                "x": -5.3,
+                "y": 3.1,
+                "z": 1.0
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 9,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-spiderling",
+            "keys": [
+              {
+                "at": 0,
+                "x": -6.3,
+                "y": 2.0,
+                "z": 2.4
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.5,
+                "period": 4
+              }
+            ]
+          },
+          {
+            "part": "inside-spiderling",
+            "keys": [
+              {
+                "at": 0,
+                "x": -4.2,
+                "y": 2.2,
+                "z": 2.2
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.6,
+                "period": 6,
+                "offset": 0.4
+              }
+            ]
+          },
+          {
+            "part": "inside-spiderling",
+            "keys": [
+              {
+                "at": 0,
+                "x": -6.4,
+                "y": 2.3,
+                "z": -0.4
+              }
+            ],
+            "moves": [
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.4,
+                "period": 3,
+                "offset": 0.2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 90000,
+    "after": ["helter-skelter"]
+  },
+  "light": {
+    "colour": "#b79aff",
+    "radius": 12
+  },
+  "inRain": 1,
+  "interior": {
+    "from": [-9.8, 0, -8.4],
+    "to": [9.8, 3.7, 3.44],
+    "brightness": 0.95
+  }
+}

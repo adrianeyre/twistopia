@@ -1,0 +1,39 @@
+{
+  "id": "souvenir-stall",
+  "name": "Souvenir Chalet",
+  "description": "Gifts to take home, in a smart bag.",
+  "model": "souvenir-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.6,
+  "cost": 88000,
+  "runningCost": 70,
+  "colour": "#2f7d6b",
+  "serviceSeconds": 8,
+  "product": {
+    "kind": "keepsake",
+    "name": "Souvenir bag",
+    "cost": 450,
+    "price": 1400,
+    "worth": 1650,
+    "model": "souvenir-bag",
+    "place": "arm",
+    "appeal": 0.35,
+    "demand": {
+      "sunny": 1,
+      "cloudy": 1,
+      "rainy": 1.2
+    },
+    "stock": 40
+  },
+  "research": {
+    "cost": 28000,
+    "after": ["hat-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

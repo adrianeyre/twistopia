@@ -1,0 +1,69 @@
+{
+  "id": "tower-swings",
+  "name": "Tower Swings",
+  "description": "Seats for two that spin their way up a tower to fly high above the trees.",
+  "engine": "swing",
+  "model": "tower-swings",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 32,
+  "capacity": 24,
+  "duration": 104,
+  "cost": 1100000,
+  "runningCost": 520,
+  "price": 950,
+  "excitement": 6.3,
+  "intensity": 5.8,
+  "nausea": 4.5,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#27365f",
+  "motion": {
+    "turns": 16,
+    "easeSeconds": 14,
+    "ringHeight": 5.6,
+    "rows": [
+      {
+        "radius": 3.2,
+        "chairs": 12,
+        "offset": 0,
+        "chain": 4.65
+      }
+    ],
+    "shapes": 2,
+    "chair": {
+      "riders": 2,
+      "width": 1.2,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.6
+    },
+    "floor": 0.35,
+    "climb": {
+      "after": 5,
+      "seconds": 20,
+      "height": 20
+    }
+  },
+  "research": {
+    "cost": 130000,
+    "after": ["wave-swinger"]
+  },
+  "light": {
+    "colour": "#cfe0ff",
+    "radius": 11
+  },
+  "inRain": 0.4
+}

@@ -1,0 +1,15 @@
+{
+  "id": "treasure-chest",
+  "name": "Treasure Chest",
+  "description": "A chest that is too full of gold to close.",
+  "model": "treasure-chest",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.6,
+  "solid": 0.8,
+  "cost": 7500,
+  "colour": "#d9a72e",
+  "placing": "ground"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ship-wheel",
+  "name": "Ship's Wheel",
+  "description": "A great spoked wheel with brass ends to its handles.",
+  "model": "ship-wheel",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.2,
+  "solid": 0.7,
+  "cost": 6000,
+  "colour": "#8d4e27",
+  "placing": "ground"
+}

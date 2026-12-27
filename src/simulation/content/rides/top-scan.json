@@ -1,0 +1,265 @@
+{
+  "id": "top-scan",
+  "name": "Top Scan",
+  "description": "Six rockets tumble round a spinning star, on a great arm that sweeps across the sky.",
+  "engine": "thrill",
+  "model": "top-scan",
+  "size": {
+    "width": 8,
+    "depth": 7
+  },
+  "height": 17,
+  "capacity": 24,
+  "duration": 64,
+  "cost": 1380000,
+  "runningCost": 740,
+  "price": 1350,
+  "excitement": 8.2,
+  "intensity": 8.4,
+  "nausea": 8.0,
+  "entrance": {
+    "x": 2,
+    "z": 7
+  },
+  "exit": {
+    "x": 5,
+    "z": 7
+  },
+  "colour": "#4a2f8a",
+  "motion": {
+    "joints": [
+      {
+        "name": "boom",
+        "part": "boom",
+        "place": [0, 6.9, -1.7],
+        "tilt": 34,
+        "kind": "turn",
+        "axis": "y",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0
+          },
+          {
+            "at": 2,
+            "to": 0
+          },
+          {
+            "at": 9,
+            "to": 180
+          },
+          {
+            "at": 13.5,
+            "to": 360
+          },
+          {
+            "at": 19.5,
+            "to": 720
+          },
+          {
+            "at": 25.5,
+            "to": 1080
+          },
+          {
+            "at": 31.5,
+            "to": 1440
+          },
+          {
+            "at": 37.5,
+            "to": 1800
+          },
+          {
+            "at": 43.5,
+            "to": 2160
+          },
+          {
+            "at": 49.5,
+            "to": 2430
+          },
+          {
+            "at": 58,
+            "to": 2520
+          },
+          {
+            "at": 64,
+            "to": 2520
+          }
+        ]
+      },
+      {
+        "name": "star",
+        "part": "star",
+        "place": [0, -1.1, 5.6],
+        "tilt": -34,
+        "kind": "turn",
+        "axis": "y",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0
+          },
+          {
+            "at": 3,
+            "to": -10
+          },
+          {
+            "at": 14,
+            "to": -540
+          },
+          {
+            "at": 24,
+            "to": -1500
+          },
+          {
+            "at": 34,
+            "to": -2520
+          },
+          {
+            "at": 44,
+            "to": -3560
+          },
+          {
+            "at": 52,
+            "to": -4200
+          },
+          {
+            "at": 60,
+            "to": -4316
+          },
+          {
+            "at": 64,
+            "to": -4320
+          }
+        ]
+      },
+      {
+        "name": "rocket",
+        "part": "rocket",
+        "copies": 6,
+        "place": [0, 0, -2.45],
+        "kind": "turn",
+        "axis": "z",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0
+          },
+          {
+            "at": 9,
+            "to": 0
+          },
+          {
+            "at": 13,
+            "to": 50
+          },
+          {
+            "at": 17,
+            "to": -60
+          },
+          {
+            "at": 21,
+            "to": 150
+          },
+          {
+            "at": 25,
+            "to": 360
+          },
+          {
+            "at": 29,
+            "to": 300
+          },
+          {
+            "at": 33,
+            "to": 480
+          },
+          {
+            "at": 37,
+            "to": 720
+          },
+          {
+            "at": 41,
+            "to": 640
+          },
+          {
+            "at": 45,
+            "to": 800
+          },
+          {
+            "at": 49,
+            "to": 700
+          },
+          {
+            "at": 53,
+            "to": 735
+          },
+          {
+            "at": 56,
+            "to": 720
+          }
+        ],
+        "lag": 0.7
+      }
+    ],
+    "seats": [
+      {
+        "x": 0,
+        "y": -0.45,
+        "z": -0.35,
+        "faces": 90
+      },
+      {
+        "x": 0,
+        "y": -0.45,
+        "z": -0.93,
+        "faces": 90
+      },
+      {
+        "x": 0,
+        "y": -0.45,
+        "z": -1.51,
+        "faces": 90
+      },
+      {
+        "x": 0,
+        "y": -0.45,
+        "z": -2.09,
+        "faces": 90
+      }
+    ],
+    "bodies": [
+      {
+        "on": "rocket",
+        "from": [0, 0, -0.3],
+        "to": [0, 0, -2.2],
+        "radius": 1.05
+      },
+      {
+        "on": "star",
+        "from": [0, 0, 0],
+        "to": [0, 0.9, 0],
+        "radius": 0.8
+      },
+      {
+        "on": "boom",
+        "from": [0, 0, -2.4],
+        "to": [0, 0, 5.6],
+        "radius": 0.4
+      },
+      {
+        "on": "ground",
+        "from": [0, 0.5, -6.1],
+        "to": [0, 6.5, -2.1],
+        "radius": 0.45
+      }
+    ]
+  },
+  "research": {
+    "cost": 220000,
+    "after": ["octopus", "loop-swing"]
+  },
+  "light": {
+    "colour": "#d2b8ff",
+    "radius": 15
+  },
+  "inRain": 0.4
+}

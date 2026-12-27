@@ -1,0 +1,387 @@
+{
+  "id": "monsoon",
+  "name": "Monsoon",
+  "description": "The rains have come. Race the flood through the jungle, then fall down the steps of a lost temple.",
+  "style": "water",
+  "theme": {
+    "car": "monsoon-car",
+    "station": "monsoon-station",
+    "track": {
+      "rails": "#a98f55",
+      "body": "#58694a",
+      "ties": "#3f3524",
+      "supports": "#7c5b39",
+      "braces": "#5d4229",
+      "lights": "#ffcf85",
+      "launch": "#8fa06a"
+    },
+    "scenes": {
+      "temple": {
+        "kind": "model",
+        "model": "monsoon-temple",
+        "width": 26,
+        "length": 38,
+        "height": 33,
+        "across": 0
+      },
+      "cave": {
+        "kind": "tunnel",
+        "lining": "rock",
+        "colour": "#6d6a52",
+        "trim": "#7a5230"
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 3253800,
+  "runningCost": 1208,
+  "price": 1700,
+  "excitement": 8.7,
+  "intensity": 7.4,
+  "nausea": 4.7,
+  "colour": "#4f7a4a",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 28,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 59.1,
+      "turn": 0,
+      "slope": 28,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": -180,
+      "slope": -5,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.4,
+      "turn": 0,
+      "slope": -46,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24.5,
+      "turn": 0,
+      "slope": -46,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.1,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 50
+    },
+    {
+      "kind": "track",
+      "length": 20.3,
+      "turn": 90,
+      "slope": 4,
+      "bank": 50
+    },
+    {
+      "kind": "track",
+      "length": 17.9,
+      "turn": 90,
+      "slope": -4,
+      "bank": 49
+    },
+    {
+      "kind": "track",
+      "length": 14.2,
+      "turn": 0,
+      "slope": -34,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18,
+      "turn": 0,
+      "slope": -34,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "cave"
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17.3,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 37.6,
+      "turn": -90,
+      "slope": 2,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 2,
+      "bank": 49
+    },
+    {
+      "kind": "track",
+      "length": 32.4,
+      "turn": 90,
+      "slope": -2,
+      "bank": 49
+    },
+    {
+      "kind": "track",
+      "length": 59,
+      "turn": -180,
+      "slope": -2,
+      "bank": -51
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.5,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 27.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 27.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 43.6,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.5,
+      "turn": 0,
+      "slope": -44,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20.9,
+      "turn": 0,
+      "slope": -44,
+      "bank": 0,
+      "scene": "temple"
+    },
+    {
+      "kind": "track",
+      "length": 17,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 42,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 27.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 280000,
+    "after": ["kraken-splash", "tidal-twist"]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "tractor-trail",
+  "name": "Tractor Trail",
+  "description": "Chug round the farm on a little tractor, over the duck pond and past the animals.",
+  "engine": "driving",
+  "model": "tractor-trail",
+  "size": { "width": 10, "depth": 8 },
+  "height": 5.6,
+  "capacity": 18,
+  "duration": 96,
+  "cost": 340000,
+  "runningCost": 190,
+  "price": 450,
+  "excitement": 2.9,
+  "intensity": 0.9,
+  "nausea": 0.5,
+  "entrance": { "x": 3, "z": 8 },
+  "exit": { "x": 6, "z": 8 },
+  "colour": "#b5533c",
+  "motion": {
+    "floor": 0.08,
+    "topSpeed": 1.7,
+    "acceleration": 0.8,
+    "turnRate": 70,
+    "empties": "go",
+    "car": {
+      "length": 2.8,
+      "width": 1.3,
+      "shapes": 3,
+      "seats": [
+        { "x": 0, "y": 0.92, "z": 0.18 },
+        { "x": -0.29, "y": 0.86, "z": 1.06 },
+        { "x": 0.29, "y": 0.86, "z": 1.06 }
+      ],
+      "wheels": [
+        {
+          "part": "front-wheel",
+          "x": -0.46,
+          "y": 0.27,
+          "z": -0.92,
+          "radius": 0.27,
+          "steers": true
+        },
+        { "part": "front-wheel", "x": 0.46, "y": 0.27, "z": -0.92, "radius": 0.27, "steers": true },
+        { "part": "back-wheel", "x": -0.56, "y": 0.47, "z": 0.34, "radius": 0.47, "steers": false },
+        { "part": "back-wheel", "x": 0.56, "y": 0.47, "z": 0.34, "radius": 0.47, "steers": false }
+      ],
+      "steering": { "part": "steering-wheel", "x": 0, "y": 1.22, "z": -0.24, "tilt": 50 }
+    },
+    "ground": {
+      "kind": "course",
+      "corners": [
+        { "x": -12.4, "z": 6.2, "radius": 2.8 },
+        { "x": 12.4, "z": 6.2, "radius": 2.8 },
+        { "x": 12.4, "z": -9.4, "radius": 2.8 },
+        { "x": 5.6, "z": -9.4, "radius": 2.8 },
+        { "x": 5.6, "z": 0.4, "radius": 2.8 },
+        { "x": -0.6, "z": 0.4, "radius": 2.8 },
+        { "x": -0.6, "z": -9.4, "radius": 2.8 },
+        { "x": -6.6, "z": -9.4, "radius": 2.8 },
+        { "x": -6.6, "z": 0.4, "radius": 2.8 },
+        { "x": -12.4, "z": 0.4, "radius": 2.8 }
+      ],
+      "humps": [{ "at": 40.1, "length": 7, "height": 0.5 }],
+      "width": 2.6,
+      "guide": 1,
+      "grid": { "cars": 6, "first": 0.6, "apart": 3.6, "right": 0 },
+      "home": 68
+    }
+  },
+  "research": { "cost": 30000, "after": ["gallopers"] },
+  "light": { "colour": "#ffd9a0", "radius": 14 },
+  "inRain": 0.5
+}

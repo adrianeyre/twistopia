@@ -1,0 +1,35 @@
+{
+  "id": "medieval",
+  "name": "Medieval",
+  "description": "Cobbles, banners and a tower from the days of knights.",
+  "colour": "#d9b23c",
+  "paving": {
+    "path": {
+      "style": "cobbles",
+      "rows": 10,
+      "tones": ["#a39b8c", "#b0a898", "#958d7f", "#a89c86", "#8d877c"],
+      "gaps": "#5a5244"
+    },
+    "queue": {
+      "style": "flagstones",
+      "rows": 5,
+      "tones": ["#b9ad93", "#c4b89d", "#ada188", "#bfb08e"],
+      "gaps": "#7a6d53"
+    }
+  },
+  "kerb": "#7c7466",
+  "rail": "#9a6a3a",
+  "post": "#4a3322",
+  "fence": "castle-wall",
+  "lamp": "iron-brazier",
+  "scenery": [
+    "stone-well",
+    "siege-catapult",
+    "banner-pole",
+    "knight-statue",
+    "hay-and-barrels",
+    "sword-in-stone",
+    "market-cart",
+    "castle-tower"
+  ]
+}

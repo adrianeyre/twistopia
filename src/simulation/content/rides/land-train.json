@@ -1,0 +1,376 @@
+{
+  "id": "land-train",
+  "name": "Land Train",
+  "description": "Hop aboard a very long sausage dog on wheels, who trots along any road you lay.",
+  "engine": "transport",
+  "model": "land-train",
+  "size": {
+    "width": 7,
+    "depth": 3
+  },
+  "height": 6.2,
+  "capacity": 36,
+  "duration": 39,
+  "cost": 380000,
+  "runningCost": 210,
+  "price": 400,
+  "excitement": 2.7,
+  "intensity": 0.6,
+  "nausea": 0.4,
+  "entrance": {
+    "x": 1,
+    "z": 3
+  },
+  "exit": {
+    "x": 5,
+    "z": 3
+  },
+  "colour": "#b5652b",
+  "motion": {
+    "interval": 22,
+    "boarding": 13,
+    "loading": "stopped",
+    "trains": 3,
+    "speed": {
+      "open": 2.8,
+      "platform": 1,
+      "change": 0.7
+    },
+    "track": {
+      "kind": "road",
+      "station": 0.14,
+      "open": 0.14,
+      "slope": 0.1,
+      "halfWidth": 1.4,
+      "above": 2.8,
+      "below": 0.14,
+      "colour": "#c98f7a"
+    },
+    "leaves": {
+      "x": 8,
+      "z": 0
+    },
+    "returns": {
+      "x": -2,
+      "z": 0
+    },
+    "course": [
+      {
+        "x": 9,
+        "z": -5
+      },
+      {
+        "x": 5,
+        "z": -8
+      },
+      {
+        "x": 1,
+        "z": -8
+      },
+      {
+        "x": -3,
+        "z": -5
+      }
+    ],
+    "limits": {
+      "corners": 14,
+      "length": 440,
+      "bend": 4.5,
+      "tightest": 3.6,
+      "cost": 1000
+    },
+    "train": [
+      {
+        "part": "head",
+        "behind": -5.55,
+        "length": 3.3,
+        "wheelbase": 1.7
+      },
+      {
+        "part": "body-0",
+        "behind": -2.05,
+        "length": 3.3,
+        "wheelbase": 1.9
+      },
+      {
+        "part": "body-1",
+        "behind": 1.45,
+        "length": 3.3,
+        "wheelbase": 1.9
+      },
+      {
+        "part": "tail",
+        "behind": 4.95,
+        "length": 3.3,
+        "wheelbase": 1.9
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": -0.8,
+        "faces": 0,
+        "car": 1
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": -0.8,
+        "faces": 0,
+        "car": 1
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 1
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 1
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": 1.04,
+        "faces": 0,
+        "car": 1
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": 1.04,
+        "faces": 0,
+        "car": 1
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": -0.8,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": -0.8,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": 1.04,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": 1.04,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": -0.8,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": -0.8,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": -0.36,
+        "y": 0.82,
+        "z": 1.04,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": 0.36,
+        "y": 0.82,
+        "z": 1.04,
+        "faces": 0,
+        "car": 3
+      }
+    ],
+    "wheels": [
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": -0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": 0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": -0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": 0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 1,
+        "x": -0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 1,
+        "x": 0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 1,
+        "x": -0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 1,
+        "x": 0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 2,
+        "x": -0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 2,
+        "x": 0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 2,
+        "x": -0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 2,
+        "x": 0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 3,
+        "x": -0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 3,
+        "x": 0.56,
+        "y": 0.27,
+        "z": -0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 3,
+        "x": -0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      },
+      {
+        "part": "wheel",
+        "car": 3,
+        "x": 0.56,
+        "y": 0.27,
+        "z": 0.92,
+        "radius": 0.27
+      }
+    ]
+  },
+  "research": {
+    "cost": 32000,
+    "after": ["tractor-trail"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 10
+  },
+  "inRain": 0.8
+}

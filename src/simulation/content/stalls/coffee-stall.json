@@ -1,0 +1,45 @@
+{
+  "id": "coffee-stall",
+  "name": "Coffee Cup",
+  "description": "Hot coffee that wakes tired Visitors up. It sells best in the rain.",
+  "model": "coffee-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.4,
+  "cost": 60000,
+  "runningCost": 60,
+  "colour": "#7a4a2c",
+  "serviceSeconds": 4,
+  "product": {
+    "kind": "drink",
+    "name": "Coffee",
+    "cost": 70,
+    "price": 380,
+    "worth": 440,
+    "model": "coffee",
+    "lasts": 55,
+    "bites": 6,
+    "satisfies": {
+      "hunger": 0,
+      "thirst": 25,
+      "tiredness": 45,
+      "toilet": -10
+    },
+    "demand": {
+      "sunny": 0.6,
+      "cloudy": 1.1,
+      "rainy": 1.7
+    },
+    "stock": 50
+  },
+  "research": {
+    "cost": 15000,
+    "after": ["drinks-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

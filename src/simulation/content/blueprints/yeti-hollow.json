@@ -1,0 +1,327 @@
+{
+  "id": "yeti-hollow",
+  "name": "Yeti Hollow",
+  "description": "Race through caves of glowing ice, and spiral down round a yeti who did not want to be woken.",
+  "style": "indoor",
+  "theme": {
+    "car": "yeti-hollow-car",
+    "station": "yeti-hollow-station",
+    "track": {
+      "rails": "#f4fbff",
+      "body": "#3f8fc4",
+      "ties": "#a9d6ec",
+      "supports": "#7d5a3f",
+      "braces": "#66482f",
+      "lights": "#d9f6ff",
+      "launch": "#8fe3ff"
+    },
+    "scenes": {
+      "yeti": {
+        "kind": "model",
+        "model": "yeti-hollow-yeti",
+        "width": 9,
+        "length": 5,
+        "height": 11.5,
+        "across": 0
+      },
+      "ice-cave": {
+        "kind": "tunnel",
+        "lining": "crystals",
+        "colour": "#8fdcff",
+        "trim": "#e6f9ff"
+      }
+    },
+    "shed": {
+      "walls": "#8fc6e4",
+      "trim": "#7a5236",
+      "roof": "#eef6fb",
+      "outside": "glacier",
+      "inside": "ice",
+      "lights": ["#c9f1ff", "#6fc9f5", "#9fb4ff", "#eafcff"],
+      "brightness": 0.24,
+      "crown": "yeti-hollow-crown"
+    }
+  },
+  "capacity": 20,
+  "cost": 2439500,
+  "runningCost": 980,
+  "price": 1450,
+  "excitement": 7.1,
+  "intensity": 5.7,
+  "nausea": 4.2,
+  "colour": "#8fd0ee",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -6
+    },
+    {
+      "kind": "track",
+      "length": 7.7,
+      "turn": -56,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 6.2,
+      "turn": -45.1,
+      "slope": 0,
+      "bank": -6
+    },
+    {
+      "kind": "lift",
+      "length": 6.2,
+      "turn": 0,
+      "slope": 32,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 24.8,
+      "turn": 0,
+      "slope": 32,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 6.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 6.8,
+      "turn": -49.3,
+      "slope": 0,
+      "bank": -16
+    },
+    {
+      "kind": "track",
+      "length": 5.6,
+      "turn": -41,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -38,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": -38,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.5,
+      "turn": 0,
+      "slope": 14,
+      "bank": -30
+    },
+    {
+      "kind": "track",
+      "length": 30.5,
+      "turn": -78.8,
+      "slope": 3,
+      "bank": -36
+    },
+    {
+      "kind": "track",
+      "length": 26.3,
+      "turn": -115.8,
+      "slope": 5,
+      "bank": -33
+    },
+    {
+      "kind": "track",
+      "length": 19.4,
+      "turn": -91,
+      "slope": -14,
+      "bank": -33
+    },
+    {
+      "kind": "track",
+      "length": 18.9,
+      "turn": -87.5,
+      "slope": -9,
+      "bank": -40
+    },
+    {
+      "kind": "track",
+      "length": 25.4,
+      "turn": -82.3,
+      "slope": -13,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 10.9,
+      "turn": -79,
+      "slope": -7,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 18.3,
+      "turn": 0,
+      "slope": 13,
+      "bank": 0,
+      "scene": "ice-cave"
+    },
+    {
+      "kind": "track",
+      "length": 10.6,
+      "turn": 0,
+      "slope": -3,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 14.9,
+      "turn": -96.2,
+      "slope": 11,
+      "bank": -58
+    },
+    {
+      "kind": "track",
+      "length": 17.8,
+      "turn": -85,
+      "slope": 3,
+      "bank": -47
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.6,
+      "turn": 0,
+      "slope": 3,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 16.9,
+      "turn": -122.6,
+      "slope": -10,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 14.3,
+      "turn": -88.4,
+      "slope": -15,
+      "bank": -51
+    },
+    {
+      "kind": "track",
+      "length": 5.8,
+      "turn": 0,
+      "slope": 6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.7,
+      "turn": 0,
+      "slope": -3,
+      "bank": -40
+    },
+    {
+      "kind": "track",
+      "length": 11.1,
+      "turn": -31.7,
+      "slope": 0,
+      "bank": -53,
+      "scene": "yeti"
+    },
+    {
+      "kind": "track",
+      "length": 21.2,
+      "turn": -102.5,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 18.3,
+      "turn": -37.8,
+      "slope": 0,
+      "bank": -32
+    },
+    {
+      "kind": "track",
+      "length": 17.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 4.3,
+      "turn": -25.3,
+      "slope": 0,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 26.8,
+      "turn": -33.5,
+      "slope": 0,
+      "bank": -42
+    },
+    {
+      "kind": "track",
+      "length": 6.4,
+      "turn": -36.8,
+      "slope": 0,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 7.5,
+      "turn": -54.3,
+      "slope": 0,
+      "bank": -53
+    },
+    {
+      "kind": "brakes",
+      "length": 16,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 130000,
+    "after": ["black-comet"]
+  }
+}

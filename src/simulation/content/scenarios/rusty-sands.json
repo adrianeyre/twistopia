@@ -1,0 +1,138 @@
+{
+  "id": "rusty-sands",
+  "name": "Rusty Sands",
+  "order": 1,
+  "difficulty": "easy",
+  "introduction": "Nobody has looked after this park for years. The Rides keep breaking down, the paths are filthy and everything costs too much. Make it a happy place again before the money runs out.",
+  "months": 8,
+  "budget": 250000,
+  "loan": 800000,
+  "goals": [
+    { "kind": "happiness", "least": 58, "visitors": 100 },
+    { "kind": "balance", "least": 400000 }
+  ],
+  "available": [
+    "gallopers",
+    "helter-skelter",
+    "pirate-galleon",
+    "chair-o-planes",
+    "teacups",
+    "ice-cream-stall",
+    "burger-stall",
+    "drinks-stall",
+    "doughnut-stall",
+    "candyfloss-stall",
+    "balloon-stall",
+    "toilets",
+    "bench",
+    "bin",
+    "first-aid",
+    "park-map"
+  ],
+  "park": {
+    "land": [],
+    "zones": [],
+    "litter": 4,
+    "staff": [],
+    "isOpen": true,
+    "entryPrice": 1500,
+    "seed": 101,
+    "paths": [
+      {
+        "kind": "path",
+        "corners": [
+          [32, 63],
+          [32, 46],
+          [6, 46],
+          [54, 46]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [11, 41],
+          [11, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [9, 41],
+          [10, 41],
+          [10, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [19, 41],
+          [19, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [17, 41],
+          [18, 41],
+          [18, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [26, 41],
+          [26, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [25, 41],
+          [25, 42]
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "kind": "ride",
+        "definition": "gallopers",
+        "x": 8,
+        "z": 36,
+        "wear": 75,
+        "price": 900,
+        "rotation": 0,
+        "isOpen": true
+      },
+      {
+        "kind": "ride",
+        "definition": "pirate-galleon",
+        "x": 15,
+        "z": 37,
+        "wear": 80,
+        "price": 900,
+        "rotation": 0,
+        "isOpen": true
+      },
+      {
+        "kind": "ride",
+        "definition": "helter-skelter",
+        "x": 24,
+        "z": 37,
+        "wear": 60,
+        "price": 700,
+        "rotation": 0,
+        "isOpen": true
+      },
+      {
+        "kind": "stall",
+        "definition": "burger-stall",
+        "x": 36,
+        "z": 47,
+        "rotation": 2,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "queue-bunting",
+  "name": "Queue Bunting",
+  "description": "Rows of flags over a queue line.",
+  "model": "queue-bunting",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.2,
+  "placing": "queue",
+  "cost": 3000,
+  "colour": "#e2574c"
+}

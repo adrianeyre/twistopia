@@ -1,0 +1,41 @@
+{
+  "id": "lantern-wheel",
+  "name": "Lantern Wheel",
+  "description": "Paper lanterns drift up into the sky, turning slowly to show you every side of the park.",
+  "engine": "big-wheel",
+  "model": "lantern-wheel",
+  "size": { "width": 7, "depth": 4 },
+  "height": 21,
+  "capacity": 40,
+  "duration": 94,
+  "cost": 680000,
+  "runningCost": 330,
+  "price": 750,
+  "excitement": 4.5,
+  "intensity": 2,
+  "nausea": 1.9,
+  "entrance": { "x": 2, "z": 4 },
+  "exit": { "x": 4, "z": 4 },
+  "colour": "#c93a34",
+  "motion": {
+    "interval": 10,
+    "boarding": 6,
+    "radius": 8.5,
+    "axleHeight": 11.5,
+    "cabins": 10,
+    "loading": "stopped",
+    "shapes": 5,
+    "spins": 1,
+    "seats": [
+      { "x": -0.6, "y": -1.72, "z": -0.28, "faces": -90 },
+      { "x": -0.6, "y": -1.72, "z": 0.28, "faces": -90 },
+      { "x": 0.6, "y": -1.72, "z": -0.28, "faces": 90 },
+      { "x": 0.6, "y": -1.72, "z": 0.28, "faces": 90 }
+    ],
+    "cabin": { "width": 2.4, "depth": 2.4, "above": 0.3, "below": 2.5 },
+    "gap": 2.6
+  },
+  "research": { "cost": 70000, "after": ["balloon-wheel"] },
+  "light": { "colour": "#ffb56b", "radius": 14 },
+  "inRain": 0.7
+}

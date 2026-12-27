@@ -1,0 +1,331 @@
+{
+  "id": "sky-manta",
+  "name": "Sky Manta",
+  "description": "Lie back, tip over and soar above a coral reef under the wings of a huge manta ray.",
+  "style": "flying",
+  "theme": {
+    "car": "sky-manta-car",
+    "station": "sky-manta-station",
+    "track": {
+      "rails": "#eaf7fb",
+      "body": "#1c5f8f",
+      "ties": "#5fc4cf",
+      "supports": "#f0a184",
+      "braces": "#d9775c",
+      "lights": "#9ff0ff",
+      "launch": "#3fd6ff"
+    },
+    "scenes": {
+      "reef": {
+        "kind": "model",
+        "model": "sky-manta-reef",
+        "width": 18,
+        "length": 20,
+        "height": 11,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 4836400,
+  "runningCost": 1309,
+  "price": 1750,
+  "excitement": 9.5,
+  "intensity": 9.2,
+  "nausea": 7.7,
+  "colour": "#1c6f9f",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 32,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 53.7,
+      "turn": 0,
+      "slope": 32,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 18.2,
+      "turn": -80,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 18.2,
+      "turn": -80,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 4.9,
+      "turn": 0,
+      "slope": -31.2,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 52.4,
+      "turn": 0,
+      "slope": -31.2,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 104,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 62
+    },
+    {
+      "kind": "track",
+      "length": 22.7,
+      "turn": 65,
+      "slope": 20,
+      "bank": 60
+    },
+    {
+      "kind": "track",
+      "length": 28.2,
+      "turn": 85,
+      "slope": 0,
+      "bank": 60
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 78,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 26.7,
+      "turn": -90,
+      "slope": 12,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 23.7,
+      "turn": -80,
+      "slope": -16,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 27.7,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 72,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -62
+    },
+    {
+      "kind": "track",
+      "length": 26.7,
+      "turn": -90,
+      "slope": 0,
+      "bank": -62
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "reef"
+    },
+    {
+      "kind": "track",
+      "length": 35.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.9,
+      "turn": 0,
+      "slope": 15.52,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.3,
+      "turn": 0,
+      "slope": 15.52,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.6,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.9,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 25.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 35,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 260000,
+    "after": ["flying"]
+  }
+}

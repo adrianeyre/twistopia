@@ -1,0 +1,19 @@
+{
+  "id": "iron-brazier",
+  "name": "Iron Brazier",
+  "description": "A basket of glowing coals on a twisted iron post.",
+  "model": "iron-brazier",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.7,
+  "solid": 0.45,
+  "cost": 5000,
+  "colour": "#3b3d42",
+  "placing": "ground",
+  "light": {
+    "colour": "#ffa04d",
+    "radius": 9
+  }
+}

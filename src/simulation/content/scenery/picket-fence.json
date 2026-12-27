@@ -1,0 +1,14 @@
+{
+  "id": "picket-fence",
+  "name": "Picket Fence",
+  "description": "A white wooden fence for the edge of a path.",
+  "model": "picket-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1,
+  "placing": "edge",
+  "cost": 800,
+  "colour": "#f1ead8"
+}

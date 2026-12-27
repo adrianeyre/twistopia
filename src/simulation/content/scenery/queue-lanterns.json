@@ -1,0 +1,18 @@
+{
+  "id": "queue-lanterns",
+  "name": "Queue Lanterns",
+  "description": "Paper lanterns hung over a queue line.",
+  "model": "queue-lanterns",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.4,
+  "placing": "queue",
+  "cost": 5000,
+  "colour": "#e8a33d",
+  "light": {
+    "colour": "#ffcf8a",
+    "radius": 6
+  }
+}

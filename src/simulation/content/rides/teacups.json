@@ -1,0 +1,104 @@
+{
+  "id": "teacups",
+  "name": "Teacups",
+  "description": "Take a seat at the tea party, where the cups, the tables and the floor all turn at once.",
+  "engine": "spinner",
+  "model": "teacups",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 6.2,
+  "capacity": 36,
+  "duration": 66,
+  "cost": 380000,
+  "runningCost": 210,
+  "price": 580,
+  "excitement": 4.2,
+  "intensity": 2.6,
+  "nausea": 4.4,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#8fc7c4",
+  "motion": {
+    "easeSeconds": 9,
+    "stages": [
+      {
+        "part": "deck",
+        "count": 1,
+        "radius": 0,
+        "height": 0.4,
+        "turns": 5
+      },
+      {
+        "part": "table",
+        "count": 3,
+        "radius": 3.35,
+        "height": 0.1,
+        "turns": -9,
+        "space": {
+          "radius": 2.72,
+          "below": 0.05,
+          "above": 0.1
+        }
+      },
+      {
+        "part": "cup",
+        "shapes": 4,
+        "count": 4,
+        "radius": 1.58,
+        "height": 0.08,
+        "turns": 11,
+        "sway": {
+          "degrees": 70,
+          "times": 8
+        },
+        "space": {
+          "radius": 1.08,
+          "below": 0.05,
+          "above": 1.7
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": 0.0,
+        "y": 0.5,
+        "z": 0.58,
+        "faces": 0
+      },
+      {
+        "x": 0.502,
+        "y": 0.5,
+        "z": -0.29,
+        "faces": 120
+      },
+      {
+        "x": -0.502,
+        "y": 0.5,
+        "z": -0.29,
+        "faces": -120
+      }
+    ],
+    "bounds": {
+      "inner": 0.5,
+      "outer": 6.2,
+      "floor": 0.35
+    }
+  },
+  "research": {
+    "cost": 30000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffe6c0",
+    "radius": 11
+  },
+  "inRain": 0.55
+}

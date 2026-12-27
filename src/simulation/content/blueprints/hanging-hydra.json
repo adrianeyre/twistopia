@@ -1,0 +1,359 @@
+{
+  "id": "hanging-hydra",
+  "name": "Hanging Hydra",
+  "description": "Dangle over the swamp while a serpent with seven heads snaps at your feet from every side.",
+  "style": "inverted",
+  "theme": {
+    "car": "hanging-hydra-car",
+    "station": "hanging-hydra-station",
+    "track": {
+      "rails": "#b7d36a",
+      "body": "#2f5a3a",
+      "ties": "#6d8f3c",
+      "supports": "#5d4a7a",
+      "braces": "#43355c",
+      "lights": "#c8ff8a",
+      "launch": "#8dff6a"
+    },
+    "scenes": {
+      "hydra": {
+        "kind": "model",
+        "model": "hanging-hydra-serpent",
+        "width": 18,
+        "length": 18,
+        "height": 12,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 14,
+  "cost": 4065300,
+  "runningCost": 1170,
+  "price": 1650,
+  "excitement": 9.3,
+  "intensity": 8.9,
+  "nausea": 7.3,
+  "colour": "#3f7a48",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -6
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -6
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 38,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 33.5,
+      "turn": 0,
+      "slope": 38,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 12.6,
+      "turn": -60,
+      "slope": -30,
+      "bank": -23
+    },
+    {
+      "kind": "track",
+      "length": 11.8,
+      "turn": -45,
+      "slope": -40,
+      "bank": -23
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.7,
+      "turn": 0,
+      "slope": -40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 84,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 61
+    },
+    {
+      "kind": "track",
+      "length": 23.7,
+      "turn": 80,
+      "slope": 22,
+      "bank": 57
+    },
+    {
+      "kind": "track",
+      "length": 28.8,
+      "turn": 110,
+      "slope": -8,
+      "bank": 57
+    },
+    {
+      "kind": "track",
+      "length": 4.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 42,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 64,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -47
+    },
+    {
+      "kind": "track",
+      "length": 18.8,
+      "turn": -60,
+      "slope": 16,
+      "bank": -42
+    },
+    {
+      "kind": "track",
+      "length": 30.1,
+      "turn": -115,
+      "slope": -14,
+      "bank": -42
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 39.2,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 68,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": -90,
+      "slope": 0,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "hydra"
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.2,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.1,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.1,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 25.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 27.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 26,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 250000,
+    "after": ["night-talon"]
+  }
+}

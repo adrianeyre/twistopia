@@ -1,0 +1,14 @@
+{
+  "id": "rope-fence",
+  "name": "Rope Fence",
+  "description": "Two slack ropes between wooden posts.",
+  "model": "rope-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1,
+  "placing": "edge",
+  "cost": 600,
+  "colour": "#b08a55"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "moon-buggies",
+  "name": "Moon Buggies",
+  "description": "Bounce a buggy over the craters of the Moon, round a rocket that is ready to go home.",
+  "engine": "driving",
+  "model": "moon-buggies",
+  "size": { "width": 9, "depth": 8 },
+  "height": 11.5,
+  "capacity": 10,
+  "duration": 96,
+  "cost": 640000,
+  "runningCost": 320,
+  "price": 680,
+  "excitement": 4.9,
+  "intensity": 2.7,
+  "nausea": 1.9,
+  "entrance": { "x": 2, "z": 8 },
+  "exit": { "x": 6, "z": 8 },
+  "colour": "#a9abb3",
+  "motion": {
+    "floor": 0.12,
+    "topSpeed": 3.6,
+    "acceleration": 1.3,
+    "turnRate": 95,
+    "empties": "go",
+    "car": {
+      "length": 2.5,
+      "width": 1.6,
+      "shapes": 3,
+      "seats": [
+        { "x": -0.33, "y": 0.66, "z": 0.2 },
+        { "x": 0.33, "y": 0.66, "z": 0.2 }
+      ],
+      "wheels": [
+        { "part": "wheel", "x": -0.64, "y": 0.36, "z": -0.8, "radius": 0.36, "steers": true },
+        { "part": "wheel", "x": 0.64, "y": 0.36, "z": -0.8, "radius": 0.36, "steers": true },
+        { "part": "wheel", "x": -0.64, "y": 0.36, "z": 0.8, "radius": 0.36, "steers": false },
+        { "part": "wheel", "x": 0.64, "y": 0.36, "z": 0.8, "radius": 0.36, "steers": false }
+      ],
+      "steering": { "part": "steering-wheel", "x": -0.33, "y": 1.04, "z": -0.24, "tilt": 42 },
+      "fittings": [
+        {
+          "part": "dish",
+          "keys": [{ "at": 0, "x": 0.5, "y": 1.9, "z": 0.98 }],
+          "moves": [{ "kind": "turn", "axis": "y", "amount": 1, "period": 8 }]
+        }
+      ]
+    },
+    "ground": {
+      "kind": "course",
+      "corners": [
+        { "x": -10, "z": 6, "radius": 3 },
+        { "x": 10, "z": 6, "radius": 3 },
+        { "x": 10, "z": -7.4, "radius": 3 },
+        { "x": 3.2, "z": -7.4, "radius": 3 },
+        { "x": 3.2, "z": -0.8, "radius": 3 },
+        { "x": -10, "z": -0.8, "radius": 3 }
+      ],
+      "humps": [
+        { "at": 8.4, "length": 5.4, "height": 0.62 },
+        { "at": 17.8, "length": 3.6, "height": 0.3 },
+        { "at": 33, "length": 4.4, "height": 0.5 },
+        { "at": 38.2, "length": 4.4, "height": 0.5 }
+      ],
+      "width": 3,
+      "guide": 1,
+      "grid": { "cars": 5, "first": 0.6, "apart": 3.2, "right": 0 },
+      "home": 36
+    },
+    "actors": [
+      {
+        "part": "earth",
+        "keys": [{ "at": 0, "x": 8.6, "y": 5.4, "z": -10.6, "roll": -18 }],
+        "moves": [{ "kind": "turn", "axis": "y", "amount": 1, "period": 48 }]
+      },
+      {
+        "part": "alien",
+        "keys": [
+          { "at": 0, "x": 6.6, "y": -1.3, "z": -3.6, "yaw": 30 },
+          { "at": 5, "x": 6.6, "y": -1.3, "z": -3.6, "yaw": 30 },
+          { "at": 6, "x": 6.6, "y": 0.1, "z": -3.6, "yaw": 30 },
+          { "at": 8, "x": 6.6, "y": 0.1, "z": -3.6, "yaw": -50 },
+          { "at": 11, "x": 6.6, "y": 0.1, "z": -3.6, "yaw": 80 },
+          { "at": 12, "x": 6.6, "y": -1.3, "z": -3.6, "yaw": 30 },
+          { "at": 16, "x": 6.6, "y": -1.3, "z": -3.6, "yaw": 30 }
+        ],
+        "loops": true
+      }
+    ]
+  },
+  "research": { "cost": 75000, "after": ["mini-diggers"] },
+  "light": { "colour": "#c9d6ff", "radius": 14 },
+  "inRain": 0.45
+}

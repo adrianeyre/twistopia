@@ -1,0 +1,291 @@
+{
+  "id": "gravity-thief",
+  "name": "Gravity Thief",
+  "description": "Fire the getaway launch, spin through the bank vault and be gone before anybody counts the coins.",
+  "style": "inverted",
+  "theme": {
+    "car": "gravity-thief-car",
+    "station": "gravity-thief-station",
+    "track": {
+      "rails": "#f2f0e6",
+      "body": "#1f2a33",
+      "ties": "#c9a227",
+      "supports": "#46545f",
+      "braces": "#2c363e",
+      "lights": "#ffe27a",
+      "launch": "#ffcf3a"
+    },
+    "scenes": {
+      "vault": {
+        "kind": "model",
+        "model": "gravity-thief-vault",
+        "width": 11,
+        "length": 13,
+        "height": 11,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 14,
+  "cost": 3788500,
+  "runningCost": 1109,
+  "price": 1700,
+  "excitement": 9.3,
+  "intensity": 9.3,
+  "nausea": 8.5,
+  "colour": "#c9a227",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 2.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 26,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 22.5,
+      "push": 11
+    },
+    {
+      "kind": "track",
+      "length": 2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 86,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -62
+    },
+    {
+      "kind": "track",
+      "length": 25.9,
+      "turn": -90,
+      "slope": 18,
+      "bank": -58
+    },
+    {
+      "kind": "track",
+      "length": 26.5,
+      "turn": -92,
+      "slope": -12,
+      "bank": -58
+    },
+    {
+      "kind": "track",
+      "length": 5.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 60,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 56
+    },
+    {
+      "kind": "track",
+      "length": 24.9,
+      "turn": 92,
+      "slope": 14,
+      "bank": 51
+    },
+    {
+      "kind": "track",
+      "length": 24.3,
+      "turn": 90,
+      "slope": -8,
+      "bank": 51
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 54,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 24.4,
+      "turn": -100,
+      "slope": 10,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 19.5,
+      "turn": -80,
+      "slope": -14,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 30.4,
+      "turn": 0,
+      "slope": -16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "vault"
+    },
+    {
+      "kind": "track",
+      "length": 13.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 62,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -58
+    },
+    {
+      "kind": "track",
+      "length": 22,
+      "turn": -90,
+      "slope": 0,
+      "bank": -58
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 55,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -57
+    },
+    {
+      "kind": "track",
+      "length": 22,
+      "turn": -90,
+      "slope": 0,
+      "bank": -57
+    },
+    {
+      "kind": "track",
+      "length": 16.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 240000,
+    "after": ["night-talon"]
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "id": "afterburner",
+  "name": "Afterburner",
+  "description": "Taxi out, light the engines and climb straight up over the tower before a high-speed corkscrew.",
+  "style": "launched",
+  "theme": {
+    "car": "afterburner-car",
+    "station": "afterburner-station",
+    "track": {
+      "rails": "#d7dade",
+      "body": "#d4541f",
+      "ties": "#4a525c",
+      "supports": "#8d969f",
+      "braces": "#69727c",
+      "lights": "#ffb36b",
+      "launch": "#ff5a1f"
+    },
+    "scenes": {
+      "runway": {
+        "kind": "model",
+        "model": "afterburner-gantry",
+        "width": 9,
+        "length": 20,
+        "height": 7.5,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 3866900,
+  "runningCost": 1309,
+  "price": 1800,
+  "excitement": 9.4,
+  "intensity": 9,
+  "nausea": 5.6,
+  "colour": "#e2622a",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 17,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 15,
+      "push": 7
+    },
+    {
+      "kind": "launch",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 29.3,
+      "push": 14.5,
+      "scene": "runway"
+    },
+    {
+      "kind": "track",
+      "length": 31.8,
+      "turn": 0,
+      "slope": 68,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 68,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 25.2,
+      "turn": 0,
+      "slope": 36,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 28,
+      "turn": -180,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 19,
+      "turn": 0,
+      "slope": -36,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 0,
+      "slope": -68,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.5,
+      "turn": 0,
+      "slope": -68,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 29.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 35.6,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 44.4,
+      "turn": 90,
+      "slope": 18,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 35.5,
+      "turn": 90,
+      "slope": -18,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 16.9,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 78,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -59
+    },
+    {
+      "kind": "track",
+      "length": 39.9,
+      "turn": -90,
+      "slope": 18,
+      "bank": -59
+    },
+    {
+      "kind": "track",
+      "length": 31.9,
+      "turn": -90,
+      "slope": -18,
+      "bank": -59
+    },
+    {
+      "kind": "track",
+      "length": 13,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 21.9,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 38.7,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 21.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 39.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 23.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 28,
+      "turn": 0,
+      "slope": 0,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 20.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 280000,
+    "after": ["cannon-run"]
+  }
+}

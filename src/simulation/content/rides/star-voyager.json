@@ -1,0 +1,479 @@
+{
+  "id": "star-voyager",
+  "name": "Star Voyager",
+  "description": "Strap in, leave the hangar and dodge the asteroids, then jump to light speed and wave to a friendly alien.",
+  "engine": "show",
+  "model": "star-voyager",
+  "size": { "width": 8, "depth": 5 },
+  "height": 9.4,
+  "capacity": 12,
+  "duration": 77,
+  "cost": 680000,
+  "runningCost": 380,
+  "price": 850,
+  "excitement": 6.1,
+  "intensity": 4.6,
+  "nausea": 3.9,
+  "entrance": { "x": 2, "z": 5 },
+  "exit": { "x": 6, "z": 5 },
+  "colour": "#d9e2ee",
+  "research": { "cost": 120000, "after": ["flight-over-peaks"] },
+  "light": { "colour": "#8fb8ff", "radius": 15 },
+  "inRain": 0.9,
+  "follow": 3,
+  "interior": { "from": [-1, 1.2, -4.2], "to": [5.2, 4.95, 0.98], "brightness": 0.92 },
+  "motion": {
+    "wall": { "thick": 0.16, "height": 3 },
+    "walls": [
+      { "from": [-0.95, -4.15], "to": [5.1, -4.15], "bottom": 1.9, "top": 4.8 },
+      { "from": [5.1, -4.15], "to": [5.1, 0.95], "bottom": 1.9, "top": 4.8 },
+      { "from": [0.72, 0.95], "to": [3.95, 0.95], "bottom": 1.9, "top": 4.8 },
+      { "from": [-0.95, -4.15], "to": [-0.95, 0.95], "bottom": 1.9, "top": 4.8 }
+    ],
+    "pace": 1.25,
+    "spacing": 0.65,
+    "wayIn": [
+      [-4.5, 0.1, 7.1],
+      [-4.5, 0.1, 2.9],
+      [-3.9, 0.1, 2.9],
+      [-0.7, 1.9, 2.9],
+      [0.05, 1.9, 2.9],
+      [0.05, 1.9, 0.4],
+      [1.1, 1.9, 0.4],
+      [1.4, 2.1, 0.4],
+      [2.3, 2.1, 0.4],
+      [2.6, 2.3, 0.4],
+      [2.9, 2.3, 0.4]
+    ],
+    "waitsAt": 7.3,
+    "wayOut": [
+      [0.2, 1.9, -3.58],
+      [1.1, 1.9, -3.58],
+      [1.4, 2.1, -3.58],
+      [2.3, 2.1, -3.58],
+      [2.6, 2.3, -3.58],
+      [4.5, 2.3, -3.58],
+      [4.5, 2.3, 1.4],
+      [4.5, 2.3, 2.9],
+      [5, 2.3, 2.9],
+      [8.6, 0.1, 2.9],
+      [8.6, 0.1, 4.6],
+      [7.5, 0.1, 5.4],
+      [7.5, 0.1, 7.1]
+    ],
+    "rows": [
+      {
+        "x": 1,
+        "y": 2.36,
+        "z": -1.6,
+        "floor": 1.9,
+        "faces": 90,
+        "seats": 4,
+        "gap": 0.72,
+        "platform": 0
+      },
+      {
+        "x": 2.25,
+        "y": 2.56,
+        "z": -1.6,
+        "floor": 2.1,
+        "faces": 90,
+        "seats": 4,
+        "gap": 0.72,
+        "platform": 0
+      },
+      {
+        "x": 3.5,
+        "y": 2.76,
+        "z": -1.6,
+        "floor": 2.3,
+        "faces": 90,
+        "seats": 4,
+        "gap": 0.72,
+        "platform": 0
+      }
+    ],
+    "legroom": 0.55,
+    "showSeconds": 48,
+    "platforms": [
+      {
+        "pivot": [2.2, 1.9, -1.6],
+        "ride": {
+          "part": "inside-cabin",
+          "keys": [
+            { "at": 0, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 2.5, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 5, "x": 0, "y": 0.1, "z": 0, "yaw": 0, "pitch": 0, "roll": -5 },
+            { "at": 8, "x": 0, "y": 0.18, "z": 0, "yaw": 0, "pitch": 4, "roll": -3 },
+            { "at": 11, "x": 0, "y": 0.08, "z": 0, "yaw": 0, "pitch": -5, "roll": 1 },
+            { "at": 13.5, "x": 0, "y": 0.16, "z": 0, "yaw": 0, "pitch": 7, "roll": 2 },
+            { "at": 16, "x": 0, "y": 0.05, "z": 0, "yaw": 0, "pitch": -7, "roll": -3 },
+            { "at": 18.5, "x": 0, "y": 0.18, "z": 0, "yaw": 0, "pitch": 6, "roll": 4 },
+            { "at": 21, "x": 0, "y": 0.06, "z": 0, "yaw": 0, "pitch": -2, "roll": 0 },
+            { "at": 22.5, "x": 0, "y": 0.16, "z": 0, "yaw": 0, "pitch": 0, "roll": -8 },
+            { "at": 24, "x": 0, "y": 0.12, "z": 0, "yaw": 0, "pitch": 1.5, "roll": -6 },
+            { "at": 25.5, "x": 0, "y": 0.17, "z": 0, "yaw": 0, "pitch": -1.5, "roll": -7 },
+            { "at": 27.5, "x": 0, "y": 0.12, "z": 0, "yaw": 0, "pitch": 0, "roll": -6 },
+            { "at": 28.8, "x": 0, "y": 0.03, "z": 0, "yaw": 0, "pitch": 0, "roll": 6 },
+            { "at": 31, "x": 0, "y": 0.09, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 34, "x": 0, "y": 0.13, "z": 0, "yaw": 0, "pitch": -3, "roll": -1.5 },
+            { "at": 37, "x": 0, "y": 0.09, "z": 0, "yaw": 0, "pitch": 3, "roll": 1 },
+            { "at": 40, "x": 0, "y": 0.13, "z": 0, "yaw": 0, "pitch": -2, "roll": -1 },
+            { "at": 43, "x": 0, "y": 0.07, "z": 0, "yaw": 0, "pitch": 0, "roll": 2 },
+            { "at": 46.5, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 48, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }
+          ],
+          "limbs": [
+            {
+              "part": "inside-door",
+              "keys": [
+                { "at": 0, "x": 1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 1.6, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 46.4, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 48, "x": 1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }
+              ]
+            },
+            {
+              "part": "inside-door-back",
+              "keys": [
+                { "at": 0, "x": -1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 1.6, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 46.4, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 48, "x": -1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "pivot": [2.2, 1.9, -1.6],
+        "ride": {
+          "part": "ship",
+          "keys": [
+            { "at": 0, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 2.5, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 5, "x": 0, "y": 0.1, "z": 0, "yaw": 0, "pitch": 0, "roll": -5 },
+            { "at": 8, "x": 0, "y": 0.18, "z": 0, "yaw": 0, "pitch": 4, "roll": -3 },
+            { "at": 11, "x": 0, "y": 0.08, "z": 0, "yaw": 0, "pitch": -5, "roll": 1 },
+            { "at": 13.5, "x": 0, "y": 0.16, "z": 0, "yaw": 0, "pitch": 7, "roll": 2 },
+            { "at": 16, "x": 0, "y": 0.05, "z": 0, "yaw": 0, "pitch": -7, "roll": -3 },
+            { "at": 18.5, "x": 0, "y": 0.18, "z": 0, "yaw": 0, "pitch": 6, "roll": 4 },
+            { "at": 21, "x": 0, "y": 0.06, "z": 0, "yaw": 0, "pitch": -2, "roll": 0 },
+            { "at": 22.5, "x": 0, "y": 0.16, "z": 0, "yaw": 0, "pitch": 0, "roll": -8 },
+            { "at": 24, "x": 0, "y": 0.12, "z": 0, "yaw": 0, "pitch": 1.5, "roll": -6 },
+            { "at": 25.5, "x": 0, "y": 0.17, "z": 0, "yaw": 0, "pitch": -1.5, "roll": -7 },
+            { "at": 27.5, "x": 0, "y": 0.12, "z": 0, "yaw": 0, "pitch": 0, "roll": -6 },
+            { "at": 28.8, "x": 0, "y": 0.03, "z": 0, "yaw": 0, "pitch": 0, "roll": 6 },
+            { "at": 31, "x": 0, "y": 0.09, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 34, "x": 0, "y": 0.13, "z": 0, "yaw": 0, "pitch": -3, "roll": -1.5 },
+            { "at": 37, "x": 0, "y": 0.09, "z": 0, "yaw": 0, "pitch": 3, "roll": 1 },
+            { "at": 40, "x": 0, "y": 0.13, "z": 0, "yaw": 0, "pitch": -2, "roll": -1 },
+            { "at": 43, "x": 0, "y": 0.07, "z": 0, "yaw": 0, "pitch": 0, "roll": 2 },
+            { "at": 46.5, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+            { "at": 48, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }
+          ],
+          "limbs": [
+            {
+              "part": "hatch",
+              "keys": [
+                { "at": 0, "x": 1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 1.6, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 46.4, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 48, "x": 1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }
+              ]
+            },
+            {
+              "part": "hatch-back",
+              "keys": [
+                { "at": 0, "x": -1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 1.6, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 46.4, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+                { "at": 48, "x": -1, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "actors": [
+      {
+        "part": "inside-hangar-left",
+        "keys": [
+          { "at": 0, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 1.5, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 5, "x": -3.2, "y": 3.2, "z": -5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 6.2, "x": -2, "y": 3.2, "z": -7, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 42, "x": -2, "y": 3.2, "z": -7, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 43.4, "x": -3.2, "y": 3.2, "z": -5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 46.4, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 }
+        ]
+      },
+      {
+        "part": "inside-hangar-right",
+        "keys": [
+          { "at": 0, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 1.5, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 5, "x": -3.2, "y": 3.2, "z": 1.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 6.2, "x": -2, "y": 3.2, "z": 3.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 42, "x": -2, "y": 3.2, "z": 3.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 43.4, "x": -3.2, "y": 3.2, "z": 1.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 46.4, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -3.2, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 }
+        ]
+      },
+      {
+        "part": "inside-stars-near",
+        "keys": [{ "at": 0, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }],
+        "moves": [{ "kind": "glide", "axis": "x", "amount": 3, "period": 2.4 }]
+      },
+      {
+        "part": "inside-stars-far",
+        "keys": [{ "at": 0, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }],
+        "moves": [{ "kind": "glide", "axis": "x", "amount": 3, "period": 6 }]
+      },
+      {
+        "part": "inside-ringed-planet",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -7.6, "y": 4, "z": -3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 4, "x": -7.6, "y": 4, "z": -3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 10, "x": -6.4, "y": 4.3, "z": -3.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 15, "x": -4.2, "y": 4.8, "z": -5.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 17.4, "x": -2.6, "y": 5.6, "z": -6.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 18.6, "x": -1.8, "y": 9.5, "z": -6.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 18.8, "x": -7.6, "y": -9, "z": -3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 46.5, "x": -7.6, "y": -9, "z": -3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 47, "x": -7.6, "y": 4, "z": -3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -7.6, "y": 4, "z": -3, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [{ "kind": "turn", "axis": "y", "amount": 1, "period": 24 }]
+      },
+      {
+        "part": "inside-asteroid-0",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 3, "z": -0.7, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 8, "x": -8.9, "y": 3, "z": -0.7, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 12.5, "x": -1.4, "y": 2.2, "z": 2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 12.55, "x": -1.4, "y": -9, "z": 2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 12.6, "x": -8.9, "y": -9, "z": -0.7, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 12.65, "x": -8.9, "y": 3, "z": -0.7, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 3, "z": -0.7, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": -1, "period": 4 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 6 }
+        ]
+      },
+      {
+        "part": "inside-asteroid-1",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 3.8, "z": -2.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 9.5, "x": -8.9, "y": 3.8, "z": -2.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 13.5, "x": -1.4, "y": 4.8, "z": -5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 13.55, "x": -1.4, "y": -9, "z": -5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 13.6, "x": -8.9, "y": -9, "z": -2.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 13.65, "x": -8.9, "y": 3.8, "z": -2.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 3.8, "z": -2.2, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": 1, "period": 6 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 8 }
+        ]
+      },
+      {
+        "part": "inside-asteroid-2",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 3.4, "z": -1.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 11, "x": -8.9, "y": 3.4, "z": -1.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 15, "x": -1.4, "y": 5.6, "z": 0.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 15.05, "x": -1.4, "y": -9, "z": 0.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 15.1, "x": -8.9, "y": -9, "z": -1.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 15.15, "x": -8.9, "y": 3.4, "z": -1.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 3.4, "z": -1.2, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": -1, "period": 8 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 4.8 }
+        ]
+      },
+      {
+        "part": "inside-asteroid-0",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 2.9, "z": -2.5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 12.4, "x": -8.9, "y": 2.9, "z": -2.5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 16, "x": -1.4, "y": 1, "z": -4.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 16.05, "x": -1.4, "y": -9, "z": -4.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 16.1, "x": -8.9, "y": -9, "z": -2.5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 16.15, "x": -8.9, "y": 2.9, "z": -2.5, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 2.9, "z": -2.5, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": 1, "period": 4 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 6 }
+        ]
+      },
+      {
+        "part": "inside-asteroid-1",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 3.5, "z": -1.1, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 13.8, "x": -8.9, "y": 3.5, "z": -1.1, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 17.4, "x": -1.4, "y": 4.4, "z": 2.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 17.45, "x": -1.4, "y": -9, "z": 2.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 17.5, "x": -8.9, "y": -9, "z": -1.1, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 17.55, "x": -8.9, "y": 3.5, "z": -1.1, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 3.5, "z": -1.1, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": -1, "period": 6 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 8 }
+        ]
+      },
+      {
+        "part": "inside-asteroid-2",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 3.2, "z": -1.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 15, "x": -8.9, "y": 3.2, "z": -1.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 18.4, "x": -1.4, "y": 5.6, "z": -3.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 18.45, "x": -1.4, "y": -9, "z": -3.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 18.5, "x": -8.9, "y": -9, "z": -1.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 18.55, "x": -8.9, "y": 3.2, "z": -1.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 3.2, "z": -1.8, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": 1, "period": 8 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 4.8 }
+        ]
+      },
+      {
+        "part": "inside-asteroid-0",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 2.8, "z": -0.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 16.2, "x": -8.9, "y": 2.8, "z": -0.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 19.6, "x": -1.4, "y": 0.8, "z": 0.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 19.65, "x": -1.4, "y": -9, "z": 0.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 19.7, "x": -8.9, "y": -9, "z": -0.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 19.75, "x": -8.9, "y": 2.8, "z": -0.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 2.8, "z": -0.8, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": -1, "period": 4 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 6 }
+        ]
+      },
+      {
+        "part": "inside-asteroid-1",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -8.9, "y": 3.7, "z": -2.3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 17.2, "x": -8.9, "y": 3.7, "z": -2.3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 20.5, "x": -1.4, "y": 3.4, "z": -5.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 20.55, "x": -1.4, "y": -9, "z": -5.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 20.6, "x": -8.9, "y": -9, "z": -2.3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 20.65, "x": -8.9, "y": 3.7, "z": -2.3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -8.9, "y": 3.7, "z": -2.3, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": 1, "period": 6 },
+          { "kind": "turn", "axis": "x", "amount": 1, "period": 8 }
+        ]
+      },
+      {
+        "part": "inside-warp",
+        "keys": [
+          { "at": 0, "x": -20, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 21.4, "x": -20, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 22.6, "x": -1.6, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 27.2, "x": -1.6, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 28.6, "x": -20, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -20, "y": 3.2, "z": -1.6, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [{ "kind": "turn", "axis": "x", "amount": 1, "period": 8 }],
+        "limbs": [
+          {
+            "part": "inside-warp-rings",
+            "keys": [{ "at": 0, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }],
+            "moves": [{ "kind": "glide", "axis": "x", "amount": 1.6, "period": 0.8 }]
+          }
+        ]
+      },
+      {
+        "part": "inside-green-planet",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -7.2, "y": -9, "z": 0.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 28, "x": -7.2, "y": -9, "z": 0.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 28.1, "x": -7.4, "y": 2.6, "z": 0.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 29, "x": -7.4, "y": 2.6, "z": 0.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 36, "x": -6.2, "y": 2.5, "z": 0.7, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 43.6, "x": -5.6, "y": 2.4, "z": 1, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 46.8, "x": -5.6, "y": 2.4, "z": 1, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 46.9, "x": -5.6, "y": -9, "z": 1, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -7.2, "y": -9, "z": 0.4, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [{ "kind": "turn", "axis": "y", "amount": 1, "period": 48 }]
+      },
+      {
+        "part": "inside-station",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -7.8, "y": -9, "z": -3.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 28, "x": -7.8, "y": -9, "z": -3.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 28.1, "x": -7.6, "y": 4.3, "z": -3.3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 29, "x": -7.6, "y": 4.3, "z": -3.3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 36, "x": -5.4, "y": 4, "z": -3, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 42.5, "x": -4.6, "y": 3.8, "z": -2.9, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 46.8, "x": -4.6, "y": 3.8, "z": -2.9, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 46.9, "x": -4.6, "y": -9, "z": -2.9, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -7.8, "y": -9, "z": -3.2, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [{ "kind": "turn", "axis": "x", "amount": 1, "period": 12 }]
+      },
+      {
+        "part": "inside-saucer",
+        "flows": true,
+        "keys": [
+          { "at": 0, "x": -7, "y": -9, "z": 1.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 29.5, "x": -7, "y": -9, "z": 1.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 29.6, "x": -7, "y": 5.6, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 29.7, "x": -7, "y": 5.6, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 31.6, "x": -4.6, "y": 4.5, "z": -0.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 33, "x": -2.7, "y": 3.1, "z": -1.1, "yaw": 0, "pitch": 0, "roll": -6 },
+          { "at": 34, "x": -2.5, "y": 3, "z": -1.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 37, "x": -2.5, "y": 3.05, "z": -1.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 38.2, "x": -2.6, "y": 3.2, "z": -2.2, "yaw": 0, "pitch": 0, "roll": 5 },
+          { "at": 40, "x": -4.2, "y": 4.4, "z": -4.4, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 41.8, "x": -6.2, "y": 8.6, "z": -5.2, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 42, "x": -7, "y": -9, "z": -5.8, "yaw": 0, "pitch": 0, "roll": 0 },
+          { "at": 48, "x": -7, "y": -9, "z": 1.4, "yaw": 0, "pitch": 0, "roll": 0 }
+        ],
+        "moves": [{ "kind": "slide", "axis": "y", "amount": 0.06, "period": 3 }],
+        "limbs": [
+          {
+            "part": "inside-saucer-arm",
+            "keys": [{ "at": 0, "x": 0.16, "y": 0.42, "z": -0.2, "yaw": 0, "pitch": 0, "roll": 0 }],
+            "moves": [{ "kind": "rock", "axis": "x", "amount": 34, "period": 0.8 }]
+          },
+          {
+            "part": "inside-saucer-lights",
+            "keys": [{ "at": 0, "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "roll": 0 }],
+            "moves": [{ "kind": "turn", "axis": "y", "amount": 1, "period": 3 }]
+          }
+        ]
+      },
+      {
+        "part": "radar",
+        "keys": [{ "at": 0, "x": -10.4, "y": 7.9, "z": -4.6, "yaw": 0, "pitch": 0, "roll": 0 }],
+        "moves": [{ "kind": "turn", "axis": "y", "amount": 1, "period": 12 }]
+      }
+    ],
+    "house": []
+  }
+}

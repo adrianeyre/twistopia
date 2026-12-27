@@ -1,0 +1,14 @@
+{
+  "id": "market-cart",
+  "name": "Market Cart",
+  "description": "Fruit, bread and cabbages under a striped awning.",
+  "model": "market-cart",
+  "size": {
+    "width": 2,
+    "depth": 1
+  },
+  "height": 2.8,
+  "cost": 9500,
+  "colour": "#b3242a",
+  "placing": "ground"
+}

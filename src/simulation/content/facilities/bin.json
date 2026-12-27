@@ -1,0 +1,26 @@
+{
+  "id": "bin",
+  "name": "Bin",
+  "description": "Keeps rubbish off the paths until a cleaner empties it.",
+  "model": "bin",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 6000,
+  "runningCost": 0,
+  "colour": "#3f7a55",
+  "serves": "litter",
+  "capacity": 20,
+  "seconds": 1,
+  "places": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1.35
+    }
+  ],
+  "pose": "stand",
+  "research": "start"
+}

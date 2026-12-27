@@ -1,0 +1,69 @@
+{
+  "id": "bee-swings",
+  "name": "Bee Swings",
+  "description": "Ten busy bees carry you round a giant honey dipper, under a roof of dripping honeycomb.",
+  "engine": "swing",
+  "model": "bee-swings",
+  "size": {
+    "width": 4,
+    "depth": 4
+  },
+  "height": 10.2,
+  "capacity": 10,
+  "duration": 60,
+  "cost": 300000,
+  "runningCost": 190,
+  "price": 500,
+  "excitement": 3.9,
+  "intensity": 2.7,
+  "nausea": 2.6,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 2,
+    "z": 4
+  },
+  "colour": "#f3b61f",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 10,
+    "ringHeight": 4.35,
+    "rows": [
+      {
+        "radius": 2.6,
+        "chairs": 10,
+        "offset": 0,
+        "chain": 3.35
+      }
+    ],
+    "shapes": 2,
+    "chair": {
+      "riders": 1,
+      "width": 0.62,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.25
+    },
+    "floor": 0.35,
+    "climb": {
+      "after": 5,
+      "seconds": 7,
+      "height": 0.7
+    }
+  },
+  "research": {
+    "cost": 35000,
+    "after": ["bumblebees"]
+  },
+  "light": {
+    "colour": "#ffdf8a",
+    "radius": 8
+  },
+  "inRain": 0.55
+}

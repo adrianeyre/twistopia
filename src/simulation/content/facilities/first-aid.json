@@ -1,0 +1,33 @@
+{
+  "id": "first-aid",
+  "name": "First Aid",
+  "description": "A nurse helps Visitors who feel ill.",
+  "model": "first-aid",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.3,
+  "cost": 150000,
+  "runningCost": 90,
+  "colour": "#d9d4c7",
+  "serves": "first-aid",
+  "capacity": 3,
+  "seconds": 16,
+  "places": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1.2
+    }
+  ],
+  "pose": "inside",
+  "research": {
+    "cost": 25000,
+    "after": ["toilets"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 5
+  }
+}

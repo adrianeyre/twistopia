@@ -1,0 +1,15 @@
+{
+  "id": "knight-statue",
+  "name": "Knight Statue",
+  "description": "A knight in full armour, who has leaned on his sword for ages.",
+  "model": "knight-statue",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.3,
+  "solid": 0.9,
+  "cost": 11000,
+  "colour": "#aab1bd",
+  "placing": "ground"
+}

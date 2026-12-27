@@ -1,0 +1,97 @@
+{
+  "id": "helter-skelter",
+  "name": "Helter Skelter",
+  "description": "Climb the striped tower, then slide down round the outside on a mat.",
+  "engine": "route",
+  "model": "helter-skelter",
+  "size": {
+    "width": 4,
+    "depth": 4
+  },
+  "height": 17,
+  "capacity": 12,
+  "duration": 57,
+  "cost": 280000,
+  "runningCost": 160,
+  "price": 500,
+  "excitement": 4.1,
+  "intensity": 2.6,
+  "nausea": 1.9,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 2,
+    "z": 4
+  },
+  "colour": "#c8402f",
+  "motion": {
+    "interval": 5,
+    "start": [-1.5, 0, 6],
+    "sections": [
+      {
+        "kind": "line",
+        "to": [-0.92, 0.2, 3.1],
+        "speed": 1.4,
+        "endSpeed": 1.4,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-0.92, 0.2, 0.92],
+        "speed": 1.4,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "helix",
+        "turns": 3.625,
+        "endRadius": 1.15,
+        "endHeight": 10,
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 10, -2.45],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "helix",
+        "turns": -3.25,
+        "endRadius": 4.1,
+        "endHeight": 0.55,
+        "speed": 1.6,
+        "endSpeed": 4.8,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [4.1, 0.3, 4.1],
+        "speed": 4.8,
+        "endSpeed": 1,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [1.5, 0, 6],
+        "speed": 1.2,
+        "endSpeed": 1.4,
+        "stance": "walk"
+      }
+    ]
+  },
+  "research": {
+    "cost": 40000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 9
+  },
+  "inRain": 0.5
+}

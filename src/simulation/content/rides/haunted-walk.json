@@ -1,0 +1,735 @@
+{
+  "id": "haunted-walk",
+  "name": "Haunted Walk",
+  "description": "Step into the mouth of the old hollow tree, and tiptoe through the night wood to the chapel.",
+  "engine": "walk-through",
+  "model": "haunted-walk",
+  "size": {
+    "width": 7,
+    "depth": 7
+  },
+  "height": 12,
+  "capacity": 14,
+  "duration": 94,
+  "cost": 560000,
+  "runningCost": 240,
+  "price": 620,
+  "excitement": 4.9,
+  "intensity": 3.1,
+  "nausea": 0.6,
+  "entrance": {
+    "x": 1,
+    "z": 7
+  },
+  "exit": {
+    "x": 5,
+    "z": 7
+  },
+  "colour": "#5a6b52",
+  "motion": {
+    "interval": 7,
+    "wall": {
+      "thick": 0.4,
+      "height": 4.4
+    },
+    "walls": [
+      {
+        "from": [-9.6, 4],
+        "to": [-7.1, 4]
+      },
+      {
+        "from": [-4.9, 4],
+        "to": [4.9, 4]
+      },
+      {
+        "from": [7.1, 4],
+        "to": [9.6, 4]
+      },
+      {
+        "from": [-9.6, -9.6],
+        "to": [9.6, -9.6]
+      },
+      {
+        "from": [-9.6, -9.6],
+        "to": [-9.6, 4]
+      },
+      {
+        "from": [9.6, -9.6],
+        "to": [9.6, 4]
+      },
+      {
+        "from": [-9.6, -2],
+        "to": [-8.4, -2]
+      },
+      {
+        "from": [-6.6, -2],
+        "to": [3.9, -2]
+      },
+      {
+        "from": [-2.6, -2],
+        "to": [-2.6, 0.6]
+      },
+      {
+        "from": [-2.6, 2.4],
+        "to": [-2.6, 4]
+      },
+      {
+        "from": [-2.6, -9.6],
+        "to": [-2.6, -6.8]
+      },
+      {
+        "from": [-2.6, -5],
+        "to": [-2.6, -2]
+      },
+      {
+        "from": [4, -9.6],
+        "to": [4, -7.8]
+      },
+      {
+        "from": [4, -6],
+        "to": [4, 4]
+      },
+      {
+        "from": [4, -3],
+        "to": [6.9, -3]
+      },
+      {
+        "from": [8.7, -3],
+        "to": [9.6, -3]
+      },
+      {
+        "from": [-5.4, -4.2],
+        "to": [-4.2, -4.2],
+        "thick": 0.9,
+        "top": 1
+      },
+      {
+        "from": [-5.2, -8.3],
+        "to": [-4.2, -8.3],
+        "thick": 1.1,
+        "top": 1.1
+      },
+      {
+        "from": [-0.9, -3.6],
+        "to": [2.6, -3.6],
+        "thick": 0.9,
+        "top": 1
+      },
+      {
+        "from": [-1.2, -8.6],
+        "to": [0.2, -8.6],
+        "thick": 1,
+        "top": 1.2
+      },
+      {
+        "from": [5.6, -4.5],
+        "to": [6, -4.5],
+        "thick": 1.2,
+        "top": 1
+      },
+      {
+        "from": [8.8, -8.8],
+        "to": [8.8, -8.8],
+        "thick": 1,
+        "top": 1.2
+      },
+      {
+        "from": [2.5, 2.9],
+        "to": [2.5, 2.9],
+        "thick": 1,
+        "top": 1.1
+      },
+      {
+        "from": [-8.9, 3.2],
+        "to": [-8.9, 3.2],
+        "thick": 0.9,
+        "top": 1.5
+      },
+      {
+        "from": [-4, -1],
+        "to": [-4, -1],
+        "thick": 0.9,
+        "top": 1.5
+      },
+      {
+        "from": [5, -1.7],
+        "to": [5, -1.7],
+        "thick": 0.9,
+        "top": 1.2
+      },
+      {
+        "from": [8.9, 2.6],
+        "to": [8.9, 2.6],
+        "thick": 0.9,
+        "top": 1.2
+      }
+    ],
+    "pace": 1.05,
+    "lane": 0.3,
+    "floors": [
+      {
+        "from": [-9.6, -9.6],
+        "to": [9.6, 10.5],
+        "height": 0.1
+      }
+    ],
+    "places": {
+      "gate": [-6, 0.1, 8.8],
+      "porch": [-6, 0.1, 5.6],
+      "wood": [-6, 0.1, 2.4],
+      "glade": [-7.4, 0.1, 0.6],
+      "lych": [-7.5, 0.1, -2.2],
+      "graves": [-7.4, 0.1, -4.6],
+      "yew": [-5.6, 0.1, -6],
+      "step": [-2.6, 0.1, -5.9],
+      "nave": [-0.4, 0.1, -5.9],
+      "aisle": [2.4, 0.1, -6.9],
+      "stair": [4, 0.1, -6.9],
+      "crypt": [6.2, 0.1, -6.9],
+      "vault": [7.8, 0.1, -5.2],
+      "arch": [7.8, 0.1, -3],
+      "lane": [7.6, 0.1, -0.6],
+      "stile": [6.2, 0.1, 1.4],
+      "mouth": [6, 0.1, 2.8],
+      "out": [6, 0.1, 5.6],
+      "exit": [6, 0.1, 8.8],
+      "gap": [-2.6, 0.1, 1.5],
+      "hut": [-0.4, 0.1, 1.4],
+      "hearth": [1.6, 0.1, 1],
+      "tomb": [-7.6, 0.1, -8.3],
+      "altar": [1.6, 0.1, -8.5],
+      "shelf": [7.4, 0.1, -8.6],
+      "stump": [-4, 0.1, 1.3],
+      "cage": [5, 0.1, 0.4]
+    },
+    "links": [
+      {
+        "from": "gate",
+        "to": "porch"
+      },
+      {
+        "from": "porch",
+        "to": "wood"
+      },
+      {
+        "from": "wood",
+        "to": "glade"
+      },
+      {
+        "from": "glade",
+        "to": "lych"
+      },
+      {
+        "from": "lych",
+        "to": "graves"
+      },
+      {
+        "from": "graves",
+        "to": "yew"
+      },
+      {
+        "from": "yew",
+        "to": "step"
+      },
+      {
+        "from": "step",
+        "to": "nave"
+      },
+      {
+        "from": "nave",
+        "to": "aisle"
+      },
+      {
+        "from": "aisle",
+        "to": "stair"
+      },
+      {
+        "from": "stair",
+        "to": "crypt"
+      },
+      {
+        "from": "crypt",
+        "to": "vault"
+      },
+      {
+        "from": "vault",
+        "to": "arch"
+      },
+      {
+        "from": "arch",
+        "to": "lane"
+      },
+      {
+        "from": "lane",
+        "to": "stile"
+      },
+      {
+        "from": "stile",
+        "to": "mouth"
+      },
+      {
+        "from": "mouth",
+        "to": "out"
+      },
+      {
+        "from": "out",
+        "to": "exit"
+      },
+      {
+        "from": "wood",
+        "to": "stump"
+      },
+      {
+        "from": "stump",
+        "to": "gap"
+      },
+      {
+        "from": "gap",
+        "to": "hut"
+      },
+      {
+        "from": "hut",
+        "to": "hearth"
+      },
+      {
+        "from": "graves",
+        "to": "tomb"
+      },
+      {
+        "from": "aisle",
+        "to": "altar"
+      },
+      {
+        "from": "crypt",
+        "to": "shelf"
+      },
+      {
+        "from": "lane",
+        "to": "cage"
+      }
+    ],
+    "start": "gate",
+    "end": "exit",
+    "pauses": {
+      "tomb": 3,
+      "hearth": 3,
+      "altar": 3,
+      "yew": 1.5,
+      "crypt": 2,
+      "lane": 1.5
+    },
+    "variety": 24,
+    "wrong": 0.55,
+    "avatar": {
+      "start": [-6, 0.1, 2.9],
+      "faces": 0,
+      "out": [6, 3.1],
+      "within": 0.7
+    },
+    "actors": [
+      {
+        "part": "inside-bat",
+        "keys": [
+          {
+            "at": 0,
+            "x": 7.2,
+            "y": 3.1,
+            "z": 0.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 7
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.25,
+            "period": 2.3
+          }
+        ]
+      },
+      {
+        "part": "inside-bat",
+        "keys": [
+          {
+            "at": 0,
+            "x": 6.4,
+            "y": 2.7,
+            "z": 1
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": -1,
+            "period": 9
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.3,
+            "period": 3.1
+          }
+        ]
+      },
+      {
+        "part": "inside-ghost",
+        "keys": [
+          {
+            "at": 0,
+            "x": -8.95,
+            "y": 0.35,
+            "z": -5.6,
+            "yaw": 70
+          },
+          {
+            "at": 3,
+            "x": -9.0,
+            "y": 0.35,
+            "z": -6.0,
+            "yaw": 60
+          },
+          {
+            "at": 6,
+            "x": -8.95,
+            "y": 0.35,
+            "z": -6.6,
+            "yaw": 90
+          },
+          {
+            "at": 9,
+            "x": -8.95,
+            "y": 0.35,
+            "z": -5.6,
+            "yaw": 70
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.09,
+            "period": 3.4
+          }
+        ]
+      },
+      {
+        "part": "inside-ghost",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3.1,
+            "y": 0.5,
+            "z": -9
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.12,
+            "period": 4
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 5,
+            "period": 5
+          }
+        ]
+      },
+      {
+        "part": "inside-coffin-lid",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.7,
+            "y": 0.97,
+            "z": -8.86,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 2,
+            "x": -4.7,
+            "y": 0.97,
+            "z": -8.86,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 4,
+            "x": -4.7,
+            "y": 0.97,
+            "z": -8.86,
+            "yaw": 0,
+            "pitch": -38
+          },
+          {
+            "at": 6.5,
+            "x": -4.7,
+            "y": 0.97,
+            "z": -8.86,
+            "yaw": 0,
+            "pitch": -38
+          },
+          {
+            "at": 8,
+            "x": -4.7,
+            "y": 0.97,
+            "z": -8.86,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 10,
+            "x": -4.7,
+            "y": 0.97,
+            "z": -8.86,
+            "yaw": 0,
+            "pitch": 0
+          }
+        ],
+        "loops": true
+      },
+      {
+        "part": "inside-organist",
+        "keys": [
+          {
+            "at": 0,
+            "x": -0.5,
+            "y": 0.1,
+            "z": -8.5,
+            "yaw": 180
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 10,
+            "period": 3
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 4,
+            "period": 2
+          }
+        ]
+      },
+      {
+        "part": "inside-witch",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.5,
+            "y": 0.1,
+            "z": 3.3,
+            "yaw": 180
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 4.5
+          }
+        ]
+      },
+      {
+        "part": "inside-ladle",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.5,
+            "y": 1.05,
+            "z": 2.9
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 4
+          }
+        ]
+      },
+      {
+        "part": "inside-spider",
+        "keys": [
+          {
+            "at": 0,
+            "x": 9,
+            "y": 2.5,
+            "z": -6.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.45,
+            "period": 6
+          }
+        ]
+      },
+      {
+        "part": "inside-chandelier",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0.7,
+            "y": 4.2,
+            "z": -5.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 5,
+            "period": 3.6
+          }
+        ]
+      },
+      {
+        "part": "inside-owl",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4,
+            "y": 1.62,
+            "z": -1,
+            "yaw": -30
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 38,
+            "period": 6
+          }
+        ]
+      },
+      {
+        "part": "inside-wisp",
+        "keys": [
+          {
+            "at": 0,
+            "x": -6.6,
+            "y": 1.3,
+            "z": -7.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 8
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.3,
+            "period": 3
+          }
+        ]
+      },
+      {
+        "part": "inside-wisp",
+        "keys": [
+          {
+            "at": 0,
+            "x": -7.6,
+            "y": 1.6,
+            "z": 0.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": -1,
+            "period": 10
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.25,
+            "period": 4
+          }
+        ]
+      },
+      {
+        "part": "inside-skeleton",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8.8,
+            "y": 1.2,
+            "z": -8.8,
+            "yaw": -45
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 12,
+            "period": 3.6
+          }
+        ]
+      },
+      {
+        "part": "inside-hand",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.9,
+            "y": 0.98,
+            "z": -4.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 14,
+            "period": 2.6
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 10,
+            "period": 3.4
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 75000,
+    "after": ["ghost-manor"]
+  },
+  "light": {
+    "colour": "#8fd8a8",
+    "radius": 13
+  },
+  "inRain": 1,
+  "interior": {
+    "from": [-9.6, 0, -9.6],
+    "to": [9.6, 4.4, 4],
+    "brightness": 0.9
+  }
+}

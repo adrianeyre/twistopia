@@ -1,0 +1,19 @@
+{
+  "id": "crystal-cluster",
+  "name": "Crystal Cluster",
+  "description": "Tall crystals that shine from the inside.",
+  "model": "crystal-cluster",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.6,
+  "solid": 1,
+  "cost": 8500,
+  "colour": "#8a5cf0",
+  "placing": "ground",
+  "light": {
+    "colour": "#b48cff",
+    "radius": 6
+  }
+}

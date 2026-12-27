@@ -1,0 +1,14 @@
+{
+  "id": "flower-bed",
+  "name": "Flower Bed",
+  "description": "A low bed of bright summer flowers.",
+  "model": "flower-bed",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 0.6,
+  "placing": "ground",
+  "cost": 1800,
+  "colour": "#d9596a"
+}

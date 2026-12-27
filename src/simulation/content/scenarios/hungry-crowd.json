@@ -1,0 +1,205 @@
+{
+  "id": "hungry-crowd",
+  "name": "Hungry Crowd",
+  "order": 4,
+  "difficulty": "medium",
+  "introduction": "The Rides are good, and people come from far away for them. Then they go home early, because there is nothing to eat, drink or take home. Turn this into a park that is famous for its Stalls.",
+  "months": 8,
+  "budget": 400000,
+  "loan": 300000,
+  "goals": [
+    { "kind": "sales", "least": 300000 },
+    { "kind": "happiness", "least": 50, "visitors": 150 }
+  ],
+  "available": [
+    "ice-cream-stall",
+    "burger-stall",
+    "drinks-stall",
+    "doughnut-stall",
+    "candyfloss-stall",
+    "chip-stall",
+    "coffee-stall",
+    "slush-stall",
+    "balloon-stall",
+    "hat-stall",
+    "souvenir-stall",
+    "coconut-shy",
+    "hook-a-duck",
+    "toilets",
+    "bench",
+    "bin",
+    "first-aid",
+    "park-map"
+  ],
+  "park": {
+    "land": [],
+    "zones": [],
+    "litter": 0,
+    "staff": ["mechanic", "cleaner"],
+    "isOpen": true,
+    "entryPrice": 300,
+    "seed": 404,
+    "paths": [
+      {
+        "kind": "path",
+        "corners": [
+          [32, 63],
+          [32, 46],
+          [6, 46],
+          [54, 46]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [11, 41],
+          [11, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [9, 41],
+          [10, 41],
+          [10, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [19, 41],
+          [19, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [17, 41],
+          [18, 41],
+          [18, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [26, 41],
+          [26, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [25, 41],
+          [25, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [39, 42],
+          [39, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [37, 42],
+          [38, 42],
+          [38, 43]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [46, 41],
+          [46, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [44, 41],
+          [45, 41],
+          [45, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [52, 42],
+          [52, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [50, 42],
+          [51, 42],
+          [51, 43]
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "kind": "ride",
+        "definition": "gallopers",
+        "x": 8,
+        "z": 36,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "ride",
+        "definition": "pirate-galleon",
+        "x": 15,
+        "z": 37,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "ride",
+        "definition": "helter-skelter",
+        "x": 24,
+        "z": 37,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "ride",
+        "definition": "chair-o-planes",
+        "x": 36,
+        "z": 37,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "ride",
+        "definition": "waltzer",
+        "x": 43,
+        "z": 36,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "ride",
+        "definition": "teacups",
+        "x": 49,
+        "z": 37,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      }
+    ]
+  }
+}

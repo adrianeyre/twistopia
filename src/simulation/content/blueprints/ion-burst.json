@@ -1,0 +1,317 @@
+{
+  "id": "ion-burst",
+  "name": "Ion Burst",
+  "description": "One enormous push hurls the train through the charging rings and straight into a loop.",
+  "style": "launched",
+  "theme": {
+    "car": "ion-burst-car",
+    "station": "ion-burst-station",
+    "track": {
+      "rails": "#f3f6f8",
+      "body": "#e4e9ee",
+      "ties": "#9fb0bd",
+      "supports": "#dfe5ea",
+      "braces": "#aebcc7",
+      "lights": "#8ff5ee",
+      "launch": "#1fe0d8"
+    },
+    "scenes": {
+      "rings": {
+        "kind": "tunnel",
+        "lining": "rings",
+        "colour": "#e4e9ee",
+        "trim": "#1fe0d8"
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 3784700,
+  "runningCost": 1300,
+  "price": 1650,
+  "excitement": 9.3,
+  "intensity": 9.1,
+  "nausea": 7.1,
+  "colour": "#18c7c1",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 27,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 26,
+      "push": 16,
+      "scene": "rings"
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 109,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 43.7,
+      "turn": -90,
+      "slope": 16,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 34.6,
+      "turn": -90,
+      "slope": -16,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": -16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 76,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 57
+    },
+    {
+      "kind": "track",
+      "length": 33.4,
+      "turn": 90,
+      "slope": 7,
+      "bank": 57
+    },
+    {
+      "kind": "track",
+      "length": 30,
+      "turn": 90,
+      "slope": -7,
+      "bank": 57
+    },
+    {
+      "kind": "track",
+      "length": 8.5,
+      "turn": 0,
+      "slope": -7,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 68,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 31.2,
+      "turn": -90,
+      "slope": 14,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 25.4,
+      "turn": -90,
+      "slope": -14,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 7.6,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.3,
+      "turn": 0,
+      "slope": 18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 21.1,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 22.1,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.3,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 30.5,
+      "turn": -90,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 38.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 38.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 200000,
+    "after": ["launched"]
+  }
+}

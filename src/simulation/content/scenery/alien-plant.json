@@ -1,0 +1,15 @@
+{
+  "id": "alien-plant",
+  "name": "Alien Plant",
+  "description": "It has three eyes, and it is as curious about you as you are about it.",
+  "model": "alien-plant",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.2,
+  "solid": 0.9,
+  "cost": 6500,
+  "colour": "#e0489a",
+  "placing": "ground"
+}

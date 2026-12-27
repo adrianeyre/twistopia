@@ -1,0 +1,77 @@
+{
+  "id": "banana-boat",
+  "name": "Banana Boat",
+  "description": "A giant banana that rocks from side to side while everyone faces the crowd.",
+  "engine": "pendulum",
+  "model": "banana-boat",
+  "size": {
+    "width": 6,
+    "depth": 4
+  },
+  "height": 10.2,
+  "capacity": 16,
+  "duration": 60,
+  "cost": 560000,
+  "runningCost": 320,
+  "price": 750,
+  "excitement": 4.8,
+  "intensity": 4.2,
+  "nausea": 4.6,
+  "entrance": {
+    "x": 2,
+    "z": 4
+  },
+  "exit": {
+    "x": 3,
+    "z": 4
+  },
+  "colour": "#f4c62e",
+  "motion": {
+    "maxAngle": 64,
+    "period": 4.8,
+    "buildUpSeconds": 22,
+    "slowDownSeconds": 18,
+    "axleHeight": 7.2,
+    "cradle": {
+      "arm": 5.2,
+      "level": 0.75,
+      "rows": [
+        {
+          "y": -0.05,
+          "z": 0.5,
+          "seats": 8,
+          "width": 5.4,
+          "faces": 180
+        },
+        {
+          "y": 0.3,
+          "z": -0.55,
+          "seats": 8,
+          "width": 5.4,
+          "faces": 180
+        }
+      ],
+      "above": 1.4,
+      "below": 1.35
+    },
+    "hull": {
+      "halfLength": 3.9,
+      "halfWidth": 1.4,
+      "below": 8
+    },
+    "frame": {
+      "legZ": 2.35,
+      "footX": 3.4,
+      "platformTop": 1.25
+    }
+  },
+  "research": {
+    "cost": 65000,
+    "after": ["helter-skelter"]
+  },
+  "light": {
+    "colour": "#ffe9a0",
+    "radius": 11
+  },
+  "inRain": 0.6
+}

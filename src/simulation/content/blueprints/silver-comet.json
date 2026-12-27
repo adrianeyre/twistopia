@@ -1,0 +1,329 @@
+{
+  "id": "silver-comet",
+  "name": "Silver Comet",
+  "description": "A gleaming steel Coaster with a loop, a corkscrew and a trail of small hills.",
+  "style": "steel",
+  "theme": {
+    "car": "silver-comet-car",
+    "station": "silver-comet-station",
+    "track": {
+      "rails": "#e3e8ee",
+      "body": "#c3ccd6",
+      "ties": "#8e99a8",
+      "supports": "#27406f",
+      "braces": "#1f3259",
+      "lights": "#dcecff",
+      "launch": "#4aa3ff"
+    },
+    "scenes": {
+      "stardust": {
+        "kind": "tunnel",
+        "lining": "rings",
+        "colour": "#27406f",
+        "trim": "#bfe0ff"
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 3301500,
+  "runningCost": 1011,
+  "price": 1400,
+  "excitement": 9.1,
+  "intensity": 8.6,
+  "nausea": 6.1,
+  "colour": "#c5ced9",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 48.9,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.5,
+      "turn": 0,
+      "slope": -60,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.5,
+      "turn": 0,
+      "slope": -60,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 106,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 56
+    },
+    {
+      "kind": "track",
+      "length": 35.8,
+      "turn": 90,
+      "slope": 18,
+      "bank": 56
+    },
+    {
+      "kind": "track",
+      "length": 27.7,
+      "turn": 90,
+      "slope": -18,
+      "bank": 56
+    },
+    {
+      "kind": "track",
+      "length": 8.1,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 76,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 29.6,
+      "turn": -90,
+      "slope": 14,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 24,
+      "turn": -90,
+      "slope": -14,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 7.3,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.9,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.4,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20.6,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.6,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "stardust"
+    },
+    {
+      "kind": "track",
+      "length": 7.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 26.9,
+      "turn": -90,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 24.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 160000,
+    "after": ["steel"]
+  }
+}

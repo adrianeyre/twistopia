@@ -1,0 +1,30 @@
+{
+  "id": "toilets",
+  "name": "Toilets",
+  "description": "A small tiled block with room for six people.",
+  "model": "toilets",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.4,
+  "cost": 120000,
+  "runningCost": 60,
+  "colour": "#5a8f8a",
+  "serves": "toilet",
+  "capacity": 6,
+  "seconds": 14,
+  "places": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1.2
+    }
+  ],
+  "pose": "inside",
+  "research": "start",
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 5
+  }
+}

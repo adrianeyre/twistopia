@@ -1,0 +1,124 @@
+{
+  "id": "bumper-boats",
+  "name": "Bumper Boats",
+  "description": "Steer a fat rubber boat round the pool and bump your friends, while a whale spouts behind you.",
+  "engine": "driving",
+  "model": "bumper-boats",
+  "size": {
+    "width": 7,
+    "depth": 8
+  },
+  "height": 7.6,
+  "capacity": 10,
+  "duration": 90,
+  "cost": 460000,
+  "runningCost": 280,
+  "price": 600,
+  "excitement": 4.5,
+  "intensity": 2.6,
+  "nausea": 1.5,
+  "entrance": {
+    "x": 1,
+    "z": 8
+  },
+  "exit": {
+    "x": 5,
+    "z": 8
+  },
+  "colour": "#2f8fb8",
+  "motion": {
+    "floor": 0.6,
+    "topSpeed": 2.3,
+    "acceleration": 1.3,
+    "turnRate": 105,
+    "empties": "wait",
+    "car": {
+      "length": 1.98,
+      "width": 1.9,
+      "shapes": 5,
+      "seats": [
+        {
+          "x": 0,
+          "y": 0.42,
+          "z": 0.22
+        }
+      ],
+      "wheels": [],
+      "steering": {
+        "part": "wheel",
+        "x": 0,
+        "y": 0.8,
+        "z": -0.3,
+        "tilt": 40
+      }
+    },
+    "ground": {
+      "kind": "arena",
+      "halfWidth": 8.6,
+      "halfDepth": 6.9,
+      "corner": 3.6,
+      "marks": [
+        {
+          "x": -6,
+          "z": 3.6,
+          "faces": 0
+        },
+        {
+          "x": -2.8,
+          "z": 5.4,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "z": 5.4,
+          "faces": 0
+        },
+        {
+          "x": 2.8,
+          "z": 5.4,
+          "faces": 0
+        },
+        {
+          "x": 6,
+          "z": 3.6,
+          "faces": 0
+        },
+        {
+          "x": 6,
+          "z": -3.6,
+          "faces": 180
+        },
+        {
+          "x": 2.8,
+          "z": -5.4,
+          "faces": 180
+        },
+        {
+          "x": 0,
+          "z": -5.4,
+          "faces": 180
+        },
+        {
+          "x": -2.8,
+          "z": -5.4,
+          "faces": 180
+        },
+        {
+          "x": -6,
+          "z": -3.6,
+          "faces": 180
+        }
+      ]
+    }
+  },
+  "research": {
+    "cost": 55000,
+    "after": ["dodgems"]
+  },
+  "light": {
+    "colour": "#bfe6ff",
+    "radius": 14
+  },
+  "inRain": 0.6,
+  "follow": 4.5
+}

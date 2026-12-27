@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+      What search engines and link previews show. scripts/seo.ts adds the structured data and
+      writes robots.txt, sitemap.xml and llms.txt. scripts/seo.test.ts checks all of it.
+    -->
+    <title>Twistopia: a free 3D theme park game in your browser</title>
+    <meta
+      name="description"
+      content="Build a 3D theme park in your browser, then walk in and ride it all. 200 rides, 50 of them roller coasters. Free, with no download and no account."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="Adrian Eyre" />
+    <meta name="application-name" content="Twistopia" />
+    <meta name="apple-mobile-web-app-title" content="Twistopia" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#4f86b8" />
+    <link rel="canonical" href="https://twistopia.adrianeyre.co.uk/" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Twistopia" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:url" content="https://twistopia.adrianeyre.co.uk/" />
+    <meta property="og:title" content="Twistopia: build a theme park, then ride it" />
+    <meta
+      property="og:description"
+      content="A free 3D theme park game in your browser. Design roller coasters, run the park, then walk in and ride everything you built."
+    />
+    <meta property="og:image" content="https://twistopia.adrianeyre.co.uk/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="A carousel of painted horses in a park, with the words: Twistopia. Build a theme park, then ride it."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Twistopia: build a theme park, then ride it" />
+    <meta
+      name="twitter:description"
+      content="A free 3D theme park game in your browser. Design roller coasters, run the park, then walk in and ride everything you built."
+    />
+    <meta name="twitter:image" content="https://twistopia.adrianeyre.co.uk/og-image.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="A carousel of painted horses in a park, with the words: Twistopia. Build a theme park, then ride it."
+    />
+    <style>
+      .loading-page {
+        margin: 20vh auto;
+        max-width: 34rem;
+        padding: 0 1rem;
+        font-family: system-ui, sans-serif;
+        text-align: center;
+      }
+      /* Shown only if the game has still not started, such as in a browser that is too old. */
+      .loading-page .late {
+        visibility: hidden;
+        animation: late 0s 12s forwards;
+      }
+      @keyframes late {
+        to {
+          visibility: visible;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <main class="loading-page">
+        <h1>Twistopia</h1>
+        <p>
+          A free 3D theme park game that runs in your browser. Design a park with roller coasters,
+          rides and stalls, then walk in and ride everything you built.
+        </p>
+        <p role="status">Loading the game…</p>
+        <p class="late">
+          This is taking a long time. The game needs the newest Chrome, Edge, Firefox or Safari. If
+          you have one of those, load the page again.
+        </p>
+        <noscript>
+          <p>Twistopia is a game that needs JavaScript. Turn it on to play.</p>
+        </noscript>
+      </main>
+    </div>
+    <script type="module" src="/src/app/main.tsx"></script>
+  </body>
+</html>

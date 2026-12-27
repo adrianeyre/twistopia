@@ -1,0 +1,345 @@
+{
+  "id": "skyline-fury",
+  "name": "Skyline Fury",
+  "description": "The tallest lift in the park, a drop into the city streets and two great loops.",
+  "style": "steel",
+  "theme": {
+    "car": "skyline-fury-car",
+    "station": "skyline-fury-station",
+    "track": {
+      "rails": "#f0c14b",
+      "body": "#2a2d3a",
+      "ties": "#d9a02e",
+      "supports": "#343848",
+      "braces": "#4b5065",
+      "lights": "#ffd98a",
+      "launch": "#e5533d"
+    },
+    "scenes": {
+      "city": {
+        "kind": "model",
+        "model": "skyline-fury-towers",
+        "width": 26,
+        "length": 26,
+        "height": 30,
+        "across": 28
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 3925900,
+  "runningCost": 1084,
+  "price": 1700,
+  "excitement": 9.4,
+  "intensity": 9.1,
+  "nausea": 6.4,
+  "colour": "#d9a02e",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 33,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 31.7,
+      "turn": 0,
+      "slope": 33,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 30.8,
+      "turn": 0,
+      "slope": 33,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -31,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.1,
+      "turn": 0,
+      "slope": -62,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.5,
+      "turn": 0,
+      "slope": -62,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 30.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 58
+    },
+    {
+      "kind": "track",
+      "length": 47.2,
+      "turn": 90,
+      "slope": 24,
+      "bank": 58,
+      "scene": "city"
+    },
+    {
+      "kind": "track",
+      "length": 34,
+      "turn": 90,
+      "slope": -24,
+      "bank": 58
+    },
+    {
+      "kind": "track",
+      "length": 16.9,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 110,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 34.9,
+      "turn": -90,
+      "slope": 14,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 29.4,
+      "turn": -90,
+      "slope": -14,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 8.9,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "loop",
+      "length": 106,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 33.6,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.8,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 34.5,
+      "turn": -90,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 25.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 25.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 16.7,
+      "turn": -90,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 260000,
+    "after": ["vortex-peak"]
+  }
+}

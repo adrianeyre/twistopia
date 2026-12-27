@@ -1,0 +1,94 @@
+{
+  "id": "jet-circuit",
+  "name": "Jet Circuit",
+  "description": "Strap into a chrome jet and bank hard round the racing pylons, faster than anything else on arms.",
+  "engine": "arm-lifter",
+  "model": "jet-circuit",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 12,
+  "capacity": 20,
+  "duration": 72,
+  "cost": 880000,
+  "runningCost": 430,
+  "price": 950,
+  "excitement": 6.2,
+  "intensity": 5.4,
+  "nausea": 4.2,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#c8322f",
+  "motion": {
+    "turns": 15,
+    "easeSeconds": 11,
+    "settleSeconds": 8,
+    "hub": {
+      "radius": 1.35,
+      "height": 2.35
+    },
+    "arms": {
+      "count": 10,
+      "length": 5.3,
+      "radius": 0.12,
+      "low": -15,
+      "high": 28
+    },
+    "rises": 7,
+    "waves": 3,
+    "leverSeconds": 2.2,
+    "lean": 20,
+    "shapes": 5,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": 0,
+        "y": 0.62,
+        "z": -0.45,
+        "faces": 0
+      },
+      {
+        "x": 0,
+        "y": 0.62,
+        "z": 0.42,
+        "faces": 0
+      }
+    ],
+    "trims": [
+      {
+        "part": "turbine",
+        "x": 0,
+        "y": 0.6,
+        "z": 1.42,
+        "kind": "turn",
+        "axis": "z",
+        "amount": 1,
+        "perTurn": 9
+      }
+    ],
+    "car": {
+      "length": 3.3,
+      "width": 2,
+      "below": 0.1,
+      "above": 1.9
+    },
+    "floor": 0.3,
+    "middle": 2.1
+  },
+  "research": {
+    "cost": 95000,
+    "after": ["biplanes"]
+  },
+  "light": {
+    "colour": "#ffe0b8",
+    "radius": 14
+  },
+  "inRain": 0.4
+}

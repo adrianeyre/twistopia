@@ -1,0 +1,15 @@
+{
+  "id": "pine-tree",
+  "name": "Pine Tree",
+  "description": "A tall evergreen with drooping branches.",
+  "model": "pine-tree",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 8,
+  "solid": 0.35,
+  "placing": "ground",
+  "cost": 3500,
+  "colour": "#2f5d3a"
+}

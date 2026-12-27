@@ -1,0 +1,393 @@
+{
+  "id": "cannon-run",
+  "name": "Cannon Run",
+  "description": "Three cannon shots, each harder than the last, over the ramparts and through a barrel roll.",
+  "style": "launched",
+  "theme": {
+    "car": "cannon-run-car",
+    "station": "cannon-run-station",
+    "track": {
+      "rails": "#c9ccd2",
+      "body": "#7c2a24",
+      "ties": "#b08d57",
+      "supports": "#5f646e",
+      "braces": "#474b54",
+      "lights": "#ffcf8a",
+      "launch": "#ff8a2a"
+    },
+    "scenes": {
+      "cannon": {
+        "kind": "model",
+        "model": "cannon-run-cannon",
+        "width": 6.4,
+        "length": 14,
+        "height": 6.6,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 3180100,
+  "runningCost": 1241,
+  "price": 1600,
+  "excitement": 8.7,
+  "intensity": 7.6,
+  "nausea": 5.1,
+  "colour": "#6f7480",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 17,
+      "push": 8.5,
+      "scene": "cannon"
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.1,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.6,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.5,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.2,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 22.4,
+      "turn": -90,
+      "slope": 5,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 20.5,
+      "turn": -90,
+      "slope": -5,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 6.3,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 16,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 22,
+      "push": 9
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.2,
+      "turn": 0,
+      "slope": 40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.7,
+      "turn": 0,
+      "slope": 40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 19.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17.1,
+      "turn": 0,
+      "slope": -40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.6,
+      "turn": 0,
+      "slope": -40,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 58
+    },
+    {
+      "kind": "track",
+      "length": 29.1,
+      "turn": 90,
+      "slope": 8,
+      "bank": 58
+    },
+    {
+      "kind": "track",
+      "length": 26,
+      "turn": 90,
+      "slope": -8,
+      "bank": 58
+    },
+    {
+      "kind": "track",
+      "length": 8.1,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 26,
+      "push": 9
+    },
+    {
+      "kind": "track",
+      "length": 10.8,
+      "turn": 0,
+      "slope": 18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 37.9,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 36.2,
+      "turn": -90,
+      "slope": 16,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 30.2,
+      "turn": -90,
+      "slope": -16,
+      "bank": -60
+    },
+    {
+      "kind": "track",
+      "length": 14.8,
+      "turn": 0,
+      "slope": -16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 80,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 40.5,
+      "turn": -90,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 19.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 19.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 28,
+      "turn": 0,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 18.2,
+      "turn": -90,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 28,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 220000,
+    "after": ["ion-burst"]
+  }
+}

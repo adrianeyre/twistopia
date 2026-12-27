@@ -1,0 +1,1020 @@
+{
+  "id": "fun-house",
+  "name": "Fun House",
+  "description": "In through the clown’s mouth, over the wobbly boards, through the barrel and down the slide.",
+  "engine": "walk-through",
+  "model": "fun-house",
+  "size": {
+    "width": 5,
+    "depth": 6
+  },
+  "height": 10,
+  "capacity": 14,
+  "duration": 95,
+  "cost": 340000,
+  "runningCost": 190,
+  "price": 500,
+  "excitement": 3.9,
+  "intensity": 2.2,
+  "nausea": 1.8,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 3,
+    "z": 6
+  },
+  "colour": "#f2b632",
+  "motion": {
+    "interval": 7,
+    "wall": {
+      "thick": 0.12,
+      "height": 2.9
+    },
+    "walls": [
+      {
+        "from": [-7.2, 3.9],
+        "to": [-5.4, 3.9],
+        "top": 6.1
+      },
+      {
+        "from": [-4.8, 3.9],
+        "to": [4.8, 3.9],
+        "top": 6.1
+      },
+      {
+        "from": [5.4, 3.9],
+        "to": [7.2, 3.9],
+        "top": 6.1
+      },
+      {
+        "from": [-5.4, 3.9],
+        "to": [-4.8, 3.9],
+        "bottom": 3,
+        "top": 6.1
+      },
+      {
+        "from": [4.8, 3.9],
+        "to": [5.4, 3.9],
+        "bottom": 3,
+        "top": 6.1
+      },
+      {
+        "from": [-7.2, -8.7],
+        "to": [7.2, -8.7],
+        "top": 6.1
+      },
+      {
+        "from": [-7.2, -8.7],
+        "to": [-7.2, 3.9],
+        "top": 6.1
+      },
+      {
+        "from": [7.2, -8.7],
+        "to": [7.2, 3.9],
+        "top": 6.1
+      },
+      {
+        "from": [-2.4, -5.4],
+        "to": [-2.4, 3.9],
+        "top": 2.9
+      },
+      {
+        "from": [2.4, -6.4],
+        "to": [2.4, 1.4],
+        "top": 2.9
+      },
+      {
+        "from": [-2.4, -5.4],
+        "to": [2.4, -5.4],
+        "top": 2.9
+      },
+      {
+        "from": [2.4, -1.6],
+        "to": [7.2, -1.6],
+        "top": 2.75
+      },
+      {
+        "from": [4.4, -6.4],
+        "to": [4.4, -1.6],
+        "top": 4
+      },
+      {
+        "from": [4.4, -6.4],
+        "to": [5.2, -6.4],
+        "top": 2.9
+      },
+      {
+        "from": [-7.2, -2.2],
+        "to": [-5.55, -2.2],
+        "top": 2.9
+      },
+      {
+        "from": [-4.05, -2.2],
+        "to": [-2.4, -2.2],
+        "top": 2.9
+      },
+      {
+        "from": [-7.2, -5.4],
+        "to": [-5.55, -5.4],
+        "top": 2.9
+      },
+      {
+        "from": [-4.05, -5.4],
+        "to": [-2.4, -5.4],
+        "top": 2.9
+      },
+      {
+        "from": [-5.55, -5.4],
+        "to": [-5.55, -2.2],
+        "top": 2.9
+      },
+      {
+        "from": [-4.05, -5.4],
+        "to": [-4.05, -2.2],
+        "top": 2.9
+      },
+      {
+        "from": [2.4, -8.7],
+        "to": [2.4, 0.5],
+        "bottom": 3,
+        "top": 6.1
+      },
+      {
+        "from": [4.4, -1.6],
+        "to": [7.2, -1.6],
+        "bottom": 3,
+        "top": 6.1
+      },
+      {
+        "from": [-2.4, 0.5],
+        "to": [2.4, 0.5],
+        "bottom": 3,
+        "top": 6.1
+      },
+      {
+        "from": [-2.4, -4.5],
+        "to": [-2.4, 0.5],
+        "bottom": 3,
+        "top": 6.1
+      },
+      {
+        "from": [-2.4, -4.5],
+        "to": [-0.62, -4.5],
+        "bottom": 3,
+        "top": 4
+      },
+      {
+        "from": [0.62, -4.5],
+        "to": [2.4, -4.5],
+        "bottom": 3,
+        "top": 4
+      },
+      {
+        "from": [-0.62, -4.5],
+        "to": [-0.62, 1.5],
+        "top": 4
+      },
+      {
+        "from": [0.62, -4.5],
+        "to": [0.62, 1.5],
+        "top": 4
+      },
+      {
+        "from": [5.9, -4.4],
+        "to": [5.9, -4.4],
+        "thick": 0.9,
+        "top": 1.6
+      }
+    ],
+    "pace": 1.1,
+    "lane": 0.3,
+    "floors": [
+      {
+        "from": [-7.2, -8.7],
+        "to": [7.2, 9],
+        "height": 0.1
+      },
+      {
+        "from": [-7.2, 1.4],
+        "to": [-2.4, 2],
+        "height": 0.18,
+        "bobs": {
+          "amount": 0.08,
+          "period": 2.4,
+          "offset": 0
+        }
+      },
+      {
+        "from": [-7.2, 0.8],
+        "to": [-2.4, 1.4],
+        "height": 0.18,
+        "bobs": {
+          "amount": 0.08,
+          "period": 2.4,
+          "offset": 0.58
+        }
+      },
+      {
+        "from": [-7.2, 0.2],
+        "to": [-2.4, 0.8],
+        "height": 0.18,
+        "bobs": {
+          "amount": 0.08,
+          "period": 2.4,
+          "offset": 0.16
+        }
+      },
+      {
+        "from": [-7.2, -0.4],
+        "to": [-2.4, 0.2],
+        "height": 0.18,
+        "bobs": {
+          "amount": 0.08,
+          "period": 2.4,
+          "offset": 0.74
+        }
+      },
+      {
+        "from": [-7.2, -1],
+        "to": [-2.4, -0.4],
+        "height": 0.18,
+        "bobs": {
+          "amount": 0.08,
+          "period": 2.4,
+          "offset": 0.32
+        }
+      },
+      {
+        "from": [-7.2, -1.6],
+        "to": [-2.4, -1],
+        "height": 0.18,
+        "bobs": {
+          "amount": 0.08,
+          "period": 2.4,
+          "offset": 0.9
+        }
+      },
+      {
+        "from": [2.4, -6.4],
+        "to": [4.4, -1.6],
+        "height": 0.1,
+        "slope": {
+          "along": "z",
+          "height": 3
+        }
+      },
+      {
+        "from": [2.4, -1.6],
+        "to": [7.2, 3.9],
+        "height": 3
+      },
+      {
+        "from": [0, 0.5],
+        "to": [2.4, 3.9],
+        "height": 3.4,
+        "slope": {
+          "along": "x",
+          "height": 3
+        }
+      },
+      {
+        "from": [-2.4, 0.5],
+        "to": [0, 3.9],
+        "height": 3,
+        "slope": {
+          "along": "x",
+          "height": 3.4
+        }
+      },
+      {
+        "from": [-7.2, -8.7],
+        "to": [-2.4, 3.9],
+        "height": 3
+      },
+      {
+        "from": [-2.4, -8.7],
+        "to": [2.4, -4.5],
+        "height": 3
+      },
+      {
+        "from": [-0.62, -4.5],
+        "to": [0.62, 1.5],
+        "height": 3,
+        "slope": {
+          "along": "z",
+          "height": 0.1
+        }
+      }
+    ],
+    "places": {
+      "gate": [-3, 0.1, 8.4],
+      "porch": [-4.8, 0.1, 5.4],
+      "hall": [-4.8, 0.1, 2.9],
+      "boards": [-4.8, 0.18, 0.2],
+      "barrel": [-4.8, 0.1, -3.8],
+      "back": [-4.8, 0.1, -6.9],
+      "turntable": [-1.1, 0.1, -7.1],
+      "foot": [3.4, 0.1, -7.3],
+      "nook": [5.9, 0.1, -7.3],
+      "jack": [5.9, 0.1, -5.7],
+      "step": [3.4, 0.1, -6.4],
+      "climb": [3.4, 3, -1.6],
+      "landing": [3.4, 3, 0.9],
+      "balcony": [6.2, 3, -0.5],
+      "front": [3.6, 3, 2.3],
+      "crooked": [0, 3.4, 2.2],
+      "corner": [-4.8, 3, 2.3],
+      "bags": [-4.8, 3, -1.6],
+      "top": [-4.8, 3, -6.6],
+      "bend": [-6.4, 3, -7.8],
+      "edge": [0, 3, -6.4],
+      "slideTop": [0, 3, -4.5],
+      "slideEnd": [0, 0.1, 1.5],
+      "under": [0.2, 0.1, 2.7],
+      "way": [4.8, 0.1, 2.7],
+      "out": [4.8, 0.1, 5.4],
+      "exit": [3, 0.1, 8.4]
+    },
+    "links": [
+      {
+        "from": "gate",
+        "to": "porch"
+      },
+      {
+        "from": "porch",
+        "to": "hall"
+      },
+      {
+        "from": "hall",
+        "to": "boards"
+      },
+      {
+        "from": "boards",
+        "to": "barrel"
+      },
+      {
+        "from": "barrel",
+        "to": "back"
+      },
+      {
+        "from": "back",
+        "to": "turntable"
+      },
+      {
+        "from": "turntable",
+        "to": "foot"
+      },
+      {
+        "from": "foot",
+        "to": "nook"
+      },
+      {
+        "from": "nook",
+        "to": "jack"
+      },
+      {
+        "from": "foot",
+        "to": "step"
+      },
+      {
+        "from": "step",
+        "to": "climb"
+      },
+      {
+        "from": "climb",
+        "to": "landing"
+      },
+      {
+        "from": "landing",
+        "to": "balcony"
+      },
+      {
+        "from": "landing",
+        "to": "front"
+      },
+      {
+        "from": "front",
+        "to": "crooked"
+      },
+      {
+        "from": "crooked",
+        "to": "corner"
+      },
+      {
+        "from": "corner",
+        "to": "bags"
+      },
+      {
+        "from": "bags",
+        "to": "top"
+      },
+      {
+        "from": "top",
+        "to": "bend"
+      },
+      {
+        "from": "top",
+        "to": "edge"
+      },
+      {
+        "from": "edge",
+        "to": "slideTop"
+      },
+      {
+        "from": "slideTop",
+        "to": "slideEnd",
+        "slide": true
+      },
+      {
+        "from": "slideEnd",
+        "to": "under"
+      },
+      {
+        "from": "under",
+        "to": "way"
+      },
+      {
+        "from": "way",
+        "to": "out"
+      },
+      {
+        "from": "out",
+        "to": "exit"
+      }
+    ],
+    "start": "gate",
+    "end": "exit",
+    "pauses": {
+      "crooked": 2,
+      "jack": 3,
+      "bend": 2.5,
+      "balcony": 2
+    },
+    "variety": 24,
+    "wrong": 0.4,
+    "avatar": {
+      "start": [-4.8, 0.1, 3],
+      "faces": 0,
+      "out": [4.8, 3],
+      "within": 0.7
+    },
+    "actors": [
+      {
+        "part": "inside-barrel",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.8,
+            "y": 1.32,
+            "z": -3.8
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "z",
+            "amount": 1,
+            "period": 9
+          }
+        ]
+      },
+      {
+        "part": "inside-turntable",
+        "keys": [
+          {
+            "at": 0,
+            "x": -1.1,
+            "y": 0.1,
+            "z": -7.1
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 12
+          }
+        ]
+      },
+      {
+        "part": "inside-jack",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5.9,
+            "y": 0.95,
+            "z": -4.4
+          },
+          {
+            "at": 3,
+            "x": 5.9,
+            "y": 0.95,
+            "z": -4.4
+          },
+          {
+            "at": 3.5,
+            "x": 5.9,
+            "y": 1.75,
+            "z": -4.4
+          },
+          {
+            "at": 4,
+            "x": 5.9,
+            "y": 1.6,
+            "z": -4.4
+          },
+          {
+            "at": 7,
+            "x": 5.9,
+            "y": 1.6,
+            "z": -4.4,
+            "yaw": 25
+          },
+          {
+            "at": 8,
+            "x": 5.9,
+            "y": 0.95,
+            "z": -4.4
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 5,
+            "period": 1.6
+          }
+        ]
+      },
+      {
+        "part": "inside-jack-lid",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5.9,
+            "y": 1.6,
+            "z": -4,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 3,
+            "x": 5.9,
+            "y": 1.6,
+            "z": -4,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 3.3,
+            "x": 5.9,
+            "y": 1.6,
+            "z": -4,
+            "yaw": 0,
+            "pitch": -112
+          },
+          {
+            "at": 7.4,
+            "x": 5.9,
+            "y": 1.6,
+            "z": -4,
+            "yaw": 0,
+            "pitch": -112
+          },
+          {
+            "at": 8,
+            "x": 5.9,
+            "y": 1.6,
+            "z": -4,
+            "yaw": 0,
+            "pitch": 0
+          }
+        ],
+        "loops": true
+      },
+      {
+        "part": "inside-clock-hand",
+        "keys": [
+          {
+            "at": 0,
+            "x": 1.6,
+            "y": 5,
+            "z": 0.62,
+            "yaw": 0,
+            "pitch": 0,
+            "roll": 0
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "z",
+            "amount": -1,
+            "period": 5
+          }
+        ]
+      },
+      {
+        "part": "pinwheel",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3.4,
+            "y": 7.5,
+            "z": 4.3
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "z",
+            "amount": 1,
+            "period": 8
+          }
+        ]
+      },
+      {
+        "part": "pinwheel",
+        "keys": [
+          {
+            "at": 0,
+            "x": 6.3,
+            "y": 6.9,
+            "z": 4.3
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "z",
+            "amount": -1,
+            "period": 6
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.8,
+            "y": 0.18,
+            "z": 1.7
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.08,
+            "period": 2.4,
+            "offset": 0
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.8,
+            "y": 0.18,
+            "z": 1.1
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.08,
+            "period": 2.4,
+            "offset": 0.58
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.8,
+            "y": 0.18,
+            "z": 0.5
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.08,
+            "period": 2.4,
+            "offset": 0.16
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.8,
+            "y": 0.18,
+            "z": -0.1
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.08,
+            "period": 2.4,
+            "offset": 0.74
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.8,
+            "y": 0.18,
+            "z": -0.7
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.08,
+            "period": 2.4,
+            "offset": 0.32
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.8,
+            "y": 0.18,
+            "z": -1.3
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.08,
+            "period": 2.4,
+            "offset": 0.9
+          }
+        ]
+      },
+      {
+        "part": "inside-bag-blue",
+        "keys": [
+          {
+            "at": 0,
+            "x": -6,
+            "y": 5.9,
+            "z": 0.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 4,
+            "offset": 0
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 6,
+            "period": 3.2,
+            "offset": 0
+          }
+        ]
+      },
+      {
+        "part": "inside-bag-red",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3.6,
+            "y": 5.9,
+            "z": -0.5
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 4.8,
+            "offset": 0.17
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 6,
+            "period": 4,
+            "offset": 0.31
+          }
+        ]
+      },
+      {
+        "part": "inside-bag-blue",
+        "keys": [
+          {
+            "at": 0,
+            "x": -6.1,
+            "y": 5.9,
+            "z": -1.7
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 5.6,
+            "offset": 0.34
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 6,
+            "period": 3.2,
+            "offset": 0.62
+          }
+        ]
+      },
+      {
+        "part": "inside-bag-red",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3.5,
+            "y": 5.9,
+            "z": -2.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 4,
+            "offset": 0.51
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 6,
+            "period": 4,
+            "offset": 0.9299999999999999
+          }
+        ]
+      },
+      {
+        "part": "inside-bag-blue",
+        "keys": [
+          {
+            "at": 0,
+            "x": -5.95,
+            "y": 5.9,
+            "z": -3.5
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 4.8,
+            "offset": 0.68
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 6,
+            "period": 3.2,
+            "offset": 1.24
+          }
+        ]
+      },
+      {
+        "part": "inside-bag-red",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3.7,
+            "y": 5.9,
+            "z": -4.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 5.6,
+            "offset": 0.8500000000000001
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 6,
+            "period": 4,
+            "offset": 1.55
+          }
+        ]
+      },
+      {
+        "part": "inside-glove",
+        "keys": [
+          {
+            "at": 0,
+            "x": -7.12,
+            "y": 1.75,
+            "z": 1.2,
+            "yaw": 90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 22,
+            "period": 1.6,
+            "offset": 0
+          }
+        ]
+      },
+      {
+        "part": "inside-glove",
+        "keys": [
+          {
+            "at": 0,
+            "x": -7.12,
+            "y": 1.75,
+            "z": -0.6,
+            "yaw": 90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 22,
+            "period": 2,
+            "offset": 0.3
+          }
+        ]
+      },
+      {
+        "part": "inside-glove",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.48,
+            "y": 1.75,
+            "z": 0.3,
+            "yaw": -90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 22,
+            "period": 2.4000000000000004,
+            "offset": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 40000,
+    "after": ["helter-skelter"]
+  },
+  "light": {
+    "colour": "#ffd27a",
+    "radius": 12
+  },
+  "inRain": 1,
+  "interior": {
+    "from": [-7.2, 0, -8.7],
+    "to": [7.2, 6.1, 3.9],
+    "brightness": 1
+  }
+}

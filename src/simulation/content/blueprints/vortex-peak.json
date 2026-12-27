@@ -1,0 +1,331 @@
+{
+  "id": "vortex-peak",
+  "name": "Vortex Peak",
+  "description": "Bobsleighs spiral down round a frozen mountain, then twist upside down three times.",
+  "style": "steel",
+  "theme": {
+    "car": "vortex-peak-car",
+    "station": "vortex-peak-station",
+    "track": {
+      "rails": "#eaf6fb",
+      "body": "#2f8fb8",
+      "ties": "#d8edf5",
+      "supports": "#e8eef2",
+      "braces": "#b7cdd8",
+      "lights": "#c9f1ff",
+      "launch": "#4aa3ff"
+    },
+    "scenes": {
+      "peak": {
+        "kind": "model",
+        "model": "vortex-peak-mountain",
+        "width": 20,
+        "length": 20,
+        "height": 30,
+        "across": -15
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 3791800,
+  "runningCost": 1091,
+  "price": 1550,
+  "excitement": 9.2,
+  "intensity": 8.6,
+  "nausea": 6.7,
+  "colour": "#58b7d8",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 57,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -21
+    },
+    {
+      "kind": "track",
+      "length": 47,
+      "turn": -180,
+      "slope": -8,
+      "bank": -46,
+      "scene": "peak"
+    },
+    {
+      "kind": "track",
+      "length": 47,
+      "turn": -180,
+      "slope": -11,
+      "bank": -59
+    },
+    {
+      "kind": "track",
+      "length": 47,
+      "turn": -180,
+      "slope": -14,
+      "bank": -59
+    },
+    {
+      "kind": "track",
+      "length": 8.3,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18.8,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 74,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 33.9,
+      "turn": 90,
+      "slope": 14,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": 90,
+      "slope": -14,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 66,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 33.7,
+      "turn": -90,
+      "slope": 12,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 28.1,
+      "turn": -90,
+      "slope": -12,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 17.7,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 70,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 33,
+      "turn": -90,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 20.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 38,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 15.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 200000,
+    "after": ["silver-comet"]
+  }
+}

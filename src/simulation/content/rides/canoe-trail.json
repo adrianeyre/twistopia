@@ -1,0 +1,287 @@
+{
+  "id": "canoe-trail",
+  "name": "Canoe Trail",
+  "description": "Paddle a birch canoe through the pine woods, under a covered bridge and past the beavers.",
+  "engine": "water",
+  "model": "canoe-trail",
+  "size": {
+    "width": 12,
+    "depth": 8
+  },
+  "height": 9.5,
+  "capacity": 18,
+  "duration": 71,
+  "cost": 680000,
+  "runningCost": 290,
+  "price": 500,
+  "excitement": 3.8,
+  "intensity": 1.4,
+  "nausea": 0.7,
+  "entrance": {
+    "x": 2,
+    "z": 8
+  },
+  "exit": {
+    "x": 5,
+    "z": 8
+  },
+  "colour": "#a8683a",
+  "motion": {
+    "interval": 13,
+    "boarding": 7.4,
+    "boats": 6,
+    "halfWidth": 1.35,
+    "course": [
+      {
+        "x": -6,
+        "y": 0.5,
+        "z": 6.9,
+        "radius": 0,
+        "speed": 1.4
+      },
+      {
+        "x": 8.4,
+        "y": 0.5,
+        "z": 6.9,
+        "radius": 4,
+        "speed": 1.6
+      },
+      {
+        "x": 15.9,
+        "y": 0.5,
+        "z": 4.6,
+        "radius": 3.4,
+        "speed": 1.6
+      },
+      {
+        "x": 15.9,
+        "y": 0.5,
+        "z": -9.8,
+        "radius": 4,
+        "speed": 1.6
+      },
+      {
+        "x": 7.6,
+        "y": 0.5,
+        "z": -9.8,
+        "radius": 3.4,
+        "speed": 1.6
+      },
+      {
+        "x": 7.6,
+        "y": 0.5,
+        "z": 0.6,
+        "radius": 3.4,
+        "speed": 1.5
+      },
+      {
+        "x": -0.4,
+        "y": 0.5,
+        "z": 0.6,
+        "radius": 3.4,
+        "speed": 1.5
+      },
+      {
+        "x": -0.4,
+        "y": 0.5,
+        "z": -9.8,
+        "radius": 3.6,
+        "speed": 1.6
+      },
+      {
+        "x": -15.9,
+        "y": 0.5,
+        "z": -9.8,
+        "radius": 4,
+        "speed": 1.6
+      },
+      {
+        "x": -15.9,
+        "y": 0.5,
+        "z": 6.9,
+        "radius": 4,
+        "speed": 1.5
+      }
+    ],
+    "boat": {
+      "length": 4.3,
+      "width": 1,
+      "round": false,
+      "shapes": 3,
+      "bob": 0.025,
+      "rock": 1.8,
+      "seats": [
+        {
+          "x": 0,
+          "y": 0.32,
+          "z": -1,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "y": 0.32,
+          "z": -0.15,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "y": 0.32,
+          "z": 0.7,
+          "faces": 0
+        }
+      ]
+    },
+    "splashes": [],
+    "foam": 20,
+    "scenes": [
+      {
+        "part": "beaver",
+        "keys": [
+          {
+            "at": 0,
+            "x": -10.2,
+            "y": 0.5,
+            "z": -4.7,
+            "yaw": 200
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.05,
+            "period": 6
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 12,
+            "period": 13
+          }
+        ]
+      },
+      {
+        "part": "tail",
+        "keys": [
+          {
+            "at": 0,
+            "x": -8.35,
+            "y": 1.42,
+            "z": -3.2,
+            "yaw": 200,
+            "pitch": 0
+          },
+          {
+            "at": 3,
+            "x": -8.35,
+            "y": 1.42,
+            "z": -3.2,
+            "yaw": 200,
+            "pitch": 0
+          },
+          {
+            "at": 3.6,
+            "x": -8.35,
+            "y": 1.42,
+            "z": -3.2,
+            "yaw": 200,
+            "pitch": 38
+          },
+          {
+            "at": 4.2,
+            "x": -8.35,
+            "y": 1.42,
+            "z": -3.2,
+            "yaw": 200,
+            "pitch": 0
+          },
+          {
+            "at": 4.8,
+            "x": -8.35,
+            "y": 1.42,
+            "z": -3.2,
+            "yaw": 200,
+            "pitch": 38
+          },
+          {
+            "at": 5.4,
+            "x": -8.35,
+            "y": 1.42,
+            "z": -3.2,
+            "yaw": 200,
+            "pitch": 0
+          },
+          {
+            "at": 13,
+            "x": -8.35,
+            "y": 1.42,
+            "z": -3.2,
+            "yaw": 200,
+            "pitch": 0
+          }
+        ],
+        "loops": true
+      },
+      {
+        "part": "moose-head",
+        "keys": [
+          {
+            "at": 0,
+            "x": 11.7,
+            "y": 2.35,
+            "z": -2.4,
+            "yaw": 60
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 18,
+            "period": 13
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 6
+          }
+        ]
+      },
+      {
+        "part": "eagle",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3.6,
+            "y": 8,
+            "z": -4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 19.5
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.4,
+            "period": 7.8
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 60000,
+    "after": ["swan-boats"]
+  },
+  "light": {
+    "colour": "#ffcf8a",
+    "radius": 16
+  },
+  "inRain": 0.6
+}

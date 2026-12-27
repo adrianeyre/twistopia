@@ -1,0 +1,405 @@
+{
+  "id": "crypt-runner",
+  "name": "Crypt Runner",
+  "description": "Hold on as a runaway cart rattles through an ancient crypt, past lanterns, traps and stone guardians.",
+  "style": "indoor",
+  "theme": {
+    "car": "crypt-runner-car",
+    "station": "crypt-runner-station",
+    "track": {
+      "rails": "#8d7a5c",
+      "body": "#5f4630",
+      "ties": "#7d5b39",
+      "supports": "#8a6f4c",
+      "braces": "#6e573a",
+      "lights": "#ffc56b",
+      "launch": "#ff9a3c"
+    },
+    "scenes": {
+      "hall": {
+        "kind": "model",
+        "model": "crypt-runner-hall",
+        "width": 9,
+        "length": 12,
+        "height": 9,
+        "across": 0
+      },
+      "mine": {
+        "kind": "tunnel",
+        "lining": "timbers",
+        "colour": "#6b4a30",
+        "trim": "#ffbe5c"
+      }
+    },
+    "shed": {
+      "walls": "#b39a6e",
+      "trim": "#d9c490",
+      "roof": "#a48c62",
+      "outside": "temple",
+      "inside": "lanterns",
+      "lights": ["#ffbe5c", "#ff8a3a", "#4fe0c0"],
+      "brightness": 0.18,
+      "crown": "crypt-runner-crown"
+    }
+  },
+  "capacity": 20,
+  "cost": 1940600,
+  "runningCost": 879,
+  "price": 1200,
+  "excitement": 7,
+  "intensity": 4.8,
+  "nausea": 4.8,
+  "colour": "#c49a4e",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -5
+    },
+    {
+      "kind": "track",
+      "length": 8.8,
+      "turn": -63.9,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "track",
+      "length": 7.7,
+      "turn": -32.5,
+      "slope": 0,
+      "bank": -2
+    },
+    {
+      "kind": "lift",
+      "length": 4.1,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 15.7,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 3.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 9.6,
+      "turn": -69.5,
+      "slope": -8,
+      "bank": -15
+    },
+    {
+      "kind": "track",
+      "length": 9.2,
+      "turn": -67,
+      "slope": -7,
+      "bank": -13
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 4,
+      "bank": 24
+    },
+    {
+      "kind": "track",
+      "length": 5.4,
+      "turn": 26.5,
+      "slope": -28,
+      "bank": 35
+    },
+    {
+      "kind": "track",
+      "length": 9.2,
+      "turn": 66.6,
+      "slope": -3,
+      "bank": 36
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 35
+    },
+    {
+      "kind": "track",
+      "length": 6.8,
+      "turn": 32.7,
+      "slope": 42,
+      "bank": 37
+    },
+    {
+      "kind": "track",
+      "length": 5.9,
+      "turn": 21.7,
+      "slope": 5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": -36.6,
+      "slope": -3,
+      "bank": -37
+    },
+    {
+      "kind": "track",
+      "length": 8.8,
+      "turn": -63.8,
+      "slope": -4,
+      "bank": -28
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -15,
+      "bank": -32
+    },
+    {
+      "kind": "track",
+      "length": 6.9,
+      "turn": -49.9,
+      "slope": 0,
+      "bank": -40
+    },
+    {
+      "kind": "track",
+      "length": 8.3,
+      "turn": -59.9,
+      "slope": 0,
+      "bank": -36
+    },
+    {
+      "kind": "track",
+      "length": 3.7,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 5.6,
+      "turn": 0,
+      "slope": 8,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 8,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 4.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -20
+    },
+    {
+      "kind": "track",
+      "length": 11.9,
+      "turn": -62.8,
+      "slope": 0,
+      "bank": -24
+    },
+    {
+      "kind": "track",
+      "length": 5.1,
+      "turn": -28.8,
+      "slope": 0,
+      "bank": -20
+    },
+    {
+      "kind": "track",
+      "length": 12.7,
+      "turn": 0,
+      "slope": -23,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.3,
+      "turn": 0,
+      "slope": -23,
+      "bank": 0,
+      "scene": "mine"
+    },
+    {
+      "kind": "track",
+      "length": 7.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 43
+    },
+    {
+      "kind": "track",
+      "length": 13.3,
+      "turn": 96.3,
+      "slope": 3,
+      "bank": 50
+    },
+    {
+      "kind": "track",
+      "length": 11.3,
+      "turn": 79.2,
+      "slope": 3,
+      "bank": 47
+    },
+    {
+      "kind": "track",
+      "length": 10.6,
+      "turn": 58.8,
+      "slope": -13,
+      "bank": 41
+    },
+    {
+      "kind": "track",
+      "length": 9.6,
+      "turn": 38.4,
+      "slope": -9,
+      "bank": 33,
+      "scene": "mine"
+    },
+    {
+      "kind": "track",
+      "length": 4.8,
+      "turn": 0,
+      "slope": 15,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.3,
+      "turn": 0,
+      "slope": -12,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": -8,
+      "slope": 23,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 10.2,
+      "turn": -9.8,
+      "slope": 6,
+      "bank": -26
+    },
+    {
+      "kind": "track",
+      "length": 10.4,
+      "turn": -58.8,
+      "slope": -3,
+      "bank": -40
+    },
+    {
+      "kind": "track",
+      "length": 13.1,
+      "turn": -91.2,
+      "slope": -3,
+      "bank": -28
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": -5,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 7.7,
+      "turn": 0,
+      "slope": 3,
+      "bank": 35,
+      "scene": "hall"
+    },
+    {
+      "kind": "track",
+      "length": 9.1,
+      "turn": 60.7,
+      "slope": 0,
+      "bank": 41
+    },
+    {
+      "kind": "track",
+      "length": 4.4,
+      "turn": 28.7,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.2,
+      "turn": -110.4,
+      "slope": 0,
+      "bank": -41
+    },
+    {
+      "kind": "track",
+      "length": 7.1,
+      "turn": -51.8,
+      "slope": 0,
+      "bank": -34
+    },
+    {
+      "kind": "brakes",
+      "length": 8.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 120000,
+    "after": ["phantom-line"]
+  }
+}

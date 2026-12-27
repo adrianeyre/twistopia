@@ -1,0 +1,15 @@
+{
+  "id": "lily-pond",
+  "name": "Lily Pond",
+  "description": "A still pool with giant lily pads and pink flowers.",
+  "model": "lily-pond",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1,
+  "solid": 1.3,
+  "cost": 8000,
+  "colour": "#4f8d78",
+  "placing": "ground"
+}

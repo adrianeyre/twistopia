@@ -1,0 +1,197 @@
+{
+  "id": "swan-boats",
+  "name": "Swan Boats",
+  "description": "Glide round a heart-shaped lake in a big white swan, past lilies, a willow and a bandstand.",
+  "engine": "water",
+  "model": "swan-boats",
+  "size": {
+    "width": 10,
+    "depth": 9
+  },
+  "height": 8.5,
+  "capacity": 14,
+  "duration": 64,
+  "cost": 520000,
+  "runningCost": 220,
+  "price": 450,
+  "excitement": 2.9,
+  "intensity": 0.7,
+  "nausea": 0.5,
+  "entrance": {
+    "x": 3,
+    "z": 9
+  },
+  "exit": {
+    "x": 6,
+    "z": 9
+  },
+  "colour": "#f3efe6",
+  "motion": {
+    "interval": 10,
+    "boarding": 6,
+    "boats": 7,
+    "halfWidth": 1.45,
+    "course": [
+      {
+        "x": 0,
+        "y": 0.5,
+        "z": 7.9,
+        "radius": 0,
+        "speed": 1.2
+      },
+      {
+        "x": 12.2,
+        "y": 0.5,
+        "z": 7.9,
+        "radius": 4,
+        "speed": 1.3
+      },
+      {
+        "x": 12.2,
+        "y": 0.5,
+        "z": -10.4,
+        "radius": 4.4,
+        "speed": 1.3
+      },
+      {
+        "x": 4,
+        "y": 0.5,
+        "z": -10.4,
+        "radius": 2.9,
+        "speed": 1.3
+      },
+      {
+        "x": 0,
+        "y": 0.5,
+        "z": -2,
+        "radius": 2.4,
+        "speed": 1.2
+      },
+      {
+        "x": -4,
+        "y": 0.5,
+        "z": -10.4,
+        "radius": 2.9,
+        "speed": 1.3
+      },
+      {
+        "x": -12.2,
+        "y": 0.5,
+        "z": -10.4,
+        "radius": 4.4,
+        "speed": 1.3
+      },
+      {
+        "x": -12.2,
+        "y": 0.5,
+        "z": 7.9,
+        "radius": 4,
+        "speed": 1.2
+      }
+    ],
+    "boat": {
+      "length": 2.7,
+      "width": 1.5,
+      "round": false,
+      "shapes": 3,
+      "bob": 0.03,
+      "rock": 1.2,
+      "seats": [
+        {
+          "x": -0.31,
+          "y": 0.46,
+          "z": 0.12,
+          "faces": 0
+        },
+        {
+          "x": 0.31,
+          "y": 0.46,
+          "z": 0.12,
+          "faces": 0
+        }
+      ]
+    },
+    "splashes": [],
+    "foam": 10,
+    "scenes": [
+      {
+        "part": "cygnets",
+        "keys": [
+          {
+            "at": 0,
+            "x": 7.6,
+            "y": 0.5,
+            "z": -1.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 35
+          }
+        ]
+      },
+      {
+        "part": "dragonfly",
+        "keys": [
+          {
+            "at": 0,
+            "x": -7.2,
+            "y": 2.1,
+            "z": 3.2
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": -1,
+            "period": 14
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.3,
+            "period": 5
+          }
+        ]
+      },
+      {
+        "part": "dragonfly",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8.6,
+            "y": 1.9,
+            "z": 3.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 17.5
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.25,
+            "period": 3.5
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 45000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffe2b8",
+    "radius": 15
+  },
+  "inRain": 0.35
+}

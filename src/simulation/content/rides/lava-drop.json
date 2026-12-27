@@ -1,0 +1,189 @@
+{
+  "id": "lava-drop",
+  "name": "Lava Drop",
+  "description": "Rumble awake inside a volcano, burst out over the rim, then plunge back into the crater.",
+  "engine": "drop-tower",
+  "model": "lava-drop",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 25,
+  "capacity": 14,
+  "duration": 47.4,
+  "cost": 960000,
+  "runningCost": 510,
+  "price": 980,
+  "excitement": 6.7,
+  "intensity": 6.4,
+  "nausea": 4.5,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#8b3a24",
+  "motion": {
+    "base": 1.05,
+    "rings": [
+      {
+        "radius": 2.25,
+        "seats": 14,
+        "height": 0
+      }
+    ],
+    "moves": [
+      {
+        "kind": "pause",
+        "seconds": 1
+      },
+      {
+        "kind": "bounce",
+        "height": 0.5,
+        "times": 4,
+        "seconds": 0.9,
+        "keeps": 1
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.6
+      },
+      {
+        "kind": "rise",
+        "to": 4.6,
+        "seconds": 3.5,
+        "speedUp": 0.3,
+        "slowDown": 0.4,
+        "turns": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.2
+      },
+      {
+        "kind": "drop",
+        "to": 1.5,
+        "seconds": 1.4,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.7,
+        "times": 2,
+        "seconds": 1.1,
+        "keeps": 0.7
+      },
+      {
+        "kind": "rise",
+        "to": 13.4,
+        "seconds": 3,
+        "speedUp": 0.45,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 2.2
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 2.9,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 1,
+        "times": 3,
+        "seconds": 1.3,
+        "keeps": 0.7
+      },
+      {
+        "kind": "pause",
+        "seconds": 1
+      },
+      {
+        "kind": "rise",
+        "to": 6,
+        "seconds": 3,
+        "speedUp": 0.4,
+        "slowDown": 0.4,
+        "turns": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.6
+      },
+      {
+        "kind": "rise",
+        "to": 13.4,
+        "seconds": 5,
+        "speedUp": 0.3,
+        "slowDown": 0.3,
+        "turns": 1
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.8
+      },
+      {
+        "kind": "drop",
+        "to": 5.5,
+        "seconds": 2,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 9,
+        "seconds": 1.8,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 2.4,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.6,
+        "times": 3,
+        "seconds": 1,
+        "keeps": 0.65
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.8
+      }
+    ],
+    "carriage": {
+      "inner": 1.36,
+      "below": 0.5,
+      "above": 2.1
+    },
+    "tower": {
+      "radius": 1.27,
+      "top": 17
+    }
+  },
+  "research": {
+    "cost": 110000,
+    "after": ["beanstalk"]
+  },
+  "light": {
+    "colour": "#ff8a48",
+    "radius": 13
+  },
+  "inRain": 0.55
+}

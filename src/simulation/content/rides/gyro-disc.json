@@ -1,0 +1,94 @@
+{
+  "id": "gyro-disc",
+  "name": "Gyro Disc",
+  "description": "Sit round the rim of a giant gyroscope. It rises, leans over and spins like a dropped coin.",
+  "engine": "spinner",
+  "model": "gyro-disc",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 10.5,
+  "capacity": 20,
+  "duration": 60,
+  "cost": 860000,
+  "runningCost": 440,
+  "price": 950,
+  "excitement": 6.6,
+  "intensity": 6.7,
+  "nausea": 6.8,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#23b5c9",
+  "motion": {
+    "easeSeconds": 9,
+    "stages": [
+      {
+        "part": "mast",
+        "count": 1,
+        "radius": 0,
+        "height": 0.95,
+        "turns": 0,
+        "lift": 1.9
+      },
+      {
+        "part": "disc",
+        "count": 1,
+        "radius": 0,
+        "height": 0,
+        "turns": 15,
+        "tilt": {
+          "degrees": 20,
+          "turns": 5
+        }
+      },
+      {
+        "part": "pod",
+        "shapes": 2,
+        "count": 10,
+        "radius": 3.35,
+        "height": 0,
+        "turns": 0,
+        "space": {
+          "radius": 0.85,
+          "below": 0.2,
+          "above": 1.9
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.3,
+        "y": 0.5,
+        "z": -0.1,
+        "faces": 0
+      },
+      {
+        "x": 0.3,
+        "y": 0.5,
+        "z": -0.1,
+        "faces": 0
+      }
+    ],
+    "bounds": {
+      "inner": 2.2,
+      "outer": 4.4,
+      "floor": 0.6
+    }
+  },
+  "research": {
+    "cost": 100000,
+    "after": ["scrambler"]
+  },
+  "light": {
+    "colour": "#9ff0ff",
+    "radius": 12
+  },
+  "inRain": 0.45
+}

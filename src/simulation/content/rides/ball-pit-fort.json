@@ -1,0 +1,280 @@
+{
+  "id": "ball-pit-fort",
+  "name": "Ball Pit Fort",
+  "description": "Storm a fort made of giant toy blocks, then slide off the wall into thousands of soft balls.",
+  "engine": "route",
+  "model": "ball-pit-fort",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 9.5,
+  "capacity": 13,
+  "duration": 32,
+  "cost": 240000,
+  "runningCost": 110,
+  "price": 320,
+  "excitement": 3.2,
+  "intensity": 1.2,
+  "nausea": 0.4,
+  "entrance": {
+    "x": 0,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#e2453c",
+  "motion": {
+    "interval": 2.5,
+    "lanes": [-1.3, 1.3],
+    "start": [-6, 0, 7.5],
+    "sections": [
+      {
+        "kind": "line",
+        "to": [-6, 0, 5.3],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-6, 3, -4],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-6, 3, -5.9],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 3, -5.9],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk",
+        "laned": true
+      },
+      {
+        "kind": "line",
+        "to": [0, 3, -4.75],
+        "speed": 0.9,
+        "endSpeed": 0.7,
+        "stance": "walk",
+        "laned": true
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [0, 2.75, -4.2],
+          [0, 1.75, -2.6],
+          [0, 1.05, -1.2],
+          [0, 0.75, 0]
+        ],
+        "speed": 0.8,
+        "endSpeed": 4.2,
+        "stance": "slide",
+        "laned": true
+      },
+      {
+        "kind": "line",
+        "to": [0, 0.25, 0.9],
+        "speed": 1.6,
+        "endSpeed": 0.7,
+        "stance": "slide",
+        "laned": true
+      },
+      {
+        "kind": "line",
+        "to": [0, 0.25, 2.4],
+        "speed": 0.7,
+        "endSpeed": 0.8,
+        "stance": "walk",
+        "laned": true
+      },
+      {
+        "kind": "line",
+        "to": [3, 0.25, 4.6],
+        "speed": 0.8,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [3, 0, 5.9],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [3, 0, 7.5],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      }
+    ],
+    "actors": [
+      {
+        "part": "crane",
+        "keys": [
+          {
+            "at": 0,
+            "x": 5.9,
+            "y": 5.2,
+            "z": -5.9,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 5.9,
+            "y": 5.2,
+            "z": -5.9,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 55,
+            "period": 14
+          }
+        ],
+        "limbs": [
+          {
+            "part": "hook",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0,
+                "y": 0.6,
+                "z": 3.2
+              },
+              {
+                "at": 3,
+                "x": 0,
+                "y": -0.5,
+                "z": 3.2
+              },
+              {
+                "at": 6,
+                "x": 0,
+                "y": 0.6,
+                "z": 3.2
+              }
+            ],
+            "loops": true
+          }
+        ]
+      },
+      {
+        "part": "fountain",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0,
+            "y": 1.05,
+            "z": 1.3,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 0,
+            "y": 1.05,
+            "z": 1.3,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.32,
+            "period": 1.6
+          }
+        ]
+      },
+      {
+        "part": "fountain-two",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0,
+            "y": 1.05,
+            "z": 1.3,
+            "yaw": 40
+          },
+          {
+            "at": 1,
+            "x": 0,
+            "y": 1.05,
+            "z": 1.3,
+            "yaw": 40
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.32,
+            "period": 1.6,
+            "offset": 0.5
+          }
+        ]
+      },
+      {
+        "part": "jack",
+        "keys": [
+          {
+            "at": 0,
+            "x": 6.1,
+            "y": 2.4,
+            "z": -3.6,
+            "yaw": -40
+          },
+          {
+            "at": 1,
+            "x": 6.1,
+            "y": 2.4,
+            "z": -3.6,
+            "yaw": -40
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.42,
+            "period": 3.2
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 2.1
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 30000,
+    "after": ["helter-skelter"]
+  },
+  "light": {
+    "colour": "#ffe0a8",
+    "radius": 9
+  },
+  "inRain": 0.4,
+  "follow": 4
+}

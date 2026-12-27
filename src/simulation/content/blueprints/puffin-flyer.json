@@ -1,0 +1,212 @@
+{
+  "id": "puffin-flyer",
+  "name": "Puffin Flyer",
+  "description": "A flock of puffins swoops round the lighthouse and home again. Small hills, big views.",
+  "style": "junior",
+  "theme": {
+    "car": "puffin-flyer-car",
+    "station": "puffin-flyer-station",
+    "track": {
+      "rails": "#ef7d2b",
+      "body": "#22303c",
+      "ties": "#f6f1e4",
+      "supports": "#e9f1f5",
+      "braces": "#9cc4d6",
+      "lights": "#fff0c8",
+      "launch": "#ef7d2b"
+    },
+    "scenes": {
+      "lighthouse": {
+        "kind": "model",
+        "model": "puffin-flyer-lighthouse",
+        "width": 14,
+        "length": 14,
+        "height": 15,
+        "across": 12
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 627600,
+  "runningCost": 345,
+  "price": 550,
+  "excitement": 4.3,
+  "intensity": 2.6,
+  "nausea": 2.1,
+  "colour": "#ef7d2b",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "lift",
+      "length": 14,
+      "turn": -90,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "lift",
+      "length": 14,
+      "turn": -90,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 15,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 18.1,
+      "turn": 0,
+      "slope": 15,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 11
+    },
+    {
+      "kind": "track",
+      "length": 38,
+      "turn": 180,
+      "slope": -6,
+      "bank": 26,
+      "scene": "lighthouse"
+    },
+    {
+      "kind": "track",
+      "length": 38,
+      "turn": 180,
+      "slope": -5,
+      "bank": 26
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.5,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.8,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -31
+    },
+    {
+      "kind": "track",
+      "length": 16.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -31
+    },
+    {
+      "kind": "track",
+      "length": 4.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": -28
+    },
+    {
+      "kind": "track",
+      "length": 17.7,
+      "turn": -90,
+      "slope": 0,
+      "bank": -28
+    },
+    {
+      "kind": "track",
+      "length": 36.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 40000,
+    "after": ["caterpillar-capers"]
+  }
+}
