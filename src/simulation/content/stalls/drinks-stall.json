@@ -1,0 +1,40 @@
+{
+  "id": "drinks-stall",
+  "name": "Drinks Kiosk",
+  "description": "Cold drinks with a stripy straw.",
+  "model": "drinks-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.2,
+  "cost": 54000,
+  "runningCost": 55,
+  "colour": "#2f8fb3",
+  "serviceSeconds": 3,
+  "product": {
+    "kind": "drink",
+    "name": "Drink",
+    "cost": 60,
+    "price": 320,
+    "worth": 380,
+    "model": "drink",
+    "lasts": 60,
+    "bites": 6,
+    "satisfies": {
+      "hunger": 0,
+      "thirst": 65
+    },
+    "demand": {
+      "sunny": 1.3,
+      "cloudy": 1,
+      "rainy": 0.8
+    },
+    "stock": 50
+  },
+  "research": "start",
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "sky-hammer",
+  "name": "Sky Hammer",
+  "description": "Test your strength! A fairground mallet swings almost right over the top.",
+  "engine": "pendulum",
+  "model": "sky-hammer",
+  "size": {
+    "width": 8,
+    "depth": 5
+  },
+  "height": 24.4,
+  "capacity": 16,
+  "duration": 88,
+  "cost": 1640000,
+  "runningCost": 720,
+  "price": 1250,
+  "excitement": 8.3,
+  "intensity": 8.8,
+  "nausea": 8,
+  "entrance": {
+    "x": 2,
+    "z": 5
+  },
+  "exit": {
+    "x": 5,
+    "z": 5
+  },
+  "colour": "#c9302c",
+  "motion": {
+    "maxAngle": 158,
+    "period": 7.4,
+    "buildUpSeconds": 38,
+    "slowDownSeconds": 30,
+    "axleHeight": 12.8,
+    "cradle": {
+      "arm": 9.4,
+      "level": 0,
+      "rows": [
+        {
+          "y": 0,
+          "z": 1.02,
+          "seats": 4,
+          "width": 4,
+          "faces": -90
+        },
+        {
+          "y": 0,
+          "z": 0.36,
+          "seats": 4,
+          "width": 4,
+          "faces": -90
+        },
+        {
+          "y": 0,
+          "z": -0.36,
+          "seats": 4,
+          "width": 4,
+          "faces": -90
+        },
+        {
+          "y": 0,
+          "z": -1.02,
+          "seats": 4,
+          "width": 4,
+          "faces": -90
+        }
+      ],
+      "above": 1.4,
+      "below": 1.75
+    },
+    "hull": {
+      "halfLength": 2.95,
+      "halfWidth": 1.75,
+      "below": 11.5
+    },
+    "frame": {
+      "legZ": 3.2,
+      "footX": 5,
+      "platformTop": 2.9
+    }
+  },
+  "research": {
+    "cost": 240000,
+    "after": ["axe-swing"]
+  },
+  "light": {
+    "colour": "#ffd49a",
+    "radius": 14
+  },
+  "inRain": 0.35
+}

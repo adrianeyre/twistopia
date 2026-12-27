@@ -1,0 +1,137 @@
+{
+  "id": "the-bank-is-calling",
+  "name": "The Bank Is Calling",
+  "order": 5,
+  "difficulty": "hard",
+  "introduction": "The last owner borrowed a fortune, spent it on a Coaster, and left. The interest is due every month and the train is worn out. Pay back every penny, and still have a busy park at the end of it.",
+  "months": 18,
+  "budget": 400000,
+  "loan": 1000000,
+  "goals": [{ "kind": "loan" }, { "kind": "rides", "least": 6 }],
+  "available": [
+    "gallopers",
+    "helter-skelter",
+    "pirate-galleon",
+    "chair-o-planes",
+    "sea-horses",
+    "banana-boat",
+    "ice-cream-stall",
+    "burger-stall",
+    "drinks-stall",
+    "doughnut-stall",
+    "souvenir-stall",
+    "balloon-stall",
+    "toilets",
+    "bench",
+    "bin",
+    "first-aid",
+    "park-map"
+  ],
+  "park": {
+    "land": [],
+    "zones": [],
+    "litter": 2,
+    "staff": ["cleaner", "entertainer", "entertainer", "entertainer"],
+    "isOpen": true,
+    "entryPrice": 400,
+    "seed": 505,
+    "paths": [
+      {
+        "kind": "path",
+        "corners": [
+          [32, 63],
+          [32, 46],
+          [6, 46],
+          [54, 46]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [36, 12],
+          [45, 12],
+          [45, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [36, 15],
+          [36, 13],
+          [37, 13]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [11, 41],
+          [11, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [9, 41],
+          [10, 41],
+          [10, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [26, 41],
+          [26, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [25, 41],
+          [25, 42]
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "kind": "blueprint",
+        "definition": "timber-fang",
+        "x": 34,
+        "z": 16,
+        "wear": 70,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null
+      },
+      {
+        "kind": "ride",
+        "definition": "gallopers",
+        "x": 8,
+        "z": 36,
+        "wear": 40,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null
+      },
+      {
+        "kind": "ride",
+        "definition": "helter-skelter",
+        "x": 24,
+        "z": 37,
+        "wear": 50,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null
+      },
+      {
+        "kind": "stall",
+        "definition": "drinks-stall",
+        "x": 36,
+        "z": 47,
+        "rotation": 2,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      }
+    ]
+  }
+}

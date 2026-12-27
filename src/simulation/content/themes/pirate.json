@@ -1,0 +1,35 @@
+{
+  "id": "pirate",
+  "name": "Pirate",
+  "description": "Decking, rope and treasure from a ship that never sailed home.",
+  "colour": "#ff5a4d",
+  "paving": {
+    "path": {
+      "style": "planks",
+      "rows": 6,
+      "tones": ["#a77f55", "#b48b5f", "#99734b", "#ad8860", "#8f6b46"],
+      "gaps": "#3f2c1c"
+    },
+    "queue": {
+      "style": "flagstones",
+      "rows": 4,
+      "tones": ["#dcc493", "#e4cfa3", "#d2b885", "#cdb587"],
+      "gaps": "#a48a5e"
+    }
+  },
+  "kerb": "#5b3d24",
+  "rail": "#dcc48c",
+  "post": "#3a2617",
+  "fence": "ship-rail",
+  "lamp": "ship-lantern",
+  "scenery": [
+    "treasure-chest",
+    "ship-cannon",
+    "crows-nest",
+    "rum-barrels",
+    "ship-wheel",
+    "giant-anchor",
+    "beached-boat",
+    "skull-rock"
+  ]
+}

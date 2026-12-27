@@ -1,0 +1,192 @@
+{
+  "id": "airship-line",
+  "name": "Airship Line",
+  "description": "Sail over the rooftops in a silver airship, from a mooring mast to wherever you like and back.",
+  "engine": "transport",
+  "model": "airship-line",
+  "size": {
+    "width": 7,
+    "depth": 6
+  },
+  "height": 18,
+  "capacity": 20,
+  "duration": 50,
+  "cost": 1980000,
+  "runningCost": 680,
+  "price": 750,
+  "excitement": 5,
+  "intensity": 1.8,
+  "nausea": 1.2,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 5,
+    "z": 6
+  },
+  "colour": "#b98a3c",
+  "motion": {
+    "interval": 28,
+    "boarding": 13,
+    "loading": "stopped",
+    "trains": 3,
+    "speed": {
+      "open": 3.6,
+      "platform": 1,
+      "change": 0.6
+    },
+    "track": {
+      "kind": "air",
+      "station": 1.7,
+      "open": 11,
+      "slope": 0.4,
+      "halfWidth": 2.3,
+      "above": 5.8,
+      "below": 0.9,
+      "colour": "#b5402f"
+    },
+    "leaves": {
+      "x": 9,
+      "z": 2
+    },
+    "returns": {
+      "x": -3,
+      "z": 2
+    },
+    "course": [
+      {
+        "x": 11,
+        "z": -7
+      },
+      {
+        "x": 7,
+        "z": -14
+      },
+      {
+        "x": -1,
+        "z": -14
+      },
+      {
+        "x": -5,
+        "z": -7
+      }
+    ],
+    "limits": {
+      "corners": 10,
+      "length": 720,
+      "bend": 7.2,
+      "tightest": 6,
+      "cost": 4200
+    },
+    "train": [
+      {
+        "part": "airship",
+        "behind": 0,
+        "length": 10.4,
+        "wheelbase": 3
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.52,
+        "y": 0.55,
+        "z": -1.5,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.55,
+        "z": -1.5,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.52,
+        "y": 0.55,
+        "z": -0.65,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.55,
+        "z": -0.65,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.52,
+        "y": 0.55,
+        "z": 0.2,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.55,
+        "z": 0.2,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.52,
+        "y": 0.55,
+        "z": 1.05,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.55,
+        "z": 1.05,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.52,
+        "y": 0.55,
+        "z": 1.9,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.55,
+        "z": 1.9,
+        "faces": 0,
+        "car": 0
+      }
+    ],
+    "wheels": [
+      {
+        "part": "propeller",
+        "car": 0,
+        "x": -1.45,
+        "y": 1.35,
+        "z": 2.1,
+        "radius": 0.5,
+        "axis": "z"
+      },
+      {
+        "part": "propeller",
+        "car": 0,
+        "x": 1.45,
+        "y": 1.35,
+        "z": 2.1,
+        "radius": 0.5,
+        "axis": "z"
+      }
+    ]
+  },
+  "research": {
+    "cost": 230000,
+    "after": ["cable-cars", "sky-pedals"]
+  },
+  "light": {
+    "colour": "#ffe2b0",
+    "radius": 13
+  },
+  "inRain": 0.8
+}

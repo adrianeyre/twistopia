@@ -1,0 +1,45 @@
+{
+  "id": "candyfloss-stall",
+  "name": "Candyfloss Cart",
+  "description": "Spun sugar that fills nobody up, but cheers everybody up.",
+  "model": "candyfloss-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.6,
+  "cost": 52000,
+  "runningCost": 50,
+  "colour": "#f0a3cf",
+  "serviceSeconds": 5,
+  "product": {
+    "kind": "food",
+    "name": "Candyfloss",
+    "cost": 30,
+    "price": 360,
+    "worth": 420,
+    "model": "candyfloss",
+    "lasts": 50,
+    "bites": 8,
+    "satisfies": {
+      "hunger": 15,
+      "thirst": -10,
+      "nausea": -4
+    },
+    "delight": 8,
+    "demand": {
+      "sunny": 1.3,
+      "cloudy": 1.1,
+      "rainy": 0.4
+    },
+    "stock": 40
+  },
+  "research": {
+    "cost": 14000,
+    "after": ["ice-cream-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "id": "dragon-drift",
+  "name": "Dragon Drift",
+  "description": "Ride below an eastern dragon as it winds from side to side through a sky of paper lanterns.",
+  "style": "flying",
+  "theme": {
+    "car": "dragon-drift-car",
+    "station": "dragon-drift-station",
+    "track": {
+      "rails": "#f1c14b",
+      "body": "#b3202a",
+      "ties": "#1f7a5c",
+      "supports": "#2c6b58",
+      "braces": "#c7962f",
+      "lights": "#ff9a4a",
+      "launch": "#ff5a3a"
+    },
+    "scenes": {
+      "lanterns": {
+        "kind": "model",
+        "model": "dragon-drift-lanterns",
+        "width": 13,
+        "length": 24,
+        "height": 12,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 4172300,
+  "runningCost": 1295,
+  "price": 1600,
+  "excitement": 9.1,
+  "intensity": 7.8,
+  "nausea": 7.4,
+  "colour": "#b3202a",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 34,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 30.7,
+      "turn": 0,
+      "slope": 34,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 34.6,
+      "turn": -180,
+      "slope": 0,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 4.1,
+      "turn": 0,
+      "slope": -26.186894208821354,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 39,
+      "turn": 0,
+      "slope": -26.186894208821354,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 58
+    },
+    {
+      "kind": "track",
+      "length": 16.3,
+      "turn": 52,
+      "slope": 7,
+      "bank": 58
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 7,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 30.9,
+      "turn": -104,
+      "slope": -5,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": -5,
+      "bank": 56
+    },
+    {
+      "kind": "track",
+      "length": 30.9,
+      "turn": 104,
+      "slope": 6,
+      "bank": 56
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 6,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 16.3,
+      "turn": -52,
+      "slope": 4,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 4,
+      "bank": 53
+    },
+    {
+      "kind": "track",
+      "length": 47.1,
+      "turn": 180,
+      "slope": -6,
+      "bank": 53
+    },
+    {
+      "kind": "track",
+      "length": 3.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 70,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "lanterns"
+    },
+    {
+      "kind": "track",
+      "length": 48.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 23.6,
+      "turn": -90,
+      "slope": 12,
+      "bank": -42
+    },
+    {
+      "kind": "track",
+      "length": 23.6,
+      "turn": -90,
+      "slope": -10,
+      "bank": -42
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 27,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 13.6,
+      "turn": -46,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 53
+    },
+    {
+      "kind": "track",
+      "length": 27.3,
+      "turn": 92,
+      "slope": 0,
+      "bank": 53
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 0,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 13.6,
+      "turn": -46,
+      "slope": 0,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 4.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 23.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 56,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 23.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -53
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -2.7461747720524476,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.4,
+      "turn": 0,
+      "slope": -2.7461747720524476,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 26,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 240000,
+    "after": ["zephyr"]
+  }
+}

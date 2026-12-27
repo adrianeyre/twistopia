@@ -1,0 +1,352 @@
+{
+  "id": "spin-cycle",
+  "name": "Spin Cycle",
+  "description": "Climb into the drum for a cool wash, a hot rinse and a very fast spin. Socks may go missing.",
+  "style": "spinning",
+  "theme": {
+    "car": "spin-cycle-car",
+    "station": "spin-cycle-station",
+    "track": {
+      "rails": "#f6fafc",
+      "body": "#2f9fd8",
+      "ties": "#cdeaf6",
+      "supports": "#eef2f5",
+      "braces": "#ff8fb8",
+      "lights": "#e2f6ff",
+      "launch": "#ff8fb8"
+    },
+    "scenes": {
+      "washer": {
+        "kind": "model",
+        "model": "spin-cycle-washer",
+        "width": 11,
+        "length": 12,
+        "height": 14,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 1529300,
+  "runningCost": 676,
+  "price": 1250,
+  "excitement": 7.2,
+  "intensity": 6,
+  "nausea": 5.9,
+  "colour": "#2f9fd8",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 13,
+      "turn": -90,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 27,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 30.6,
+      "turn": 0,
+      "slope": 27,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 26.6,
+      "turn": 0,
+      "slope": -30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "washer"
+    },
+    {
+      "kind": "track",
+      "length": 5.5,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 37.7,
+      "turn": -180,
+      "slope": -5,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 37.7,
+      "turn": -180,
+      "slope": -5,
+      "bank": -51
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.3,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 29.3,
+      "turn": 90,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 27,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 25,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 31.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 31.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 18.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 27.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.5,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.9,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.3,
+      "turn": 0,
+      "slope": 9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 180000,
+    "after": ["dizzy-mouse"]
+  }
+}

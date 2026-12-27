@@ -1,0 +1,19 @@
+{
+  "id": "ship-lantern",
+  "name": "Ship's Lantern",
+  "description": "A brass lantern that hangs from a curved timber.",
+  "model": "ship-lantern",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.8,
+  "solid": 0.3,
+  "cost": 5000,
+  "colour": "#c9973a",
+  "placing": "ground",
+  "light": {
+    "colour": "#ffc873",
+    "radius": 9
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "umbrella-stall",
+  "name": "Umbrella Stand",
+  "description": "Umbrella hats that keep the rain off for the rest of the day.",
+  "model": "umbrella-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4,
+  "cost": 60000,
+  "runningCost": 50,
+  "colour": "#2f7fd0",
+  "serviceSeconds": 5,
+  "product": {
+    "kind": "keepsake",
+    "name": "Umbrella hat",
+    "cost": 220,
+    "price": 750,
+    "worth": 880,
+    "model": "umbrella-hat",
+    "place": "head",
+    "appeal": 0.4,
+    "keepsDry": true,
+    "demand": {
+      "sunny": 0.4,
+      "cloudy": 0.8,
+      "rainy": 2.2
+    },
+    "stock": 40
+  },
+  "research": {
+    "cost": 13000,
+    "after": ["hat-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

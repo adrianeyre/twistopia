@@ -1,0 +1,38 @@
+{
+  "id": "help-desk",
+  "name": "Help Desk",
+  "description": "Somebody kind listens to complaints, puts things right and explains the park.",
+  "model": "help-desk",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4,
+  "cost": 110000,
+  "runningCost": 120,
+  "colour": "#2f73c4",
+  "serves": "help",
+  "capacity": 2,
+  "seconds": 9,
+  "places": [
+    {
+      "x": -0.5,
+      "y": 0,
+      "z": 1.4
+    },
+    {
+      "x": 0.5,
+      "y": 0,
+      "z": 1.4
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 20000,
+    "after": ["park-map"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 5
+  }
+}

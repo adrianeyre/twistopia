@@ -1,0 +1,15 @@
+{
+  "id": "sword-in-stone",
+  "name": "Sword in the Stone",
+  "description": "Everybody is welcome to give it a pull. Nobody has moved it yet.",
+  "model": "sword-in-stone",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.1,
+  "solid": 1,
+  "cost": 7500,
+  "colour": "#aaa598",
+  "placing": "ground"
+}

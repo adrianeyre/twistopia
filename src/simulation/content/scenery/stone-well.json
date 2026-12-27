@@ -1,0 +1,15 @@
+{
+  "id": "stone-well",
+  "name": "Stone Well",
+  "description": "A deep well with a tiled roof, and a bucket on a rope.",
+  "model": "stone-well",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.9,
+  "solid": 1,
+  "cost": 8000,
+  "colour": "#a8492f",
+  "placing": "ground"
+}

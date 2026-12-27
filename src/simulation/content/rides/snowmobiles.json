@@ -1,0 +1,70 @@
+{
+  "id": "snowmobiles",
+  "name": "Snowmobiles",
+  "description": "Hold on tight and roar through the drifts, under an ice arch and past a giant snowman.",
+  "engine": "driving",
+  "model": "snowmobiles",
+  "size": { "width": 11, "depth": 8 },
+  "height": 8,
+  "capacity": 12,
+  "duration": 84,
+  "cost": 890000,
+  "runningCost": 400,
+  "price": 880,
+  "excitement": 6,
+  "intensity": 4.6,
+  "nausea": 2.1,
+  "entrance": { "x": 3, "z": 8 },
+  "exit": { "x": 7, "z": 8 },
+  "colour": "#dfeaf6",
+  "motion": {
+    "floor": 0.14,
+    "topSpeed": 6.2,
+    "acceleration": 2.4,
+    "turnRate": 115,
+    "empties": "wait",
+    "car": {
+      "length": 2.6,
+      "width": 1.16,
+      "shapes": 3,
+      "astride": true,
+      "seats": [
+        { "x": 0, "y": 0.76, "z": 0.14 },
+        { "x": 0, "y": 0.82, "z": 0.72 }
+      ],
+      "wheels": [],
+      "steering": { "part": "handlebars", "x": 0, "y": 1.02, "z": -0.31, "tilt": 25 }
+    },
+    "ground": {
+      "kind": "course",
+      "corners": [
+        { "x": -13, "z": 6.2, "radius": 3.6 },
+        { "x": 13, "z": 6.2, "radius": 3.6 },
+        { "x": 13, "z": -3, "radius": 3.6 },
+        { "x": 5.6, "z": -8.6, "radius": 2.6 },
+        { "x": 0.4, "z": -1.4, "radius": 3 },
+        { "x": -5, "z": -8.6, "radius": 2.6 },
+        { "x": -13, "z": -8, "radius": 3.2 }
+      ],
+      "humps": [
+        { "at": 9.5, "length": 5, "height": 0.4 },
+        { "at": 31, "length": 4.4, "height": 0.42 },
+        { "at": 49, "length": 6, "height": 0.45 }
+      ],
+      "width": 4,
+      "guide": 0.8,
+      "grid": { "cars": 6, "first": 0.6, "apart": 3.3, "right": 0.95 },
+      "home": 28
+    },
+    "actors": [
+      {
+        "part": "arm",
+        "keys": [{ "at": 0, "x": -5.75, "y": 2.95, "z": -0.4, "yaw": 0 }],
+        "moves": [{ "kind": "rock", "axis": "z", "amount": 16, "period": 3 }]
+      }
+    ]
+  },
+  "research": { "cost": 100000, "after": ["dodgems"] },
+  "light": { "colour": "#d6e6ff", "radius": 15 },
+  "inRain": 0.3
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bamboo-fence",
+  "name": "Bamboo Fence",
+  "description": "Bamboo poles of different heights, tied with cord.",
+  "model": "bamboo-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.3,
+  "cost": 1100,
+  "colour": "#b99a4b",
+  "placing": "edge"
+}

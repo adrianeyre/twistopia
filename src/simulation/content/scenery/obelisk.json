@@ -1,0 +1,15 @@
+{
+  "id": "obelisk",
+  "name": "Obelisk",
+  "description": "A needle of pink stone, carved with pictures and tipped with gold.",
+  "model": "obelisk",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 7.4,
+  "solid": 0.9,
+  "cost": 12000,
+  "colour": "#c98f72",
+  "placing": "ground"
+}

@@ -1,0 +1,285 @@
+{
+  "id": "sky-jump",
+  "name": "Sky Jump",
+  "description": "Lace up a giant pair of winged boots, and bounce higher and higher until you leap past the rainbow.",
+  "engine": "drop-tower",
+  "model": "sky-jump",
+  "size": {
+    "width": 4,
+    "depth": 5
+  },
+  "height": 20,
+  "capacity": 12,
+  "duration": 39.74,
+  "cost": 520000,
+  "runningCost": 280,
+  "price": 720,
+  "excitement": 5.3,
+  "intensity": 4.7,
+  "nausea": 3.8,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 2,
+    "z": 5
+  },
+  "colour": "#4fa3dc",
+  "motion": {
+    "base": 1.62,
+    "benches": [
+      {
+        "z": 1.1,
+        "height": 1,
+        "seats": 4,
+        "width": 2.96
+      },
+      {
+        "z": 2.1,
+        "height": 0.55,
+        "seats": 4,
+        "width": 2.96
+      },
+      {
+        "z": 3.1,
+        "height": 0.1,
+        "seats": 4,
+        "width": 2.96
+      }
+    ],
+    "moves": [
+      {
+        "kind": "pause",
+        "seconds": 0.8
+      },
+      {
+        "kind": "rise",
+        "to": 0.8,
+        "seconds": 0.54,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 0.54,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 1.8,
+        "seconds": 0.8,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 0.8,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 3.2,
+        "seconds": 1.07,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.07,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 5,
+        "seconds": 1.34,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.34,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 7.2,
+        "seconds": 1.61,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.61,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 10.4,
+        "seconds": 1.93,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.93,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 10.4,
+        "seconds": 1.93,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.8
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.93,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 5,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.6
+      },
+      {
+        "kind": "rise",
+        "to": 10.4,
+        "seconds": 1.7,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1
+      },
+      {
+        "kind": "drop",
+        "to": 6,
+        "seconds": 1.5,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 1.2,
+        "times": 2,
+        "seconds": 1.4,
+        "keeps": 0.7
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 6,
+        "seconds": 1.47,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.47,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 3.4,
+        "seconds": 1.11,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.11,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 1.6,
+        "seconds": 0.76,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 0.76,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 0.6,
+        "seconds": 0.46,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 0.46,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.8
+      }
+    ],
+    "carriage": {
+      "inner": 0.55,
+      "below": 0.97,
+      "above": 2.1
+    },
+    "tower": {
+      "radius": 0.49,
+      "top": 14.8
+    }
+  },
+  "research": {
+    "cost": 62000,
+    "after": ["frog-hopper"]
+  },
+  "light": {
+    "colour": "#bfe6ff",
+    "radius": 11
+  },
+  "inRain": 0.6
+}

@@ -1,0 +1,18 @@
+{
+  "id": "coral-arch",
+  "name": "Coral Arch",
+  "description": "A living arch of coral, where clownfish play and a giant clam keeps its pearl.",
+  "model": "coral-arch",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 5.4,
+  "cost": 30000,
+  "colour": "#ff7a6b",
+  "placing": "ground",
+  "light": {
+    "colour": "#7ff0e0",
+    "radius": 7
+  }
+}

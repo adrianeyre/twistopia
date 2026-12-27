@@ -1,0 +1,45 @@
+{
+  "id": "doughnut-stall",
+  "name": "Doughnut Dome",
+  "description": "Warm ring doughnuts, iced and covered in sprinkles.",
+  "model": "doughnut-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.9,
+  "cost": 66000,
+  "runningCost": 65,
+  "colour": "#e884a8",
+  "serviceSeconds": 4,
+  "product": {
+    "kind": "food",
+    "name": "Doughnut",
+    "cost": 70,
+    "price": 380,
+    "worth": 440,
+    "model": "doughnut",
+    "lasts": 30,
+    "bites": 5,
+    "satisfies": {
+      "hunger": 32,
+      "thirst": -6,
+      "tiredness": 6
+    },
+    "delight": 2,
+    "demand": {
+      "sunny": 0.9,
+      "cloudy": 1.1,
+      "rainy": 1.1
+    },
+    "stock": 50
+  },
+  "research": {
+    "cost": 16000,
+    "after": ["ice-cream-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

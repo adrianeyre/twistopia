@@ -1,0 +1,15 @@
+{
+  "id": "banner-pole",
+  "name": "Banner Pole",
+  "description": "A long banner in red and blue, with a golden tower on it.",
+  "model": "banner-pole",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 5.6,
+  "solid": 0.5,
+  "cost": 6500,
+  "colour": "#b3242a",
+  "placing": "ground"
+}

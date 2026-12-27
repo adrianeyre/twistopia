@@ -1,0 +1,35 @@
+{
+  "id": "neon-city",
+  "name": "Neon City",
+  "description": "Dark streets, bright signs and a hum in the air, long after midnight.",
+  "colour": "#ff3fa4",
+  "paving": {
+    "path": {
+      "style": "plates",
+      "rows": 3,
+      "tones": ["#23263a", "#2a2e45", "#1d2032", "#303450"],
+      "gaps": "#ff3fa4"
+    },
+    "queue": {
+      "style": "tiles",
+      "rows": 8,
+      "tones": ["#191b2a", "#19c3e6", "#191b2a", "#7a35d8"],
+      "gaps": "#0d0e18"
+    }
+  },
+  "kerb": "#12131f",
+  "rail": "#ff4fb0",
+  "post": "#29d8ff",
+  "fence": "laser-fence",
+  "lamp": "neon-lamp",
+  "scenery": [
+    "neon-tower",
+    "queue-screen",
+    "satellite-dish",
+    "planet-globe",
+    "topiary",
+    "lantern-bollard",
+    "firework-battery",
+    "flower-planter"
+  ]
+}

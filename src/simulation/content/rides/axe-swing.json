@@ -1,0 +1,77 @@
+{
+  "id": "axe-swing",
+  "name": "Axe Swing",
+  "description": "Ride a giant's axe as it chops the air above a split log. Mind the splinters!",
+  "engine": "pendulum",
+  "model": "axe-swing",
+  "size": {
+    "width": 7,
+    "depth": 4
+  },
+  "height": 14.5,
+  "capacity": 14,
+  "duration": 74,
+  "cost": 1120000,
+  "runningCost": 520,
+  "price": 1050,
+  "excitement": 7.2,
+  "intensity": 7.7,
+  "nausea": 6.3,
+  "entrance": {
+    "x": 2,
+    "z": 4
+  },
+  "exit": {
+    "x": 4,
+    "z": 4
+  },
+  "colour": "#a8331f",
+  "motion": {
+    "maxAngle": 98,
+    "period": 5.8,
+    "buildUpSeconds": 26,
+    "slowDownSeconds": 24,
+    "axleHeight": 10.4,
+    "cradle": {
+      "arm": 7.4,
+      "level": 0,
+      "rows": [
+        {
+          "y": 0,
+          "z": 0.55,
+          "seats": 7,
+          "width": 4.48,
+          "faces": 180
+        },
+        {
+          "y": 0,
+          "z": -0.55,
+          "seats": 7,
+          "width": 4.48,
+          "faces": 0
+        }
+      ],
+      "above": 1.8,
+      "below": 1.9
+    },
+    "hull": {
+      "halfLength": 3.2,
+      "halfWidth": 1.5,
+      "below": 9.9
+    },
+    "frame": {
+      "legZ": 2.7,
+      "footX": 4.4,
+      "platformTop": 2.5
+    }
+  },
+  "research": {
+    "cost": 135000,
+    "after": ["viking-longboat"]
+  },
+  "light": {
+    "colour": "#ffc890",
+    "radius": 11
+  },
+  "inRain": 0.45
+}

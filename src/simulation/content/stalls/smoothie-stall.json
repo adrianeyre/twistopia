@@ -1,0 +1,44 @@
+{
+  "id": "smoothie-stall",
+  "name": "Smoothie Pineapple",
+  "description": "Thick fruit smoothies from inside a pineapple. They are food and drink in one.",
+  "model": "smoothie-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.8,
+  "cost": 74000,
+  "runningCost": 70,
+  "colour": "#f0b52e",
+  "serviceSeconds": 5,
+  "product": {
+    "kind": "drink",
+    "name": "Smoothie",
+    "cost": 110,
+    "price": 460,
+    "worth": 540,
+    "model": "smoothie",
+    "lasts": 50,
+    "bites": 7,
+    "satisfies": {
+      "hunger": 26,
+      "thirst": 42
+    },
+    "delight": 1,
+    "demand": {
+      "sunny": 1.5,
+      "cloudy": 1,
+      "rainy": 0.6
+    },
+    "stock": 40
+  },
+  "research": {
+    "cost": 14000,
+    "after": ["slush-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

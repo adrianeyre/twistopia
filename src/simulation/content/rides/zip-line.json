@@ -1,0 +1,355 @@
+{
+  "id": "zip-line",
+  "name": "Zip Line",
+  "description": "Hang on to a parrot and fly over the treetops to the far lookout, then race all the way back.",
+  "engine": "route",
+  "model": "zip-line",
+  "size": {
+    "width": 4,
+    "depth": 12
+  },
+  "height": 15.5,
+  "capacity": 14,
+  "duration": 54,
+  "cost": 620000,
+  "runningCost": 260,
+  "price": 760,
+  "excitement": 6.2,
+  "intensity": 4.4,
+  "nausea": 1.6,
+  "entrance": {
+    "x": 0,
+    "z": 12
+  },
+  "exit": {
+    "x": 3,
+    "z": 12
+  },
+  "colour": "#2f9c6a",
+  "motion": {
+    "interval": 4,
+    "mat": "mat",
+    "start": [-4.5, 0, 18],
+    "sections": [
+      {
+        "kind": "line",
+        "to": [-4.5, 0, 16.2],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-4.5, 3.2, 10.6],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-4.5, 3.2, 9.4],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-3.5, 3.2, 9.4],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-1.1, 4.6, 9.4],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 4.6, 9.4],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 4.6, 10.4],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 7.6, 15.2],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 7.6, 16.2],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-2.6, 7.6, 16.2],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-2.6, 7.6, 15.2],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-2.6, 8.15, 14.3],
+        "speed": 0.7,
+        "endSpeed": 0.9,
+        "stance": "walk"
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [-2.6, 7.6, 10],
+          [-2.6, 6.6, 2],
+          [-2.6, 6.1, -7],
+          [-2.6, 6.25, -11.6]
+        ],
+        "speed": 1.4,
+        "endSpeed": 7.6,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [-2.6, 6.1, -13.8],
+        "speed": 5,
+        "endSpeed": 0.8,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [-2.6, 5.6, -14.6],
+        "speed": 0.9,
+        "endSpeed": 0.9,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-2.6, 5.6, -15.8],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-1.4, 5.6, -15.8],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [1.6, 7.2, -15.8],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [2.7, 7.2, -15.8],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [2.7, 7.2, -14.8],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [2.7, 7.75, -13.9],
+        "speed": 0.7,
+        "endSpeed": 0.9,
+        "stance": "walk"
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [2.7, 7, -9],
+          [2.7, 5, 0],
+          [2.7, 2.9, 8],
+          [2.7, 2.1, 11.6]
+        ],
+        "speed": 1.4,
+        "endSpeed": 8.4,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [2.7, 1.75, 14.2],
+        "speed": 6.6,
+        "endSpeed": 0.9,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [2.7, 1.2, 15],
+        "speed": 0.9,
+        "endSpeed": 0.9,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [4.5, 1.2, 15.4],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [4.5, 0, 17.2],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [4.5, 0, 18],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      }
+    ],
+    "actors": [
+      {
+        "part": "toucan",
+        "keys": [
+          {
+            "at": 0,
+            "x": -1.4,
+            "y": 12.75,
+            "z": 15.8,
+            "yaw": 150
+          },
+          {
+            "at": 1,
+            "x": -1.4,
+            "y": 12.75,
+            "z": 15.8,
+            "yaw": 150
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 12,
+            "period": 8
+          }
+        ],
+        "limbs": [
+          {
+            "part": "beak",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0,
+                "y": 0.95,
+                "z": 0.75
+              },
+              {
+                "at": 3,
+                "x": 0,
+                "y": 0.95,
+                "z": 0.75
+              },
+              {
+                "at": 3.3,
+                "x": 0,
+                "y": 0.95,
+                "z": 0.75,
+                "pitch": 16
+              },
+              {
+                "at": 3.6,
+                "x": 0,
+                "y": 0.95,
+                "z": 0.75
+              },
+              {
+                "at": 3.9,
+                "x": 0,
+                "y": 0.95,
+                "z": 0.75,
+                "pitch": 16
+              },
+              {
+                "at": 4.3,
+                "x": 0,
+                "y": 0.95,
+                "z": 0.75
+              },
+              {
+                "at": 8,
+                "x": 0,
+                "y": 0.95,
+                "z": 0.75
+              }
+            ],
+            "loops": true
+          }
+        ]
+      },
+      {
+        "part": "vane",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.7,
+            "y": 12.1,
+            "z": -15.4,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 2.7,
+            "y": 12.1,
+            "z": -15.4,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 40,
+            "period": 13
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 80000,
+    "after": ["net-climb"]
+  },
+  "light": {
+    "colour": "#ffe2a0",
+    "radius": 15
+  },
+  "inRain": 0.25,
+  "follow": 6
+}

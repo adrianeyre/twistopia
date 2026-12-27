@@ -1,0 +1,240 @@
+{
+  "id": "tidal-twist",
+  "name": "Tidal Twist",
+  "description": "Swirl from side to side in a scallop shell, down to the rock pool where a very big crab lives.",
+  "style": "water",
+  "theme": {
+    "car": "tidal-twist-car",
+    "station": "tidal-twist-station",
+    "track": {
+      "rails": "#ff8a70",
+      "body": "#f6dcb8",
+      "ties": "#2a9d96",
+      "supports": "#e8d3ac",
+      "braces": "#d49a78",
+      "lights": "#fff0c0",
+      "launch": "#7fd6cc"
+    },
+    "scenes": {
+      "crab": {
+        "kind": "model",
+        "model": "tidal-twist-crab",
+        "width": 20,
+        "length": 14,
+        "height": 10,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 1832300,
+  "runningCost": 872,
+  "price": 1100,
+  "excitement": 5.7,
+  "intensity": 4.2,
+  "nausea": 4,
+  "colour": "#ff8a70",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": -90,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 28.4,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": -3,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": 180,
+      "slope": -3,
+      "bank": 15
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": -180,
+      "slope": -3,
+      "bank": -25
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.9,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 39.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 39.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -42
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -42
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 90,
+      "slope": 2,
+      "bank": 40
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": -180,
+      "slope": -2,
+      "bank": -35
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 90,
+      "slope": 0,
+      "bank": 34
+    },
+    {
+      "kind": "track",
+      "length": 46.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -26
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -26
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.7,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "crab"
+    },
+    {
+      "kind": "track",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 140000,
+    "after": ["pelican-plunge"]
+  }
+}

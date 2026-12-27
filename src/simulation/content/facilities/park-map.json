@@ -1,0 +1,43 @@
+{
+  "id": "park-map",
+  "name": "Park Map",
+  "description": "Shows Visitors the Rides that are too far away to see.",
+  "model": "park-map",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.4,
+  "cost": 20000,
+  "runningCost": 0,
+  "colour": "#b5483a",
+  "serves": "map",
+  "capacity": 3,
+  "seconds": 6,
+  "places": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1.35
+    },
+    {
+      "x": -0.7,
+      "y": 0,
+      "z": 1.35
+    },
+    {
+      "x": 0.7,
+      "y": 0,
+      "z": 1.35
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 20000,
+    "after": ["toilets"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 4
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "id": "black-comet",
+  "name": "Black Comet",
+  "description": "Chase a comet through deep space in the dark, past glowing planets, and roll through its tail.",
+  "style": "indoor",
+  "theme": {
+    "car": "black-comet-car",
+    "station": "black-comet-station",
+    "track": {
+      "rails": "#7fd0ff",
+      "body": "#2a2350",
+      "ties": "#5b4d9c",
+      "supports": "#352c66",
+      "braces": "#241d49",
+      "lights": "#cfe9ff",
+      "launch": "#4aa3ff"
+    },
+    "scenes": {
+      "tail": {
+        "kind": "tunnel",
+        "lining": "rings",
+        "colour": "#ff9a3c",
+        "trim": "#8fd4ff"
+      },
+      "core": {
+        "kind": "model",
+        "model": "black-comet-core",
+        "width": 9,
+        "length": 6,
+        "height": 11.5,
+        "across": 0
+      },
+      "planet": {
+        "kind": "model",
+        "model": "black-comet-planet",
+        "width": 8,
+        "length": 8,
+        "height": 9,
+        "across": -5.6
+      }
+    },
+    "shed": {
+      "walls": "#27315f",
+      "trim": "#aebbd6",
+      "roof": "#141a3a",
+      "outside": "observatory",
+      "inside": "stars",
+      "lights": ["#e8f1ff", "#7fb8ff", "#ffb35c", "#c58bff"],
+      "brightness": 0.12,
+      "crown": "black-comet-crown"
+    }
+  },
+  "capacity": 20,
+  "cost": 2323900,
+  "runningCost": 923,
+  "price": 1350,
+  "excitement": 7.5,
+  "intensity": 6.6,
+  "nausea": 5.1,
+  "colour": "#3a3f8f",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -6
+    },
+    {
+      "kind": "track",
+      "length": 7.5,
+      "turn": -54.5,
+      "slope": 0,
+      "bank": -6
+    },
+    {
+      "kind": "track",
+      "length": 10.1,
+      "turn": -57.4,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "lift",
+      "length": 4.6,
+      "turn": 0,
+      "slope": 23,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 29,
+      "turn": 0,
+      "slope": 23,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 7.2,
+      "turn": -52.3,
+      "slope": -5,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 10.4,
+      "turn": -29.1,
+      "slope": -5,
+      "bank": -6
+    },
+    {
+      "kind": "track",
+      "length": 6.5,
+      "turn": 0,
+      "slope": -41,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.5,
+      "turn": 0,
+      "slope": -41,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -18
+    },
+    {
+      "kind": "track",
+      "length": 11.9,
+      "turn": -12.3,
+      "slope": 23,
+      "bank": -39
+    },
+    {
+      "kind": "track",
+      "length": 8.9,
+      "turn": -39.9,
+      "slope": 12,
+      "bank": -58
+    },
+    {
+      "kind": "track",
+      "length": 6.9,
+      "turn": -49.8,
+      "slope": -3,
+      "bank": -59
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": -43.9,
+      "slope": -3,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 50,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.1,
+      "turn": -43.1,
+      "slope": 16,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 6.1,
+      "turn": -44.4,
+      "slope": 29,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 8.5,
+      "turn": -50.5,
+      "slope": -3,
+      "bank": -34
+    },
+    {
+      "kind": "track",
+      "length": 6.5,
+      "turn": -32.7,
+      "slope": -21,
+      "bank": -21
+    },
+    {
+      "kind": "track",
+      "length": 26,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0,
+      "scene": "planet"
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": -17,
+      "bank": -24
+    },
+    {
+      "kind": "track",
+      "length": 15.4,
+      "turn": -58.5,
+      "slope": 10,
+      "bank": -33
+    },
+    {
+      "kind": "track",
+      "length": 21.9,
+      "turn": -130.2,
+      "slope": 3,
+      "bank": -23
+    },
+    {
+      "kind": "track",
+      "length": 15.3,
+      "turn": -28.3,
+      "slope": -17,
+      "bank": -16
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": -40.5,
+      "slope": -33,
+      "bank": -27,
+      "scene": "tail"
+    },
+    {
+      "kind": "track",
+      "length": 8.6,
+      "turn": -23.3,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 17.2,
+      "turn": -110.8,
+      "slope": 0,
+      "bank": -47,
+      "scene": "core"
+    },
+    {
+      "kind": "track",
+      "length": 28.5,
+      "turn": -61,
+      "slope": 0,
+      "bank": -28
+    },
+    {
+      "kind": "track",
+      "length": 20.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 10.3,
+      "turn": -73.8,
+      "slope": 0,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": -43.8,
+      "slope": 0,
+      "bank": -52
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 13.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 110000,
+    "after": ["indoor"]
+  }
+}

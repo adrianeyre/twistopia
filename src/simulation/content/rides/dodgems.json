@@ -1,0 +1,62 @@
+{
+  "id": "dodgems",
+  "name": "Dodgems",
+  "description": "Drive your own car, and bump everybody else's.",
+  "engine": "driving",
+  "model": "dodgems",
+  "size": { "width": 8, "depth": 6 },
+  "height": 8,
+  "capacity": 24,
+  "duration": 75,
+  "cost": 560000,
+  "runningCost": 320,
+  "price": 650,
+  "excitement": 4.8,
+  "intensity": 3.6,
+  "nausea": 1.8,
+  "entrance": { "x": 2, "z": 6 },
+  "exit": { "x": 5, "z": 6 },
+  "colour": "#2b3f8f",
+  "motion": {
+    "floor": 0.4,
+    "topSpeed": 3.3,
+    "acceleration": 2.6,
+    "turnRate": 125,
+    "empties": "wait",
+    "car": {
+      "length": 1.95,
+      "width": 1.36,
+      "shapes": 4,
+      "seats": [
+        { "x": -0.27, "y": 0.4, "z": 0.22 },
+        { "x": 0.27, "y": 0.4, "z": 0.22 }
+      ],
+      "wheels": [],
+      "steering": { "part": "wheel", "x": -0.27, "y": 0.76, "z": -0.27, "tilt": 38 }
+    },
+    "ground": {
+      "kind": "arena",
+      "halfWidth": 10.2,
+      "halfDepth": 6.3,
+      "corner": 1.9,
+      "marks": [
+        { "x": -7.5, "z": 4.6, "faces": 0 },
+        { "x": -4.5, "z": 4.6, "faces": 0 },
+        { "x": -1.5, "z": 4.6, "faces": 0 },
+        { "x": 1.5, "z": 4.6, "faces": 0 },
+        { "x": 4.5, "z": 4.6, "faces": 0 },
+        { "x": 7.5, "z": 4.6, "faces": 0 },
+        { "x": 7.5, "z": -4.6, "faces": 180 },
+        { "x": 4.5, "z": -4.6, "faces": 180 },
+        { "x": 1.5, "z": -4.6, "faces": 180 },
+        { "x": -1.5, "z": -4.6, "faces": 180 },
+        { "x": -4.5, "z": -4.6, "faces": 180 },
+        { "x": -7.5, "z": -4.6, "faces": 180 }
+      ]
+    }
+  },
+  "research": { "cost": 70000, "after": ["helter-skelter"] },
+  "light": { "colour": "#ffd9a0", "radius": 13 },
+  "inRain": 0.95,
+  "follow": 4.5
+}

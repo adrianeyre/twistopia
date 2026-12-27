@@ -1,0 +1,83 @@
+{
+  "id": "gliders",
+  "name": "Gliders",
+  "description": "Launch off the mountain under a bright cloth wing, and soar as high as you dare.",
+  "engine": "arm-lifter",
+  "model": "gliders",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 13,
+  "capacity": 16,
+  "duration": 82,
+  "cost": 760000,
+  "runningCost": 370,
+  "price": 880,
+  "excitement": 5.9,
+  "intensity": 3.7,
+  "nausea": 3,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#ee7f2d",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 10,
+    "settleSeconds": 9,
+    "hub": {
+      "radius": 1.3,
+      "height": 2.7
+    },
+    "arms": {
+      "count": 8,
+      "length": 5.2,
+      "radius": 0.12,
+      "low": -19,
+      "high": 50
+    },
+    "rises": 4,
+    "waves": 3,
+    "leverSeconds": 3.6,
+    "lean": 13,
+    "shapes": 4,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": -0.28,
+        "y": 0.66,
+        "z": -0.05,
+        "faces": 0
+      },
+      {
+        "x": 0.28,
+        "y": 0.66,
+        "z": -0.05,
+        "faces": 0
+      }
+    ],
+    "car": {
+      "length": 2.6,
+      "width": 3.4,
+      "below": 0.12,
+      "above": 2.6
+    },
+    "floor": 0.3,
+    "middle": 2.45
+  },
+  "research": {
+    "cost": 82000,
+    "after": ["pterosaur-perch"]
+  },
+  "light": {
+    "colour": "#ffdcb0",
+    "radius": 13
+  },
+  "inRain": 0.35,
+  "follow": 6.5
+}

@@ -1,0 +1,14 @@
+{
+  "id": "beached-boat",
+  "name": "Beached Boat",
+  "description": "An old rowing boat, pulled up on the sand with its oars.",
+  "model": "beached-boat",
+  "size": {
+    "width": 2,
+    "depth": 1
+  },
+  "height": 1.3,
+  "cost": 9500,
+  "colour": "#3f7f8c",
+  "placing": "ground"
+}

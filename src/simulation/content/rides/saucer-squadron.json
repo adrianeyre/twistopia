@@ -1,0 +1,94 @@
+{
+  "id": "saucer-squadron",
+  "name": "Saucer Squadron",
+  "description": "Fly with a small green pilot round the mother ship. The cow is quite all right, thank you.",
+  "engine": "arm-lifter",
+  "model": "saucer-squadron",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 11.5,
+  "capacity": 18,
+  "duration": 70,
+  "cost": 620000,
+  "runningCost": 320,
+  "price": 780,
+  "excitement": 5.4,
+  "intensity": 3.4,
+  "nausea": 3.2,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#6fc45a",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 9,
+    "settleSeconds": 8,
+    "hub": {
+      "radius": 1.25,
+      "height": 2.1
+    },
+    "arms": {
+      "count": 9,
+      "length": 3.85,
+      "radius": 0.12,
+      "low": -15,
+      "high": 40
+    },
+    "rises": 6,
+    "waves": 3,
+    "leverSeconds": 3,
+    "lean": 8,
+    "shapes": 3,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": -0.29,
+        "y": 0.62,
+        "z": 0.22,
+        "faces": 0
+      },
+      {
+        "x": 0.29,
+        "y": 0.62,
+        "z": 0.22,
+        "faces": 0
+      }
+    ],
+    "trims": [
+      {
+        "part": "ring",
+        "x": 0,
+        "y": 0.36,
+        "z": 0,
+        "kind": "turn",
+        "axis": "y",
+        "amount": 1,
+        "perTurn": 4
+      }
+    ],
+    "car": {
+      "length": 2.4,
+      "width": 2.4,
+      "below": 0.12,
+      "above": 2
+    },
+    "floor": 0.3,
+    "middle": 1.9
+  },
+  "research": {
+    "cost": 68000,
+    "after": ["paper-planes"]
+  },
+  "light": {
+    "colour": "#a8ffb0",
+    "radius": 12
+  },
+  "inRain": 0.5
+}

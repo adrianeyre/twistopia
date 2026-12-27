@@ -1,0 +1,14 @@
+{
+  "id": "snowman-family",
+  "name": "Snowman Family",
+  "description": "A snowman, a snow-child and a sledge that is ready to go.",
+  "model": "snowman-family",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 5.2,
+  "cost": 24000,
+  "colour": "#f4f8fc",
+  "placing": "ground"
+}

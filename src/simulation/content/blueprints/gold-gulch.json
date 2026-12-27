@@ -1,0 +1,359 @@
+{
+  "id": "gold-gulch",
+  "name": "Gold Gulch",
+  "description": "A little steam engine hauls its ore carts through the old mine and round the gulch.",
+  "style": "mine",
+  "theme": {
+    "car": "gold-gulch-car",
+    "station": "gold-gulch-station",
+    "track": {
+      "rails": "#8b7a68",
+      "body": "#5e4027",
+      "ties": "#8a6238",
+      "supports": "#9b7043",
+      "braces": "#74502f",
+      "lights": "#ffd98a",
+      "launch": "#c8642a"
+    },
+    "scenes": {
+      "mine": {
+        "kind": "tunnel",
+        "lining": "timbers",
+        "colour": "#a4673f",
+        "trim": "#7a5230"
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 1471800,
+  "runningCost": 630,
+  "price": 850,
+  "excitement": 5.5,
+  "intensity": 3.7,
+  "nausea": 3.1,
+  "colour": "#c58b32",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -5
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -5
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0,
+      "scene": "mine"
+    },
+    {
+      "kind": "lift",
+      "length": 14.4,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0,
+      "scene": "mine"
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -10,
+      "scene": "mine"
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": -6,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 50
+    },
+    {
+      "kind": "track",
+      "length": 14.2,
+      "turn": 90,
+      "slope": 4,
+      "bank": 49
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": 90,
+      "slope": -4,
+      "bank": 49
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -4,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 25.3,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": -8,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 47
+    },
+    {
+      "kind": "track",
+      "length": 26.7,
+      "turn": 180,
+      "slope": -5,
+      "bank": 51
+    },
+    {
+      "kind": "track",
+      "length": 29.3,
+      "turn": 180,
+      "slope": -5,
+      "bank": 51
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 42.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 16.2,
+      "turn": -90,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.4,
+      "turn": 0,
+      "slope": -13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.4,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.9,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -44
+    },
+    {
+      "kind": "track",
+      "length": 19.2,
+      "turn": -90,
+      "slope": 0,
+      "bank": -44
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 90000,
+    "after": ["mine"]
+  }
+}

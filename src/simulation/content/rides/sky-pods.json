@@ -1,0 +1,130 @@
+{
+  "id": "sky-pods",
+  "name": "Sky Pods",
+  "description": "A great ring with no spokes and no middle, which lifts quiet round pods up into the sky.",
+  "engine": "big-wheel",
+  "model": "sky-pods",
+  "size": {
+    "width": 10,
+    "depth": 4
+  },
+  "height": 30.5,
+  "capacity": 56,
+  "duration": 134,
+  "cost": 1250000,
+  "runningCost": 540,
+  "price": 950,
+  "excitement": 5.1,
+  "intensity": 2.1,
+  "nausea": 1.2,
+  "entrance": {
+    "x": 3,
+    "z": 4
+  },
+  "exit": {
+    "x": 6,
+    "z": 4
+  },
+  "colour": "#e9eef3",
+  "motion": {
+    "interval": 10,
+    "boarding": 6,
+    "radius": 13,
+    "axleHeight": 16,
+    "cabins": 14,
+    "loading": "moving",
+    "shapes": 4,
+    "seats": [
+      {
+        "x": -0.8,
+        "y": -1.75,
+        "z": -0.32,
+        "faces": -90
+      },
+      {
+        "x": -0.8,
+        "y": -1.75,
+        "z": 0.32,
+        "faces": -90
+      },
+      {
+        "x": 0.8,
+        "y": -1.75,
+        "z": -0.32,
+        "faces": 90
+      },
+      {
+        "x": 0.8,
+        "y": -1.75,
+        "z": 0.32,
+        "faces": 90
+      }
+    ],
+    "cabin": {
+      "width": 2.7,
+      "depth": 2.1,
+      "above": 0.3,
+      "below": 2.55
+    },
+    "gap": 2.6,
+    "gears": [
+      {
+        "x": -13.82,
+        "y": 16.48,
+        "z": -1.6,
+        "turns": -30
+      },
+      {
+        "x": -11.46,
+        "y": 8.27,
+        "z": -1.6,
+        "turns": -30
+      },
+      {
+        "x": 11.46,
+        "y": 8.27,
+        "z": -1.6,
+        "turns": -30
+      },
+      {
+        "x": 13.82,
+        "y": 16.48,
+        "z": -1.6,
+        "turns": -30
+      },
+      {
+        "x": -13.82,
+        "y": 16.48,
+        "z": 1.6,
+        "turns": -30
+      },
+      {
+        "x": -11.46,
+        "y": 8.27,
+        "z": 1.6,
+        "turns": -30
+      },
+      {
+        "x": 11.46,
+        "y": 8.27,
+        "z": 1.6,
+        "turns": -30
+      },
+      {
+        "x": 13.82,
+        "y": 16.48,
+        "z": 1.6,
+        "turns": -30
+      }
+    ]
+  },
+  "research": {
+    "cost": 125000,
+    "after": ["balloon-wheel"]
+  },
+  "light": {
+    "colour": "#8fe6ff",
+    "radius": 17
+  },
+  "inRain": 0.85
+}

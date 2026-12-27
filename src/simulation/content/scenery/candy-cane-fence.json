@@ -1,0 +1,14 @@
+{
+  "id": "candy-cane-fence",
+  "name": "Candy Cane Fence",
+  "description": "Red and white canes in pairs, with a sweet between each pair.",
+  "model": "candy-cane-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 1300,
+  "colour": "#e2344a",
+  "placing": "edge"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jellyfish-lamp",
+  "name": "Jellyfish Lamp",
+  "description": "A glowing jellyfish that drifts above a twist of seaweed.",
+  "model": "jellyfish-lamp",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.1,
+  "solid": 0.45,
+  "cost": 5500,
+  "colour": "#b48cff",
+  "placing": "ground",
+  "light": {
+    "colour": "#a8d8ff",
+    "radius": 9
+  }
+}

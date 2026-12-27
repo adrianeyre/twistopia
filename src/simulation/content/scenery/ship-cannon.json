@@ -1,0 +1,15 @@
+{
+  "id": "ship-cannon",
+  "name": "Ship's Cannon",
+  "description": "An iron cannon on its wooden carriage, with a pile of shot.",
+  "model": "ship-cannon",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "solid": 0.9,
+  "cost": 8500,
+  "colour": "#2d2f33",
+  "placing": "ground"
+}

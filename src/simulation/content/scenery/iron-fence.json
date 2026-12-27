@@ -1,0 +1,15 @@
+{
+  "id": "iron-fence",
+  "name": "Iron Fence",
+  "description": "Black railings with gold tips.",
+  "model": "iron-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "placing": "edge",
+  "cost": 1500,
+  "colour": "#2c2f36",
+  "anywhere": true
+}

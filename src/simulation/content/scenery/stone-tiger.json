@@ -1,0 +1,15 @@
+{
+  "id": "stone-tiger",
+  "name": "Stone Tiger",
+  "description": "A crouching tiger on a carved block. It never moves. Probably.",
+  "model": "stone-tiger",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.3,
+  "solid": 1.2,
+  "cost": 11000,
+  "colour": "#8a8b74",
+  "placing": "ground"
+}

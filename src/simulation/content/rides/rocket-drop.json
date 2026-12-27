@@ -1,0 +1,162 @@
+{
+  "id": "rocket-drop",
+  "name": "Rocket Drop",
+  "description": "Three, two, one, lift off! Boosters blast you up a column of fire, then let you fall back to Earth.",
+  "engine": "drop-tower",
+  "model": "rocket-drop",
+  "size": {
+    "width": 4,
+    "depth": 4
+  },
+  "height": 32,
+  "capacity": 12,
+  "duration": 44.3,
+  "cost": 880000,
+  "runningCost": 470,
+  "price": 950,
+  "excitement": 6.6,
+  "intensity": 6.8,
+  "nausea": 4.4,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 2,
+    "z": 4
+  },
+  "colour": "#d23a2a",
+  "motion": {
+    "base": 1.05,
+    "rings": [
+      {
+        "radius": 2.25,
+        "seats": 12,
+        "height": 0
+      }
+    ],
+    "moves": [
+      {
+        "kind": "pause",
+        "seconds": 1.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.35,
+        "times": 3,
+        "seconds": 0.8,
+        "keeps": 1
+      },
+      {
+        "kind": "rise",
+        "to": 18,
+        "seconds": 2.7,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 2
+      },
+      {
+        "kind": "drop",
+        "to": 7,
+        "seconds": 2.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 1.8,
+        "times": 2,
+        "seconds": 1.9,
+        "keeps": 0.6
+      },
+      {
+        "kind": "rise",
+        "to": 18,
+        "seconds": 3,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1
+      },
+      {
+        "kind": "drop",
+        "to": 12,
+        "seconds": 4,
+        "speedUp": 0.4,
+        "slowDown": 0.4,
+        "turns": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 18,
+        "seconds": 4,
+        "speedUp": 0.4,
+        "slowDown": 0.4,
+        "turns": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 2
+      },
+      {
+        "kind": "drop",
+        "to": 1,
+        "seconds": 3.1,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 1.6,
+        "times": 3,
+        "seconds": 1.8,
+        "keeps": 0.65
+      },
+      {
+        "kind": "rise",
+        "to": 10,
+        "seconds": 2.4,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.6
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 2.8,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1
+      }
+    ],
+    "carriage": {
+      "inner": 1.35,
+      "below": 0.45,
+      "above": 2.45
+    },
+    "tower": {
+      "radius": 1.2,
+      "top": 21.6
+    }
+  },
+  "research": {
+    "cost": 100000,
+    "after": ["frog-hopper"]
+  },
+  "light": {
+    "colour": "#ffb46a",
+    "radius": 11
+  },
+  "inRain": 0.5
+}

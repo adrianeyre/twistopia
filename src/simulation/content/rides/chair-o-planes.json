@@ -1,0 +1,70 @@
+{
+  "id": "chair-o-planes",
+  "name": "Chair-o-Planes",
+  "description": "Chairs on long chains that fly out wider as the ring spins faster.",
+  "engine": "swing",
+  "model": "chair-o-planes",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 8.8,
+  "capacity": 24,
+  "duration": 70,
+  "cost": 420000,
+  "runningCost": 240,
+  "price": 600,
+  "excitement": 4.4,
+  "intensity": 3.9,
+  "nausea": 3.5,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#d8433a",
+  "motion": {
+    "turns": 11,
+    "easeSeconds": 12,
+    "ringHeight": 4.6,
+    "rows": [
+      {
+        "radius": 3.5,
+        "chairs": 16,
+        "offset": 0,
+        "chain": 3.65
+      },
+      {
+        "radius": 2.15,
+        "chairs": 8,
+        "offset": 0.25,
+        "chain": 3.65
+      }
+    ],
+    "shapes": 2,
+    "chair": {
+      "riders": 1,
+      "width": 0.62,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.3
+    },
+    "floor": 0.35
+  },
+  "research": {
+    "cost": 45000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 10
+  },
+  "inRain": 0.55
+}

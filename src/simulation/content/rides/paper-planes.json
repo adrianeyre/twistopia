@@ -1,0 +1,76 @@
+{
+  "id": "paper-planes",
+  "name": "Paper Planes",
+  "description": "Fold yourself into a paper dart and swoop over a school desk, round a pot of giant pencils.",
+  "engine": "arm-lifter",
+  "model": "paper-planes",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 9.8,
+  "capacity": 10,
+  "duration": 58,
+  "cost": 360000,
+  "runningCost": 190,
+  "price": 540,
+  "excitement": 4.4,
+  "intensity": 2.5,
+  "nausea": 2.3,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#f4efe0",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 7,
+    "settleSeconds": 7,
+    "hub": {
+      "radius": 1.2,
+      "height": 1.8
+    },
+    "arms": {
+      "count": 10,
+      "length": 4.3,
+      "radius": 0.09,
+      "low": -12,
+      "high": 42
+    },
+    "rises": 9,
+    "waves": 5,
+    "leverSeconds": 2,
+    "lean": 14,
+    "shapes": 4,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.18,
+        "faces": 0
+      }
+    ],
+    "car": {
+      "length": 2.5,
+      "width": 2.24,
+      "below": 0.1,
+      "above": 1.9
+    },
+    "floor": 0.3,
+    "middle": 1.95
+  },
+  "research": {
+    "cost": 38000,
+    "after": ["bumblebees"]
+  },
+  "light": {
+    "colour": "#fff0c4",
+    "radius": 11
+  },
+  "inRain": 0.35
+}

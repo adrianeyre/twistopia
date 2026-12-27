@@ -1,0 +1,112 @@
+{
+  "id": "moon-wheel",
+  "name": "Moon Wheel",
+  "description": "Sit in the curve of a crescent moon and sail past the planets while the big moon sleeps.",
+  "engine": "big-wheel",
+  "model": "moon-wheel",
+  "size": {
+    "width": 8,
+    "depth": 4
+  },
+  "height": 22.6,
+  "capacity": 30,
+  "duration": 94,
+  "cost": 790000,
+  "runningCost": 350,
+  "price": 800,
+  "excitement": 4.7,
+  "intensity": 2.5,
+  "nausea": 1.7,
+  "entrance": {
+    "x": 2,
+    "z": 4
+  },
+  "exit": {
+    "x": 5,
+    "z": 4
+  },
+  "colour": "#2b3a78",
+  "motion": {
+    "interval": 10,
+    "boarding": 6,
+    "radius": 9.5,
+    "axleHeight": 12.6,
+    "cabins": 10,
+    "loading": "stopped",
+    "shapes": 5,
+    "seats": [
+      {
+        "x": -0.56,
+        "y": -1.5,
+        "z": -0.08,
+        "faces": 180
+      },
+      {
+        "x": 0,
+        "y": -1.5,
+        "z": -0.08,
+        "faces": 180
+      },
+      {
+        "x": 0.56,
+        "y": -1.5,
+        "z": -0.08,
+        "faces": 180
+      }
+    ],
+    "cabin": {
+      "width": 2.8,
+      "depth": 1.9,
+      "above": 0.3,
+      "below": 2.65
+    },
+    "gap": 2.4,
+    "gears": [
+      {
+        "x": 0,
+        "y": 12.6,
+        "z": 2.12,
+        "turns": 5
+      },
+      {
+        "x": 0,
+        "y": 12.6,
+        "z": 2.12,
+        "turns": 3
+      },
+      {
+        "x": 0,
+        "y": 12.6,
+        "z": 2.12,
+        "turns": 2
+      },
+      {
+        "x": 0,
+        "y": 12.6,
+        "z": -2.12,
+        "turns": 5
+      },
+      {
+        "x": 0,
+        "y": 12.6,
+        "z": -2.12,
+        "turns": 3
+      },
+      {
+        "x": 0,
+        "y": 12.6,
+        "z": -2.12,
+        "turns": 2
+      }
+    ]
+  },
+  "research": {
+    "cost": 85000,
+    "after": ["lantern-wheel"]
+  },
+  "light": {
+    "colour": "#b9c8ff",
+    "radius": 15
+  },
+  "inRain": 0.35
+}

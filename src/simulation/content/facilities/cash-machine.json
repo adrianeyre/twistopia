@@ -1,0 +1,38 @@
+{
+  "id": "cash-machine",
+  "name": "Cash Machine",
+  "description": "Visitors who are nearly out of money take out some more to spend.",
+  "model": "cash-machine",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.1,
+  "cost": 160000,
+  "runningCost": 60,
+  "colour": "#2f6f4f",
+  "serves": "cash",
+  "capacity": 2,
+  "seconds": 7,
+  "places": [
+    {
+      "x": -0.5,
+      "y": 0,
+      "z": 1.25
+    },
+    {
+      "x": 0.5,
+      "y": 0,
+      "z": 1.25
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 24000,
+    "after": ["park-map"]
+  },
+  "light": {
+    "colour": "#d8ffe6",
+    "radius": 5
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "coconut-shy",
+  "name": "Coconut Shy",
+  "description": "Throw a ball at the coconuts. They are harder to knock off than they look.",
+  "model": "coconut-shy",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.3,
+  "cost": 76000,
+  "runningCost": 60,
+  "colour": "#c8452f",
+  "serviceSeconds": 10,
+  "product": {
+    "kind": "game",
+    "name": "Toy monkey",
+    "cost": 650,
+    "price": 350,
+    "worth": 400,
+    "model": "toy-monkey",
+    "place": "arm",
+    "appeal": 0.45,
+    "chance": 0.22,
+    "demand": {
+      "sunny": 1.1,
+      "cloudy": 1,
+      "rainy": 0.5
+    },
+    "stock": 30
+  },
+  "research": {
+    "cost": 24000,
+    "after": ["hook-a-duck"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

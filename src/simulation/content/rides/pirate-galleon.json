@@ -1,0 +1,105 @@
+{
+  "id": "pirate-galleon",
+  "name": "Pirate Galleon",
+  "description": "A swinging ship that climbs higher with every pass.",
+  "engine": "pendulum",
+  "model": "pirate-galleon",
+  "size": {
+    "width": 7,
+    "depth": 4
+  },
+  "height": 14.5,
+  "capacity": 32,
+  "duration": 72,
+  "cost": 720000,
+  "runningCost": 380,
+  "price": 850,
+  "excitement": 5.4,
+  "intensity": 5.1,
+  "nausea": 4.8,
+  "entrance": {
+    "x": 2,
+    "z": 4
+  },
+  "exit": {
+    "x": 4,
+    "z": 4
+  },
+  "colour": "#6b4226",
+  "motion": {
+    "maxAngle": 62,
+    "period": 6,
+    "buildUpSeconds": 30,
+    "slowDownSeconds": 24,
+    "axleHeight": 10,
+    "rows": [
+      {
+        "x": -4.4,
+        "y": -6.35,
+        "seats": 4,
+        "width": 2.4
+      },
+      {
+        "x": -3.4,
+        "y": -6.7,
+        "seats": 4,
+        "width": 2.6
+      },
+      {
+        "x": -2.4,
+        "y": -6.92,
+        "seats": 4,
+        "width": 2.7
+      },
+      {
+        "x": -1.4,
+        "y": -7.02,
+        "seats": 4,
+        "width": 2.7
+      },
+      {
+        "x": 1.4,
+        "y": -7.02,
+        "seats": 4,
+        "width": 2.7
+      },
+      {
+        "x": 2.4,
+        "y": -6.92,
+        "seats": 4,
+        "width": 2.7
+      },
+      {
+        "x": 3.4,
+        "y": -6.7,
+        "seats": 4,
+        "width": 2.6
+      },
+      {
+        "x": 4.4,
+        "y": -6.35,
+        "seats": 4,
+        "width": 2.4
+      }
+    ],
+    "hull": {
+      "halfLength": 6.9,
+      "halfWidth": 1.85,
+      "below": 8.9
+    },
+    "frame": {
+      "legZ": 2.75,
+      "footX": 4.6,
+      "platformTop": 2.5
+    }
+  },
+  "research": {
+    "cost": 80000,
+    "after": ["helter-skelter"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 11
+  },
+  "inRain": 0.55
+}

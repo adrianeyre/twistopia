@@ -1,0 +1,145 @@
+{
+  "id": "parachute-tower",
+  "name": "Parachute Tower",
+  "description": "Rise to the steel flower in the sky, then drift gently down under a silk parachute built for two.",
+  "engine": "drop-tower",
+  "model": "parachute-tower",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 30,
+  "capacity": 12,
+  "duration": 60.9,
+  "cost": 780000,
+  "runningCost": 400,
+  "price": 860,
+  "excitement": 5.6,
+  "intensity": 4.2,
+  "nausea": 2.9,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#1f8f8c",
+  "motion": {
+    "base": 0.78,
+    "rings": [
+      {
+        "radius": 4,
+        "seats": 12,
+        "height": 0
+      }
+    ],
+    "moves": [
+      {
+        "kind": "pause",
+        "seconds": 1
+      },
+      {
+        "kind": "rise",
+        "to": 16.6,
+        "seconds": 12,
+        "speedUp": 0.2,
+        "slowDown": 0.2
+      },
+      {
+        "kind": "pause",
+        "seconds": 3
+      },
+      {
+        "kind": "drop",
+        "to": 13,
+        "seconds": 1.5,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 5,
+        "seconds": 9,
+        "speedUp": 0.15,
+        "slowDown": 0.2,
+        "turns": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.5,
+        "times": 2,
+        "seconds": 2.2,
+        "keeps": 0.7
+      },
+      {
+        "kind": "rise",
+        "to": 12,
+        "seconds": 5,
+        "speedUp": 0.3,
+        "slowDown": 0.3
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.8
+      },
+      {
+        "kind": "drop",
+        "to": 8.5,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "rise",
+        "to": 16.6,
+        "seconds": 5.5,
+        "speedUp": 0.3,
+        "slowDown": 0.3,
+        "turns": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 2.5
+      },
+      {
+        "kind": "drop",
+        "to": 12.5,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 12,
+        "speedUp": 0.12,
+        "slowDown": 0.25,
+        "turns": 1
+      },
+      {
+        "kind": "pause",
+        "seconds": 1
+      }
+    ],
+    "carriage": {
+      "inner": 1.13,
+      "below": 0.55,
+      "above": 6.9
+    },
+    "tower": {
+      "radius": 1.07,
+      "top": 24.6
+    }
+  },
+  "research": {
+    "cost": 85000,
+    "after": ["beanstalk"]
+  },
+  "light": {
+    "colour": "#ffe2b0",
+    "radius": 13
+  },
+  "inRain": 0.35
+}

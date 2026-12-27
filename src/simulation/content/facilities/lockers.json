@@ -1,0 +1,43 @@
+{
+  "id": "lockers",
+  "name": "Lockers",
+  "description": "Somewhere to leave a prize or a bag, so that there is an arm free for another.",
+  "model": "lockers",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.8,
+  "cost": 90000,
+  "runningCost": 40,
+  "colour": "#e0622f",
+  "serves": "lockers",
+  "capacity": 3,
+  "seconds": 7,
+  "places": [
+    {
+      "x": -0.8,
+      "y": 0,
+      "z": 1.2
+    },
+    {
+      "x": 0.0,
+      "y": 0,
+      "z": 1.2
+    },
+    {
+      "x": 0.8,
+      "y": 0,
+      "z": 1.2
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 15000,
+    "after": ["souvenir-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 4
+  }
+}

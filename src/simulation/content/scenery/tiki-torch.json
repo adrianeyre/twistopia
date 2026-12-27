@@ -1,0 +1,19 @@
+{
+  "id": "tiki-torch",
+  "name": "Tiki Torch",
+  "description": "A carved post with a bowl of fire on its head.",
+  "model": "tiki-torch",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.4,
+  "solid": 0.35,
+  "cost": 4800,
+  "colour": "#a4582c",
+  "placing": "ground",
+  "light": {
+    "colour": "#ffa24d",
+    "radius": 9
+  }
+}

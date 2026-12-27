@@ -1,0 +1,35 @@
+{
+  "id": "winter",
+  "name": "Winter",
+  "description": "Snow, ice and warm lamps, in a village where it is always the first day of the holidays.",
+  "colour": "#bfe6ff",
+  "paving": {
+    "path": {
+      "style": "flagstones",
+      "rows": 3,
+      "tones": ["#dfeaf2", "#eef5fa", "#cfdfeb", "#e6f0f6"],
+      "gaps": "#9fc3dc"
+    },
+    "queue": {
+      "style": "bricks",
+      "rows": 8,
+      "tones": ["#8fbfdc", "#a3cde4", "#7fb0d0", "#b7dbec"],
+      "gaps": "#eef7fc"
+    }
+  },
+  "kerb": "#f7fbff",
+  "rail": "#c22f3a",
+  "post": "#2f5d3a",
+  "fence": "icicle-fence",
+  "lamp": "lamp-post",
+  "scenery": [
+    "snowman-family",
+    "pine-tree",
+    "silver-birch",
+    "crystal-cluster",
+    "stone-well",
+    "market-cart",
+    "iron-brazier",
+    "topiary"
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "windmill",
+  "name": "Windmill",
+  "description": "Fly round on the sails of a grand old windmill, high over the tulips, until your seat goes head over heels.",
+  "engine": "thrill",
+  "model": "windmill",
+  "size": {
+    "width": 7,
+    "depth": 5
+  },
+  "height": 18,
+  "capacity": 16,
+  "duration": 68,
+  "cost": 1020000,
+  "runningCost": 540,
+  "price": 1080,
+  "excitement": 6.9,
+  "intensity": 6.3,
+  "nausea": 6.4,
+  "entrance": {
+    "x": 2,
+    "z": 5
+  },
+  "exit": {
+    "x": 4,
+    "z": 5
+  },
+  "colour": "#b9472f",
+  "motion": {
+    "joints": [
+      {
+        "name": "sails",
+        "part": "sails",
+        "place": [0, 8.9, 0.9],
+        "tilt": 90,
+        "kind": "turn",
+        "axis": "y",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0.0
+          },
+          {
+            "at": 1.5,
+            "to": 0.0
+          },
+          {
+            "at": 9.5,
+            "to": 92.28
+          },
+          {
+            "at": 17.5,
+            "to": 369.11
+          },
+          {
+            "at": 25.5,
+            "to": 922.78
+          },
+          {
+            "at": 34.5,
+            "to": 1753.29
+          },
+          {
+            "at": 43.5,
+            "to": 2583.8
+          },
+          {
+            "at": 51.5,
+            "to": 3137.47
+          },
+          {
+            "at": 59.5,
+            "to": 3229.75
+          },
+          {
+            "at": 66.5,
+            "to": 3240.0
+          }
+        ]
+      },
+      {
+        "name": "car",
+        "part": "car",
+        "copies": 4,
+        "place": [0, 1.25, -5.9],
+        "tilt": -90,
+        "hangs": true,
+        "kind": "turn",
+        "axis": "z",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0
+          },
+          {
+            "at": 12,
+            "to": 0
+          },
+          {
+            "at": 15,
+            "to": 24
+          },
+          {
+            "at": 18,
+            "to": -30
+          },
+          {
+            "at": 21,
+            "to": 38
+          },
+          {
+            "at": 25,
+            "to": 360
+          },
+          {
+            "at": 28,
+            "to": 330
+          },
+          {
+            "at": 31,
+            "to": 390
+          },
+          {
+            "at": 36,
+            "to": 720
+          },
+          {
+            "at": 39,
+            "to": 690
+          },
+          {
+            "at": 42,
+            "to": 740
+          },
+          {
+            "at": 46,
+            "to": 360
+          },
+          {
+            "at": 49,
+            "to": 400
+          },
+          {
+            "at": 53,
+            "to": 345
+          },
+          {
+            "at": 57,
+            "to": 366
+          },
+          {
+            "at": 60,
+            "to": 360
+          }
+        ],
+        "lag": 0.8
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.93,
+        "y": -1.15,
+        "z": 0,
+        "faces": 180
+      },
+      {
+        "x": -0.31,
+        "y": -1.15,
+        "z": 0,
+        "faces": 180
+      },
+      {
+        "x": 0.31,
+        "y": -1.15,
+        "z": 0,
+        "faces": 180
+      },
+      {
+        "x": 0.93,
+        "y": -1.15,
+        "z": 0,
+        "faces": 180
+      }
+    ],
+    "bodies": [
+      {
+        "on": "car",
+        "from": [-1.0, -0.95, 0.1],
+        "to": [1.0, -0.95, 0.1],
+        "radius": 0.75
+      },
+      {
+        "on": "car",
+        "from": [-1.0, -0.4, 0],
+        "to": [1.0, -0.4, 0],
+        "radius": 0.5
+      },
+      {
+        "on": "sails",
+        "from": [0, 0.1, -6.1],
+        "to": [0, 0.1, 6.1],
+        "radius": 0.2
+      },
+      {
+        "on": "sails",
+        "from": [-6.1, 0.1, 0],
+        "to": [6.1, 0.1, 0],
+        "radius": 0.2
+      },
+      {
+        "on": "ground",
+        "from": [0, 2.6, -3.3],
+        "to": [0, 8.9, -3.0],
+        "radius": 2.1
+      },
+      {
+        "on": "ground",
+        "from": [-3.5, 0.75, 1.6],
+        "to": [3.5, 0.75, 1.6],
+        "radius": 0.12
+      },
+      {
+        "on": "ground",
+        "from": [-3.5, 0.75, 3.6],
+        "to": [3.5, 0.75, 3.6],
+        "radius": 0.12
+      }
+    ]
+  },
+  "research": {
+    "cost": 140000,
+    "after": ["catapult"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 14
+  },
+  "inRain": 0.4
+}

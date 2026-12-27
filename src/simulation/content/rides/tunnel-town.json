@@ -1,0 +1,308 @@
+{
+  "id": "tunnel-town",
+  "name": "Tunnel Town",
+  "description": "Scurry through the town's twisting tunnels, climb the clock tower and whoosh home over the rooftops.",
+  "engine": "route",
+  "model": "tunnel-town",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 14.5,
+  "capacity": 17,
+  "duration": 49.8,
+  "cost": 520000,
+  "runningCost": 230,
+  "price": 600,
+  "excitement": 4.8,
+  "intensity": 2.4,
+  "nausea": 1.5,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 5,
+    "z": 6
+  },
+  "colour": "#4aa8c8",
+  "motion": {
+    "interval": 3,
+    "start": [-4.5, 0, 9],
+    "sections": [
+      {
+        "kind": "line",
+        "to": [-4.5, 0.1, 6.6],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-5.6, 0.4, 4.6],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [-6.2, 0.4, 2.6],
+          [-6.4, 0.4, -0.6],
+          [-6, 0.4, -3.6]
+        ],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-5.4, 0.4, -5.4],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [-3.6, 0.4, -5.9],
+          [-1.6, 0.4, -4.6],
+          [-0.8, 0.4, -2.8],
+          [0, 0.4, -1.35]
+        ],
+        "speed": 1.2,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "helix",
+        "turns": 2,
+        "endRadius": 1.35,
+        "endHeight": 7,
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 7, -1.9],
+        "speed": 0.9,
+        "endSpeed": 0.7,
+        "stance": "walk"
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [0, 6.8, -2.6],
+          [1.6, 6.2, -5.2],
+          [4.8, 5.3, -6.2],
+          [7.2, 4.4, -3.6],
+          [6.8, 3.6, -0.4],
+          [4.4, 2.9, 0.9],
+          [3.2, 2.2, 3],
+          [4.4, 1.4, 5],
+          [6, 0.85, 6]
+        ],
+        "speed": 1.2,
+        "endSpeed": 4.6,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [7.2, 0.45, 6.9],
+        "speed": 3.4,
+        "endSpeed": 0.8,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [7.5, 0, 7.9],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [7.5, 0, 9],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      }
+    ],
+    "actors": [
+      {
+        "part": "hands",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0,
+            "y": 9.95,
+            "z": 1.84,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 0,
+            "y": 9.95,
+            "z": 1.84,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "limbs": [
+          {
+            "part": "minute",
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": -1,
+                "period": 20
+              }
+            ]
+          },
+          {
+            "part": "hour",
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": -1,
+                "period": 240
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "part": "sails",
+        "keys": [
+          {
+            "at": 0,
+            "x": -6.94,
+            "y": 5.2,
+            "z": -6.46,
+            "yaw": 35
+          },
+          {
+            "at": 1,
+            "x": -6.94,
+            "y": 5.2,
+            "z": -6.46,
+            "yaw": 35
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "z",
+            "amount": 1,
+            "period": 9
+          }
+        ]
+      },
+      {
+        "part": "balloon",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3.4,
+            "y": 10.4,
+            "z": 2.6,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 3.4,
+            "y": 10.4,
+            "z": 2.6,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.7,
+            "period": 9
+          },
+          {
+            "kind": "slide",
+            "axis": "x",
+            "amount": 0.5,
+            "period": 14
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 3,
+            "period": 7
+          }
+        ]
+      },
+      {
+        "part": "cuckoo",
+        "keys": [
+          {
+            "at": 0,
+            "y": 11.3,
+            "z": 1
+          },
+          {
+            "at": 6,
+            "y": 11.3,
+            "z": 1
+          },
+          {
+            "at": 6.4,
+            "y": 11.3,
+            "z": 2
+          },
+          {
+            "at": 7,
+            "y": 11.3,
+            "z": 2
+          },
+          {
+            "at": 7.3,
+            "y": 11.3,
+            "z": 1.7
+          },
+          {
+            "at": 7.6,
+            "y": 11.3,
+            "z": 2
+          },
+          {
+            "at": 8.4,
+            "y": 11.3,
+            "z": 2
+          },
+          {
+            "at": 8.8,
+            "y": 11.3,
+            "z": 1
+          },
+          {
+            "at": 12,
+            "y": 11.3,
+            "z": 1
+          }
+        ],
+        "loops": true
+      }
+    ]
+  },
+  "research": {
+    "cost": 60000,
+    "after": ["soft-play-barn"]
+  },
+  "light": {
+    "colour": "#ffdf9a",
+    "radius": 12
+  },
+  "inRain": 0.6,
+  "follow": 4
+}

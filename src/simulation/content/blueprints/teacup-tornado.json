@@ -1,0 +1,275 @@
+{
+  "id": "teacup-tornado",
+  "name": "Teacup Tornado",
+  "description": "Somebody left the tea things out in a storm. Hold on to your cup as it whirls round the tornado.",
+  "style": "spinning",
+  "theme": {
+    "car": "teacup-tornado-car",
+    "station": "teacup-tornado-station",
+    "track": {
+      "rails": "#fbe6ec",
+      "body": "#7d6db4",
+      "ties": "#fdf8ee",
+      "supports": "#aebcd6",
+      "braces": "#8796b8",
+      "lights": "#ffe9b8",
+      "launch": "#ec9fb4"
+    },
+    "scenes": {
+      "storm": {
+        "kind": "model",
+        "model": "teacup-tornado-storm",
+        "width": 18,
+        "length": 18,
+        "height": 20,
+        "across": -15.5
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 1480200,
+  "runningCost": 621,
+  "price": 1100,
+  "excitement": 6.7,
+  "intensity": 4.9,
+  "nausea": 5.5,
+  "colour": "#7d6db4",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 32.8,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 48.7,
+      "turn": -180,
+      "slope": -6,
+      "bank": -8,
+      "scene": "storm"
+    },
+    {
+      "kind": "track",
+      "length": 48.7,
+      "turn": -180,
+      "slope": -6,
+      "bank": -28
+    },
+    {
+      "kind": "track",
+      "length": 48.7,
+      "turn": -180,
+      "slope": -6,
+      "bank": -44
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.6,
+      "turn": 0,
+      "slope": -6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.6,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 17.5,
+      "turn": 90,
+      "slope": 0,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 16.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 33.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.1,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.2,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 16.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 33,
+      "turn": 0,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.2,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 20,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 140000,
+    "after": ["spinning"]
+  }
+}

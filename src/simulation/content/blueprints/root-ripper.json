@@ -1,0 +1,388 @@
+{
+  "id": "root-ripper",
+  "name": "Root Ripper",
+  "description": "Dive under the roots of a giant old tree, down into the earth and out through the trenches.",
+  "style": "inverted",
+  "theme": {
+    "car": "root-ripper-car",
+    "station": "root-ripper-station",
+    "track": {
+      "rails": "#d98b3a",
+      "body": "#6b3f22",
+      "ties": "#4d6b2f",
+      "supports": "#7c5a3a",
+      "braces": "#4f3823",
+      "lights": "#ffcf8a",
+      "launch": "#ffa24a"
+    },
+    "scenes": {
+      "tree": {
+        "kind": "model",
+        "model": "root-ripper-tree",
+        "width": 22,
+        "length": 22,
+        "height": 24,
+        "across": 0
+      },
+      "burrow": {
+        "kind": "tunnel",
+        "lining": "rock",
+        "colour": "#6b4a32",
+        "trim": "#4d6b2f"
+      }
+    }
+  },
+  "capacity": 14,
+  "cost": 4136000,
+  "runningCost": 1223,
+  "price": 1700,
+  "excitement": 9.4,
+  "intensity": 9.1,
+  "nausea": 6.8,
+  "colour": "#7c4a26",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 38,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 40,
+      "turn": 0,
+      "slope": 38,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 23.6,
+      "turn": -150,
+      "slope": 0,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.4,
+      "turn": 0,
+      "slope": -38.4,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 45.2,
+      "turn": 0,
+      "slope": -38.4,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": -47,
+      "scene": "tree"
+    },
+    {
+      "kind": "track",
+      "length": 20.1,
+      "turn": -25,
+      "slope": 0,
+      "bank": -47,
+      "scene": "burrow"
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18.2,
+      "turn": 0,
+      "slope": 30.858909533999842,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.4,
+      "turn": 0,
+      "slope": 30.858909533999842,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 29.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 48.9,
+      "turn": 175,
+      "slope": -10,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 7.6,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.5,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "corkscrew",
+      "length": 68,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.6,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 45.8,
+      "turn": -175,
+      "slope": -12,
+      "bank": -56
+    },
+    {
+      "kind": "track",
+      "length": 7.6,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.8,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "burrow"
+    },
+    {
+      "kind": "track",
+      "length": 13.5,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.7,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 21.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 38,
+      "turn": 0,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 28.2,
+      "turn": -95,
+      "slope": 0,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 12.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "barrel-roll",
+      "length": 64,
+      "turn": -45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.6,
+      "turn": 0,
+      "slope": -12.977455837652993,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.6,
+      "turn": 0,
+      "slope": -12.977455837652993,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -57
+    },
+    {
+      "kind": "track",
+      "length": 23.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -57
+    },
+    {
+      "kind": "track",
+      "length": 41.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 26,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 280000,
+    "after": ["hanging-hydra"]
+  }
+}

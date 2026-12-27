@@ -1,0 +1,101 @@
+{
+  "id": "cyclone-bowl",
+  "name": "Cyclone Bowl",
+  "description": "A great tin bowl tips and whirls round a twister that has already picked up the garden shed.",
+  "engine": "spinner",
+  "model": "cyclone-bowl",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 11.5,
+  "capacity": 24,
+  "duration": 68,
+  "cost": 680000,
+  "runningCost": 350,
+  "price": 850,
+  "excitement": 6,
+  "intensity": 5.9,
+  "nausea": 6.6,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#6f8796",
+  "motion": {
+    "easeSeconds": 10,
+    "stages": [
+      {
+        "part": "twister",
+        "count": 1,
+        "radius": 0,
+        "height": 0,
+        "turns": -9
+      },
+      {
+        "part": "ram",
+        "count": 1,
+        "radius": 0,
+        "height": 1.15,
+        "turns": 9,
+        "lift": 1.5
+      },
+      {
+        "part": "bowl",
+        "count": 1,
+        "radius": 0,
+        "height": 0,
+        "turns": 13,
+        "tilt": {
+          "degrees": 15,
+          "turns": 4
+        }
+      },
+      {
+        "part": "seat",
+        "shapes": 3,
+        "count": 12,
+        "radius": 4,
+        "height": 0,
+        "turns": 0,
+        "space": {
+          "radius": 0.8,
+          "below": 0.35,
+          "above": 1.9
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.29,
+        "y": 0.5,
+        "z": 0,
+        "faces": 180
+      },
+      {
+        "x": 0.29,
+        "y": 0.5,
+        "z": 0,
+        "faces": 180
+      }
+    ],
+    "bounds": {
+      "inner": 3,
+      "outer": 5,
+      "floor": 0.3
+    }
+  },
+  "research": {
+    "cost": 80000,
+    "after": ["waltzer"]
+  },
+  "light": {
+    "colour": "#bfe0ff",
+    "radius": 12
+  },
+  "inRain": 0.8
+}

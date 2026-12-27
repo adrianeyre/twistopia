@@ -1,0 +1,18 @@
+{
+  "id": "castle-tower",
+  "name": "Castle Tower",
+  "description": "A round tower with torches at its door and a flag at the very top.",
+  "model": "castle-tower",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 9.5,
+  "cost": 34000,
+  "colour": "#2f5f9e",
+  "placing": "ground",
+  "light": {
+    "colour": "#ffb35c",
+    "radius": 8
+  }
+}

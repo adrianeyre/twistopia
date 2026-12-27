@@ -1,0 +1,62 @@
+name: Release
+
+# Runs after every merge to main. semantic-release reads the commit messages since the last tag and
+# chooses the next version. It then updates CHANGELOG.md and package.json, commits them, tags that
+# commit and makes a GitHub release. The deployment comes last, so that the game shows the new
+# version. See docs/guides/releasing.md.
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+# One release at a time, and never stopped between the tag and the release.
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check
+    permissions:
+      contents: read
+    uses: ./.github/workflows/checks.yml
+
+  release:
+    name: Release
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      # To push the release commit and its tag, and to make the GitHub release.
+      contents: write
+    outputs:
+      commit: ${{ steps.commit.outputs.commit }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # semantic-release needs every commit and tag since the last release.
+          fetch-depth: 0
+          persist-credentials: false
+      # No package may run a script of its own in a job that can write to the repository.
+      - uses: ./.github/actions/setup
+        with:
+          scripts: 'false'
+      - run: pnpm exec semantic-release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # The release commit, or the commit that was merged if there was nothing to release.
+      - id: commit
+        run: echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    name: Deploy
+    needs: release
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      commit: ${{ needs.release.outputs.commit }}

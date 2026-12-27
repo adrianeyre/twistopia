@@ -1,0 +1,15 @@
+{
+  "id": "hay-and-barrels",
+  "name": "Hay and Barrels",
+  "description": "Bales, sacks and a barrel of apples, ready for the winter.",
+  "model": "hay-and-barrels",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.8,
+  "solid": 1.1,
+  "cost": 4500,
+  "colour": "#d0a94f",
+  "placing": "ground"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "mat-racer",
+  "name": "Mat Racer",
+  "description": "Six lanes, six mats and one winner. Climb up, line up and race to the bottom.",
+  "engine": "route",
+  "model": "mat-racer",
+  "size": { "width": 5, "depth": 10 },
+  "height": 13.1,
+  "capacity": 30,
+  "duration": 47.5,
+  "cost": 430000,
+  "runningCost": 210,
+  "price": 550,
+  "excitement": 4.9,
+  "intensity": 3.4,
+  "nausea": 1.4,
+  "entrance": { "x": 0, "z": 10 },
+  "exit": { "x": 3, "z": 10 },
+  "colour": "#2f9bc4",
+  "motion": {
+    "interval": 1.5,
+    "lanes": [3.9, 2.7, 1.5, 0.3, -0.9, -2.1],
+    "mat": "mat",
+    "start": [-6, 0, 15],
+    "sections": [
+      { "kind": "line", "to": [-6, 0.1, 13.4], "speed": 1.35, "endSpeed": 1.35, "stance": "walk" },
+      { "kind": "line", "to": [-6, 8, -10.6], "speed": 1.35, "endSpeed": 1.35, "stance": "walk" },
+      { "kind": "line", "to": [-6, 8, -12.7], "speed": 1.35, "endSpeed": 1.35, "stance": "walk" },
+      {
+        "kind": "line",
+        "to": [0, 8, -12.7],
+        "speed": 1.35,
+        "endSpeed": 1.35,
+        "stance": "walk",
+        "laned": true
+      },
+      {
+        "kind": "line",
+        "to": [0, 8, -10.7],
+        "speed": 1.35,
+        "endSpeed": 1,
+        "stance": "walk",
+        "laned": true
+      },
+      { "kind": "gather", "seconds": 1.5, "stance": "slide" },
+      {
+        "kind": "curve",
+        "through": [
+          [0, 7.9, -10.1],
+          [0, 6.3, -7.5],
+          [0, 5.7, -5.9],
+          [0, 4.1, -3.2],
+          [0, 3.5, -1.5],
+          [0, 1.7, 1.6],
+          [0, 0.7, 4.4],
+          [0, 0.4, 7]
+        ],
+        "speed": 1,
+        "endSpeed": 6.6,
+        "stance": "slide",
+        "laned": true,
+        "race": 0.16
+      },
+      {
+        "kind": "line",
+        "to": [0, 0.35, 10.9],
+        "speed": 6.6,
+        "endSpeed": 0.9,
+        "stance": "slide",
+        "laned": true
+      },
+      { "kind": "gather", "seconds": 0.8, "apart": 0.95, "stance": "stand" },
+      {
+        "kind": "line",
+        "to": [0, 0, 12.9],
+        "speed": 1.1,
+        "endSpeed": 1.35,
+        "stance": "walk",
+        "laned": true
+      },
+      { "kind": "line", "to": [3, 0, 13.4], "speed": 1.35, "endSpeed": 1.35, "stance": "walk" },
+      { "kind": "line", "to": [3, 0, 15], "speed": 1.35, "endSpeed": 1.35, "stance": "walk" }
+    ]
+  },
+  "research": { "cost": 60000, "after": ["helter-skelter"] },
+  "light": { "colour": "#cfe8ff", "radius": 13 },
+  "inRain": 0.45,
+  "follow": 3
+}

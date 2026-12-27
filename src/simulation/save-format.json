@@ -1,0 +1,5988 @@
+{
+ "version": 7,
+ "ids": {
+  "rides": [
+   "airship-line",
+   "anchor-drop",
+   "axe-swing",
+   "ball-pit-fort",
+   "balloon-wheel",
+   "banana-boat",
+   "beanstalk",
+   "bee-swings",
+   "bell-ringer",
+   "biplanes",
+   "bouncy-keep",
+   "breakdance-floor",
+   "bug-ball",
+   "bumblebees",
+   "bumper-boats",
+   "bungee-sphere",
+   "butterfly-dome",
+   "cable-cars",
+   "candy-works",
+   "canoe-trail",
+   "castle-wheel",
+   "catapult",
+   "chair-o-planes",
+   "chairlift",
+   "cinema-4d",
+   "clock-pendulum",
+   "cloud-eye",
+   "cog-wheel",
+   "comet-chains",
+   "cyclone-bowl",
+   "deep-sea-dive",
+   "dino-valley",
+   "dodgems",
+   "dragon-keep",
+   "dragon-round",
+   "drop-slide",
+   "enchanted-wood",
+   "fire-engines",
+   "flight-over-peaks",
+   "flying-elephants-of-brass",
+   "frisbee-frenzy",
+   "frog-hopper",
+   "frost-fillies",
+   "fun-house",
+   "gallopers",
+   "ghost-manor",
+   "gliders",
+   "go-karts",
+   "grand-wheel",
+   "gravity-drum",
+   "gyro-disc",
+   "gyroscope",
+   "haunted-walk",
+   "hedge-maze",
+   "helter-skelter",
+   "honey-pots",
+   "hover-pucks",
+   "human-cannon",
+   "ice-cave",
+   "jet-circuit",
+   "jungle-cruise-raft",
+   "jungle-parade",
+   "kite-swings",
+   "land-train",
+   "lantern-wheel",
+   "laser-vault",
+   "lava-drop",
+   "lighthouse-leap",
+   "lily-swings",
+   "log-flume",
+   "loop-swing",
+   "magic-rugs",
+   "magic-show",
+   "mat-racer",
+   "maypole",
+   "mega-claw",
+   "meteor-arm",
+   "mini-diggers",
+   "mini-wheel",
+   "mirror-maze",
+   "monorail",
+   "moon-buggies",
+   "moon-wheel",
+   "mummys-vault",
+   "net-climb",
+   "octopus",
+   "orbiter",
+   "paddle-steamer",
+   "paper-planes",
+   "parachute-tower",
+   "park-railway",
+   "penny-farthings",
+   "pirate-galleon",
+   "pirate-hideout",
+   "piston",
+   "planetarium",
+   "plunge-tower",
+   "pterosaur-perch",
+   "puppet-theatre",
+   "quad-trek",
+   "racing-sim",
+   "river-rapids",
+   "robot-factory",
+   "robot-rodeo",
+   "rocket-drop",
+   "rocking-tug",
+   "rope-bridges",
+   "saucer-squadron",
+   "scrambler",
+   "sea-horses",
+   "sky-flyer",
+   "sky-hammer",
+   "sky-jump",
+   "sky-pedals",
+   "sky-pods",
+   "sky-whales",
+   "snowmobiles",
+   "soft-play-barn",
+   "space-patrol",
+   "splash-battle",
+   "star-steeds",
+   "star-voyager",
+   "stock-cars",
+   "storm-swinger",
+   "stunt-arena",
+   "submarine-sim",
+   "swan-boats",
+   "swan-circle",
+   "teacups",
+   "tilted-cottage",
+   "time-capsule",
+   "top-scan",
+   "tower-swings",
+   "toy-attic",
+   "tractor-trail",
+   "tram",
+   "tube-slide",
+   "tumbler",
+   "tunnel-town",
+   "twin-wheel",
+   "viking-longboat",
+   "vintage-cars",
+   "vortex-tunnel",
+   "waltzer",
+   "water-chute",
+   "wave-swinger",
+   "wave-tank",
+   "whip",
+   "windmill",
+   "zip-line"
+  ],
+  "stalls": [
+   "balloon-stall",
+   "burger-stall",
+   "candyfloss-stall",
+   "chip-stall",
+   "coconut-shy",
+   "coffee-stall",
+   "doughnut-stall",
+   "drinks-stall",
+   "hat-stall",
+   "hook-a-duck",
+   "ice-cream-stall",
+   "mole-mallet",
+   "pizza-stall",
+   "popcorn-stall",
+   "shooting-gallery",
+   "slush-stall",
+   "smoothie-stall",
+   "souvenir-stall",
+   "tea-stall",
+   "umbrella-stall"
+  ],
+  "facilities": [
+   "bench",
+   "bin",
+   "cash-machine",
+   "drinking-fountain",
+   "first-aid",
+   "foot-spa",
+   "help-desk",
+   "lockers",
+   "misting-arch",
+   "park-map",
+   "phone-point",
+   "picnic-table",
+   "quiet-room",
+   "rain-shelter",
+   "recycling-point",
+   "toilets"
+  ],
+  "scenery": [
+   "alien-plant",
+   "astronaut-statue",
+   "bamboo-fence",
+   "banana-plant",
+   "banner-pole",
+   "beached-boat",
+   "bone-fence",
+   "candy-cane-fence",
+   "castle-tower",
+   "castle-wall",
+   "coral-arch",
+   "crows-nest",
+   "crystal-cluster",
+   "dinosaur-skeleton",
+   "firework-battery",
+   "flower-bed",
+   "flower-planter",
+   "giant-anchor",
+   "gingerbread-house",
+   "globe-lamp",
+   "great-sphinx",
+   "hay-and-barrels",
+   "icicle-fence",
+   "iron-brazier",
+   "iron-fence",
+   "jellyfish-lamp",
+   "jungle-totem",
+   "kapok-tree",
+   "knight-statue",
+   "lamp-post",
+   "landing-beacon",
+   "lantern-bollard",
+   "laser-fence",
+   "lily-pond",
+   "market-cart",
+   "moon-buggy",
+   "moon-crater",
+   "moon-rocket",
+   "neon-lamp",
+   "neon-tower",
+   "oak-tree",
+   "obelisk",
+   "palm-tree",
+   "picket-fence",
+   "pine-tree",
+   "planet-globe",
+   "queue-bunting",
+   "queue-lanterns",
+   "queue-screen",
+   "rope-fence",
+   "ruined-columns",
+   "rum-barrels",
+   "satellite-dish",
+   "ship-cannon",
+   "ship-lantern",
+   "ship-rail",
+   "ship-wheel",
+   "siege-catapult",
+   "silver-birch",
+   "skull-rock",
+   "snowman-family",
+   "stone-tiger",
+   "stone-well",
+   "sword-in-stone",
+   "temple-head",
+   "tiki-torch",
+   "topiary",
+   "treasure-chest",
+   "tree-fern",
+   "wagon-fence",
+   "water-tower"
+  ],
+  "blueprints": [
+   "afterburner",
+   "albatross",
+   "barnstormer",
+   "bat-loft",
+   "black-comet",
+   "bumble-loop",
+   "cannon-run",
+   "caterpillar-capers",
+   "cosmic-whirl",
+   "crypt-runner",
+   "crystal-cavern",
+   "dizzy-mouse",
+   "dragon-drift",
+   "dynamite-dash",
+   "falcon-glide",
+   "gold-gulch",
+   "gravity-thief",
+   "hanging-hydra",
+   "ion-burst",
+   "iron-gale",
+   "kraken-splash",
+   "lost-shaft",
+   "monsoon",
+   "neon-maze",
+   "night-talon",
+   "oak-serpent",
+   "old-rattler",
+   "pelican-plunge",
+   "phantom-line",
+   "pips-express",
+   "puffin-flyer",
+   "pulse",
+   "rapids-rocket",
+   "root-ripper",
+   "runaway-ore",
+   "sawmill-sprint",
+   "silver-comet",
+   "sky-manta",
+   "skyline-fury",
+   "slingshot-nova",
+   "snail-trail",
+   "spin-cycle",
+   "teacup-tornado",
+   "tidal-twist",
+   "timber-fang",
+   "top-spinner",
+   "turbine",
+   "vortex-peak",
+   "yeti-hollow",
+   "zephyr"
+  ],
+  "themes": [
+   "candy",
+   "egypt",
+   "jungle",
+   "medieval",
+   "neon-city",
+   "pirate",
+   "prehistoric",
+   "space",
+   "under-the-sea",
+   "wild-west",
+   "winter"
+  ],
+  "scenarios": [
+   "empty-field",
+   "hungry-crowd",
+   "rusty-sands",
+   "the-bank-is-calling",
+   "windy-ridge"
+  ]
+ },
+ "format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+   "mode": {
+    "type": "string",
+    "enum": [
+     "sandbox",
+     "career",
+     "challenge"
+    ]
+   },
+   "challenge": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "scenario": {
+        "type": "string",
+        "maxLength": 80,
+        "pattern": "^[a-z][a-z0-9-]*$"
+       },
+       "outcome": {
+        "type": "string",
+        "enum": [
+         "playing",
+         "won",
+         "lost"
+        ]
+       },
+       "endedAt": {
+        "anyOf": [
+         {
+          "type": "integer",
+          "minimum": -1000000000,
+          "maximum": 10000000000
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "scenario",
+       "outcome",
+       "endedAt"
+      ],
+      "additionalProperties": false
+     },
+     {
+      "type": "null"
+     }
+    ]
+   },
+   "name": {
+    "type": "string",
+    "maxLength": 200
+   },
+   "step": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 1000000000
+   },
+   "random": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 4294967295
+   },
+   "speed": {
+    "type": "string",
+    "enum": [
+     "paused",
+     "normal",
+     "fast",
+     "very fast"
+    ]
+   },
+   "open": {
+    "type": "boolean"
+   },
+   "money": {
+    "type": "integer",
+    "minimum": -10000000000000,
+    "maximum": 10000000000000
+   },
+   "unlimitedMoney": {
+    "type": "boolean"
+   },
+   "loan": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 10000000000000
+   },
+   "belowSince": {
+    "anyOf": [
+     {
+      "type": "integer",
+      "minimum": -1000000000,
+      "maximum": 10000000000
+     },
+     {
+      "type": "null"
+     }
+    ]
+   },
+   "failed": {
+    "type": "boolean"
+   },
+   "research": {
+    "type": "object",
+    "properties": {
+     "budget": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10000000000000
+     },
+     "current": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 80,
+        "pattern": "^[a-z][a-z0-9-]*$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "spent": {
+      "type": "object",
+      "propertyNames": {
+       "type": "string",
+       "maxLength": 80,
+       "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "additionalProperties": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10000000000000
+      }
+     },
+     "done": {
+      "maxItems": 1000,
+      "type": "array",
+      "items": {
+       "type": "string",
+       "maxLength": 80,
+       "pattern": "^[a-z][a-z0-9-]*$"
+      }
+     }
+    },
+    "required": [
+     "budget",
+     "current",
+     "spent",
+     "done"
+    ],
+    "additionalProperties": false
+   },
+   "weather": {
+    "maxItems": 20,
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "kind": {
+       "type": "string",
+       "enum": [
+        "sunny",
+        "cloudy",
+        "rainy"
+       ]
+      },
+      "until": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      }
+     },
+     "required": [
+      "kind",
+      "until"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "news": {
+    "maxItems": 100,
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "number": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "step": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "kind": {
+       "type": "string",
+       "enum": [
+        "good",
+        "bad",
+        "info"
+       ]
+      },
+      "text": {
+       "type": "string",
+       "maxLength": 400
+      },
+      "about": {
+       "anyOf": [
+        {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000000
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     },
+     "required": [
+      "number",
+      "step",
+      "kind",
+      "text",
+      "about"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "entryPrice": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 1000000
+   },
+   "refusedEntry": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 1000000000
+   },
+   "fastPass": {
+    "type": "object",
+    "properties": {
+     "price": {
+      "anyOf": [
+       {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1000000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "sold": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000000
+     }
+    },
+    "required": [
+     "price",
+     "sold"
+    ],
+    "additionalProperties": false
+   },
+   "event": {
+    "type": "string",
+    "enum": [
+     "calendar",
+     "off",
+     "halloween",
+     "christmas"
+    ]
+   },
+   "fireworks": {
+    "type": "object",
+    "properties": {
+     "nightly": {
+      "type": "boolean"
+     },
+     "until": {
+      "anyOf": [
+       {
+        "type": "integer",
+        "minimum": -1000000000,
+        "maximum": 10000000000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "nightly",
+     "until"
+    ],
+    "additionalProperties": false
+   },
+   "report": {
+    "minItems": 1,
+    "maxItems": 5000,
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "month": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "opening": {
+       "type": "integer",
+       "minimum": -10000000000000,
+       "maximum": 10000000000000
+      },
+      "totals": {
+       "type": "object",
+       "propertyNames": {
+        "type": "string",
+        "enum": [
+         "entry",
+         "passes",
+         "rides",
+         "stalls",
+         "salvage",
+         "borrowed",
+         "building",
+         "land",
+         "running",
+         "wages",
+         "stock",
+         "research",
+         "shows",
+         "interest",
+         "repaid"
+        ]
+       },
+       "additionalProperties": {
+        "type": "integer",
+        "minimum": -10000000000000,
+        "maximum": 10000000000000
+       },
+       "required": [
+        "entry",
+        "passes",
+        "rides",
+        "stalls",
+        "salvage",
+        "borrowed",
+        "building",
+        "land",
+        "running",
+        "wages",
+        "stock",
+        "research",
+        "shows",
+        "interest",
+        "repaid"
+       ]
+      }
+     },
+     "required": [
+      "month",
+      "opening",
+      "totals"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "nextId": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 1000000000
+   },
+   "layoutVersion": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 1000000000
+   },
+   "objects": {
+    "maxItems": 20000,
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "type": "string",
+         "const": "ride"
+        },
+        "id": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000000
+        },
+        "x": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "z": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "level": {
+         "type": "integer",
+         "minimum": -20,
+         "maximum": 40
+        },
+        "rotation": {
+         "type": "number",
+         "enum": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        "open": {
+         "type": "boolean"
+        },
+        "price": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000
+        },
+        "inspectEvery": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000
+        },
+        "definition": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "course": {
+         "maxItems": 200,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "x": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 128
+           },
+           "z": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 128
+           }
+          },
+          "required": [
+           "x",
+           "z"
+          ],
+          "additionalProperties": false
+         }
+        }
+       },
+       "required": [
+        "kind",
+        "id",
+        "x",
+        "z",
+        "level",
+        "rotation",
+        "open",
+        "price",
+        "inspectEvery",
+        "definition"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "type": "string",
+         "const": "stall"
+        },
+        "id": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000000
+        },
+        "x": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "z": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "level": {
+         "type": "integer",
+         "minimum": -20,
+         "maximum": 40
+        },
+        "rotation": {
+         "type": "number",
+         "enum": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        "open": {
+         "type": "boolean"
+        },
+        "price": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000
+        },
+        "definition": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "stock": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000000
+        }
+       },
+       "required": [
+        "kind",
+        "id",
+        "x",
+        "z",
+        "level",
+        "rotation",
+        "open",
+        "price",
+        "definition",
+        "stock"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "type": "string",
+         "const": "facility"
+        },
+        "id": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000000
+        },
+        "x": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "z": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "level": {
+         "type": "integer",
+         "minimum": -20,
+         "maximum": 40
+        },
+        "rotation": {
+         "type": "number",
+         "enum": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        "definition": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        }
+       },
+       "required": [
+        "kind",
+        "id",
+        "x",
+        "z",
+        "level",
+        "rotation",
+        "definition"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "type": "string",
+         "const": "scenery"
+        },
+        "id": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000000
+        },
+        "x": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "z": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "level": {
+         "type": "integer",
+         "minimum": -20,
+         "maximum": 40
+        },
+        "rotation": {
+         "type": "number",
+         "enum": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        "definition": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        }
+       },
+       "required": [
+        "kind",
+        "id",
+        "x",
+        "z",
+        "level",
+        "rotation",
+        "definition"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "type": "string",
+         "const": "coaster"
+        },
+        "id": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000000
+        },
+        "x": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "z": {
+         "type": "integer",
+         "minimum": -64,
+         "maximum": 128
+        },
+        "level": {
+         "type": "integer",
+         "minimum": -20,
+         "maximum": 40
+        },
+        "rotation": {
+         "type": "number",
+         "enum": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        "open": {
+         "type": "boolean"
+        },
+        "price": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000
+        },
+        "inspectEvery": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000
+        },
+        "name": {
+         "type": "string",
+         "maxLength": 200
+        },
+        "style": {
+         "type": "string",
+         "enum": [
+          "wooden",
+          "steel",
+          "launched",
+          "mine",
+          "junior",
+          "inverted",
+          "water",
+          "flying",
+          "spinning",
+          "indoor"
+         ]
+        },
+        "theme": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "station": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "pieces": {
+         "maxItems": 500,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "kind": {
+            "type": "string",
+            "enum": [
+             "station",
+             "track",
+             "lift",
+             "brakes",
+             "close",
+             "launch",
+             "loop",
+             "corkscrew",
+             "barrel-roll"
+            ]
+           },
+           "length": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 120
+           },
+           "turn": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+           },
+           "slope": {
+            "type": "number",
+            "minimum": -80,
+            "maximum": 80
+           },
+           "bank": {
+            "type": "number",
+            "minimum": -80,
+            "maximum": 80
+           },
+           "speed": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 40
+           },
+           "push": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 20
+           },
+           "scene": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+           }
+          },
+          "required": [
+           "kind",
+           "length",
+           "turn",
+           "slope",
+           "bank"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "test": {
+         "anyOf": [
+          {
+           "type": "object",
+           "properties": {
+            "passed": {
+             "type": "boolean"
+            },
+            "problems": {
+             "maxItems": 500,
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "rule": {
+                "type": "string",
+                "enum": [
+                 "missing-station",
+                 "open-circuit",
+                 "track-collision",
+                 "ground",
+                 "object-collision",
+                 "sharp-join",
+                 "stall",
+                 "station-speed",
+                 "g-force"
+                ]
+               },
+               "from": {
+                "type": "number",
+                "minimum": -1000000000,
+                "maximum": 1000000000
+               },
+               "to": {
+                "type": "number",
+                "minimum": -1000000000,
+                "maximum": 1000000000
+               },
+               "explanation": {
+                "type": "string",
+                "maxLength": 400
+               }
+              },
+              "required": [
+               "rule",
+               "from",
+               "to",
+               "explanation"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "ratings": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "excitement": {
+                 "type": "object",
+                 "properties": {
+                  "score": {
+                   "type": "number",
+                   "minimum": 0,
+                   "maximum": 100
+                  },
+                  "reasons": {
+                   "maxItems": 20,
+                   "type": "array",
+                   "items": {
+                    "type": "string",
+                    "maxLength": 400
+                   }
+                  }
+                 },
+                 "required": [
+                  "score",
+                  "reasons"
+                 ],
+                 "additionalProperties": false
+                },
+                "intensity": {
+                 "type": "object",
+                 "properties": {
+                  "score": {
+                   "type": "number",
+                   "minimum": 0,
+                   "maximum": 100
+                  },
+                  "reasons": {
+                   "maxItems": 20,
+                   "type": "array",
+                   "items": {
+                    "type": "string",
+                    "maxLength": 400
+                   }
+                  }
+                 },
+                 "required": [
+                  "score",
+                  "reasons"
+                 ],
+                 "additionalProperties": false
+                },
+                "nausea": {
+                 "type": "object",
+                 "properties": {
+                  "score": {
+                   "type": "number",
+                   "minimum": 0,
+                   "maximum": 100
+                  },
+                  "reasons": {
+                   "maxItems": 20,
+                   "type": "array",
+                   "items": {
+                    "type": "string",
+                    "maxLength": 400
+                   }
+                  }
+                 },
+                 "required": [
+                  "score",
+                  "reasons"
+                 ],
+                 "additionalProperties": false
+                }
+               },
+               "required": [
+                "excitement",
+                "intensity",
+                "nausea"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "seconds": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            }
+           },
+           "required": [
+            "passed",
+            "problems",
+            "ratings",
+            "seconds"
+           ],
+           "additionalProperties": false
+          },
+          {
+           "type": "null"
+          }
+         ]
+        }
+       },
+       "required": [
+        "kind",
+        "id",
+        "x",
+        "z",
+        "level",
+        "rotation",
+        "open",
+        "price",
+        "inspectEvery",
+        "name",
+        "style",
+        "theme",
+        "pieces",
+        "test"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    }
+   },
+   "paths": {
+    "type": "object",
+    "propertyNames": {
+     "type": "string",
+     "pattern": "^\\d{1,9}$"
+    },
+    "additionalProperties": {
+     "type": "object",
+     "properties": {
+      "kind": {
+       "type": "string",
+       "enum": [
+        "path",
+        "queue"
+       ]
+      },
+      "level": {
+       "type": "integer",
+       "minimum": -20,
+       "maximum": 40
+      },
+      "links": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 15
+      }
+     },
+     "required": [
+      "kind",
+      "level",
+      "links"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "land": {
+    "type": "object",
+    "propertyNames": {
+     "type": "string",
+     "pattern": "^\\d{1,9}$"
+    },
+    "additionalProperties": {
+     "type": "object",
+     "properties": {
+      "level": {
+       "type": "integer",
+       "minimum": -4,
+       "maximum": 8
+      },
+      "water": {
+       "type": "boolean"
+      }
+     },
+     "required": [
+      "level",
+      "water"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "zones": {
+    "type": "object",
+    "propertyNames": {
+     "type": "string",
+     "pattern": "^\\d{1,9}$"
+    },
+    "additionalProperties": {
+     "type": "string",
+     "maxLength": 80,
+     "pattern": "^[a-z][a-z0-9-]*$"
+    }
+   },
+   "plots": {
+    "maxItems": 16,
+    "type": "array",
+    "items": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 15
+    }
+   },
+   "history": {
+    "type": "object",
+    "properties": {
+     "undo": {
+      "maxItems": 100,
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "objects": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "before": {
+            "anyOf": [
+             {
+              "oneOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "ride"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "course": {
+                  "maxItems": 200,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "x": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    },
+                    "z": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    }
+                   },
+                   "required": [
+                    "x",
+                    "z"
+                   ],
+                   "additionalProperties": false
+                  }
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "stall"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "stock": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "definition",
+                 "stock"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "facility"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "scenery"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "coaster"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "name": {
+                  "type": "string",
+                  "maxLength": 200
+                 },
+                 "style": {
+                  "type": "string",
+                  "enum": [
+                   "wooden",
+                   "steel",
+                   "launched",
+                   "mine",
+                   "junior",
+                   "inverted",
+                   "water",
+                   "flying",
+                   "spinning",
+                   "indoor"
+                  ]
+                 },
+                 "theme": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "station": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "pieces": {
+                  "maxItems": 500,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "kind": {
+                     "type": "string",
+                     "enum": [
+                      "station",
+                      "track",
+                      "lift",
+                      "brakes",
+                      "close",
+                      "launch",
+                      "loop",
+                      "corkscrew",
+                      "barrel-roll"
+                     ]
+                    },
+                    "length": {
+                     "type": "number",
+                     "minimum": 0,
+                     "maximum": 120
+                    },
+                    "turn": {
+                     "type": "number",
+                     "minimum": -180,
+                     "maximum": 180
+                    },
+                    "slope": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "bank": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "speed": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 40
+                    },
+                    "push": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 20
+                    },
+                    "scene": {
+                     "type": "string",
+                     "pattern": "^[a-z][a-z0-9-]*$"
+                    }
+                   },
+                   "required": [
+                    "kind",
+                    "length",
+                    "turn",
+                    "slope",
+                    "bank"
+                   ],
+                   "additionalProperties": false
+                  }
+                 },
+                 "test": {
+                  "anyOf": [
+                   {
+                    "type": "object",
+                    "properties": {
+                     "passed": {
+                      "type": "boolean"
+                     },
+                     "problems": {
+                      "maxItems": 500,
+                      "type": "array",
+                      "items": {
+                       "type": "object",
+                       "properties": {
+                        "rule": {
+                         "type": "string",
+                         "enum": [
+                          "missing-station",
+                          "open-circuit",
+                          "track-collision",
+                          "ground",
+                          "object-collision",
+                          "sharp-join",
+                          "stall",
+                          "station-speed",
+                          "g-force"
+                         ]
+                        },
+                        "from": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "to": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "explanation": {
+                         "type": "string",
+                         "maxLength": 400
+                        }
+                       },
+                       "required": [
+                        "rule",
+                        "from",
+                        "to",
+                        "explanation"
+                       ],
+                       "additionalProperties": false
+                      }
+                     },
+                     "ratings": {
+                      "anyOf": [
+                       {
+                        "type": "object",
+                        "properties": {
+                         "excitement": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "intensity": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "nausea": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         }
+                        },
+                        "required": [
+                         "excitement",
+                         "intensity",
+                         "nausea"
+                        ],
+                        "additionalProperties": false
+                       },
+                       {
+                        "type": "null"
+                       }
+                      ]
+                     },
+                     "seconds": {
+                      "type": "number",
+                      "minimum": -1000000000,
+                      "maximum": 1000000000
+                     }
+                    },
+                    "required": [
+                     "passed",
+                     "problems",
+                     "ratings",
+                     "seconds"
+                    ],
+                    "additionalProperties": false
+                   },
+                   {
+                    "type": "null"
+                   }
+                  ]
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "name",
+                 "style",
+                 "theme",
+                 "pieces",
+                 "test"
+                ],
+                "additionalProperties": false
+               }
+              ]
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "after": {
+            "anyOf": [
+             {
+              "oneOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "ride"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "course": {
+                  "maxItems": 200,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "x": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    },
+                    "z": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    }
+                   },
+                   "required": [
+                    "x",
+                    "z"
+                   ],
+                   "additionalProperties": false
+                  }
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "stall"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "stock": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "definition",
+                 "stock"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "facility"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "scenery"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "coaster"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "name": {
+                  "type": "string",
+                  "maxLength": 200
+                 },
+                 "style": {
+                  "type": "string",
+                  "enum": [
+                   "wooden",
+                   "steel",
+                   "launched",
+                   "mine",
+                   "junior",
+                   "inverted",
+                   "water",
+                   "flying",
+                   "spinning",
+                   "indoor"
+                  ]
+                 },
+                 "theme": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "station": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "pieces": {
+                  "maxItems": 500,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "kind": {
+                     "type": "string",
+                     "enum": [
+                      "station",
+                      "track",
+                      "lift",
+                      "brakes",
+                      "close",
+                      "launch",
+                      "loop",
+                      "corkscrew",
+                      "barrel-roll"
+                     ]
+                    },
+                    "length": {
+                     "type": "number",
+                     "minimum": 0,
+                     "maximum": 120
+                    },
+                    "turn": {
+                     "type": "number",
+                     "minimum": -180,
+                     "maximum": 180
+                    },
+                    "slope": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "bank": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "speed": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 40
+                    },
+                    "push": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 20
+                    },
+                    "scene": {
+                     "type": "string",
+                     "pattern": "^[a-z][a-z0-9-]*$"
+                    }
+                   },
+                   "required": [
+                    "kind",
+                    "length",
+                    "turn",
+                    "slope",
+                    "bank"
+                   ],
+                   "additionalProperties": false
+                  }
+                 },
+                 "test": {
+                  "anyOf": [
+                   {
+                    "type": "object",
+                    "properties": {
+                     "passed": {
+                      "type": "boolean"
+                     },
+                     "problems": {
+                      "maxItems": 500,
+                      "type": "array",
+                      "items": {
+                       "type": "object",
+                       "properties": {
+                        "rule": {
+                         "type": "string",
+                         "enum": [
+                          "missing-station",
+                          "open-circuit",
+                          "track-collision",
+                          "ground",
+                          "object-collision",
+                          "sharp-join",
+                          "stall",
+                          "station-speed",
+                          "g-force"
+                         ]
+                        },
+                        "from": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "to": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "explanation": {
+                         "type": "string",
+                         "maxLength": 400
+                        }
+                       },
+                       "required": [
+                        "rule",
+                        "from",
+                        "to",
+                        "explanation"
+                       ],
+                       "additionalProperties": false
+                      }
+                     },
+                     "ratings": {
+                      "anyOf": [
+                       {
+                        "type": "object",
+                        "properties": {
+                         "excitement": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "intensity": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "nausea": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         }
+                        },
+                        "required": [
+                         "excitement",
+                         "intensity",
+                         "nausea"
+                        ],
+                        "additionalProperties": false
+                       },
+                       {
+                        "type": "null"
+                       }
+                      ]
+                     },
+                     "seconds": {
+                      "type": "number",
+                      "minimum": -1000000000,
+                      "maximum": 1000000000
+                     }
+                    },
+                    "required": [
+                     "passed",
+                     "problems",
+                     "ratings",
+                     "seconds"
+                    ],
+                    "additionalProperties": false
+                   },
+                   {
+                    "type": "null"
+                   }
+                  ]
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "name",
+                 "style",
+                 "theme",
+                 "pieces",
+                 "test"
+                ],
+                "additionalProperties": false
+               }
+              ]
+             },
+             {
+              "type": "null"
+             }
+            ]
+           }
+          },
+          "required": [
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "paths": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "key": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 20480
+           },
+           "before": {
+            "anyOf": [
+             {
+              "type": "object",
+              "properties": {
+               "kind": {
+                "type": "string",
+                "enum": [
+                 "path",
+                 "queue"
+                ]
+               },
+               "level": {
+                "type": "integer",
+                "minimum": -20,
+                "maximum": 40
+               },
+               "links": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+               }
+              },
+              "required": [
+               "kind",
+               "level",
+               "links"
+              ],
+              "additionalProperties": false
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "after": {
+            "anyOf": [
+             {
+              "type": "object",
+              "properties": {
+               "kind": {
+                "type": "string",
+                "enum": [
+                 "path",
+                 "queue"
+                ]
+               },
+               "level": {
+                "type": "integer",
+                "minimum": -20,
+                "maximum": 40
+               },
+               "links": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+               }
+              },
+              "required": [
+               "kind",
+               "level",
+               "links"
+              ],
+              "additionalProperties": false
+             },
+             {
+              "type": "null"
+             }
+            ]
+           }
+          },
+          "required": [
+           "key",
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "land": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "key": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 20480
+           },
+           "before": {
+            "type": "object",
+            "properties": {
+             "level": {
+              "type": "integer",
+              "minimum": -4,
+              "maximum": 8
+             },
+             "water": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "level",
+             "water"
+            ],
+            "additionalProperties": false
+           },
+           "after": {
+            "type": "object",
+            "properties": {
+             "level": {
+              "type": "integer",
+              "minimum": -4,
+              "maximum": 8
+             },
+             "water": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "level",
+             "water"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "required": [
+           "key",
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "zones": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "key": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 20480
+           },
+           "before": {
+            "anyOf": [
+             {
+              "type": "string",
+              "maxLength": 80,
+              "pattern": "^[a-z][a-z0-9-]*$"
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "after": {
+            "anyOf": [
+             {
+              "type": "string",
+              "maxLength": 80,
+              "pattern": "^[a-z][a-z0-9-]*$"
+             },
+             {
+              "type": "null"
+             }
+            ]
+           }
+          },
+          "required": [
+           "key",
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "money": {
+         "type": "object",
+         "properties": {
+          "category": {
+           "type": "string",
+           "enum": [
+            "entry",
+            "passes",
+            "rides",
+            "stalls",
+            "salvage",
+            "borrowed",
+            "building",
+            "land",
+            "running",
+            "wages",
+            "stock",
+            "research",
+            "shows",
+            "interest",
+            "repaid"
+           ]
+          },
+          "pennies": {
+           "type": "integer",
+           "minimum": -10000000000000,
+           "maximum": 10000000000000
+          }
+         },
+         "required": [
+          "category",
+          "pennies"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "required": [
+        "objects",
+        "paths",
+        "land",
+        "zones",
+        "money"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "redo": {
+      "maxItems": 100,
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "objects": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "before": {
+            "anyOf": [
+             {
+              "oneOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "ride"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "course": {
+                  "maxItems": 200,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "x": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    },
+                    "z": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    }
+                   },
+                   "required": [
+                    "x",
+                    "z"
+                   ],
+                   "additionalProperties": false
+                  }
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "stall"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "stock": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "definition",
+                 "stock"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "facility"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "scenery"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "coaster"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "name": {
+                  "type": "string",
+                  "maxLength": 200
+                 },
+                 "style": {
+                  "type": "string",
+                  "enum": [
+                   "wooden",
+                   "steel",
+                   "launched",
+                   "mine",
+                   "junior",
+                   "inverted",
+                   "water",
+                   "flying",
+                   "spinning",
+                   "indoor"
+                  ]
+                 },
+                 "theme": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "station": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "pieces": {
+                  "maxItems": 500,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "kind": {
+                     "type": "string",
+                     "enum": [
+                      "station",
+                      "track",
+                      "lift",
+                      "brakes",
+                      "close",
+                      "launch",
+                      "loop",
+                      "corkscrew",
+                      "barrel-roll"
+                     ]
+                    },
+                    "length": {
+                     "type": "number",
+                     "minimum": 0,
+                     "maximum": 120
+                    },
+                    "turn": {
+                     "type": "number",
+                     "minimum": -180,
+                     "maximum": 180
+                    },
+                    "slope": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "bank": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "speed": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 40
+                    },
+                    "push": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 20
+                    },
+                    "scene": {
+                     "type": "string",
+                     "pattern": "^[a-z][a-z0-9-]*$"
+                    }
+                   },
+                   "required": [
+                    "kind",
+                    "length",
+                    "turn",
+                    "slope",
+                    "bank"
+                   ],
+                   "additionalProperties": false
+                  }
+                 },
+                 "test": {
+                  "anyOf": [
+                   {
+                    "type": "object",
+                    "properties": {
+                     "passed": {
+                      "type": "boolean"
+                     },
+                     "problems": {
+                      "maxItems": 500,
+                      "type": "array",
+                      "items": {
+                       "type": "object",
+                       "properties": {
+                        "rule": {
+                         "type": "string",
+                         "enum": [
+                          "missing-station",
+                          "open-circuit",
+                          "track-collision",
+                          "ground",
+                          "object-collision",
+                          "sharp-join",
+                          "stall",
+                          "station-speed",
+                          "g-force"
+                         ]
+                        },
+                        "from": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "to": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "explanation": {
+                         "type": "string",
+                         "maxLength": 400
+                        }
+                       },
+                       "required": [
+                        "rule",
+                        "from",
+                        "to",
+                        "explanation"
+                       ],
+                       "additionalProperties": false
+                      }
+                     },
+                     "ratings": {
+                      "anyOf": [
+                       {
+                        "type": "object",
+                        "properties": {
+                         "excitement": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "intensity": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "nausea": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         }
+                        },
+                        "required": [
+                         "excitement",
+                         "intensity",
+                         "nausea"
+                        ],
+                        "additionalProperties": false
+                       },
+                       {
+                        "type": "null"
+                       }
+                      ]
+                     },
+                     "seconds": {
+                      "type": "number",
+                      "minimum": -1000000000,
+                      "maximum": 1000000000
+                     }
+                    },
+                    "required": [
+                     "passed",
+                     "problems",
+                     "ratings",
+                     "seconds"
+                    ],
+                    "additionalProperties": false
+                   },
+                   {
+                    "type": "null"
+                   }
+                  ]
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "name",
+                 "style",
+                 "theme",
+                 "pieces",
+                 "test"
+                ],
+                "additionalProperties": false
+               }
+              ]
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "after": {
+            "anyOf": [
+             {
+              "oneOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "ride"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "course": {
+                  "maxItems": 200,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "x": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    },
+                    "z": {
+                     "type": "integer",
+                     "minimum": -64,
+                     "maximum": 128
+                    }
+                   },
+                   "required": [
+                    "x",
+                    "z"
+                   ],
+                   "additionalProperties": false
+                  }
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "stall"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "stock": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "definition",
+                 "stock"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "facility"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "scenery"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "definition": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "definition"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "object",
+                "properties": {
+                 "kind": {
+                  "type": "string",
+                  "const": "coaster"
+                 },
+                 "id": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                 },
+                 "x": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "z": {
+                  "type": "integer",
+                  "minimum": -64,
+                  "maximum": 128
+                 },
+                 "level": {
+                  "type": "integer",
+                  "minimum": -20,
+                  "maximum": 40
+                 },
+                 "rotation": {
+                  "type": "number",
+                  "enum": [
+                   0,
+                   1,
+                   2,
+                   3
+                  ]
+                 },
+                 "open": {
+                  "type": "boolean"
+                 },
+                 "price": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000
+                 },
+                 "inspectEvery": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                 },
+                 "name": {
+                  "type": "string",
+                  "maxLength": 200
+                 },
+                 "style": {
+                  "type": "string",
+                  "enum": [
+                   "wooden",
+                   "steel",
+                   "launched",
+                   "mine",
+                   "junior",
+                   "inverted",
+                   "water",
+                   "flying",
+                   "spinning",
+                   "indoor"
+                  ]
+                 },
+                 "theme": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "station": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                 },
+                 "pieces": {
+                  "maxItems": 500,
+                  "type": "array",
+                  "items": {
+                   "type": "object",
+                   "properties": {
+                    "kind": {
+                     "type": "string",
+                     "enum": [
+                      "station",
+                      "track",
+                      "lift",
+                      "brakes",
+                      "close",
+                      "launch",
+                      "loop",
+                      "corkscrew",
+                      "barrel-roll"
+                     ]
+                    },
+                    "length": {
+                     "type": "number",
+                     "minimum": 0,
+                     "maximum": 120
+                    },
+                    "turn": {
+                     "type": "number",
+                     "minimum": -180,
+                     "maximum": 180
+                    },
+                    "slope": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "bank": {
+                     "type": "number",
+                     "minimum": -80,
+                     "maximum": 80
+                    },
+                    "speed": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 40
+                    },
+                    "push": {
+                     "type": "number",
+                     "exclusiveMinimum": 0,
+                     "maximum": 20
+                    },
+                    "scene": {
+                     "type": "string",
+                     "pattern": "^[a-z][a-z0-9-]*$"
+                    }
+                   },
+                   "required": [
+                    "kind",
+                    "length",
+                    "turn",
+                    "slope",
+                    "bank"
+                   ],
+                   "additionalProperties": false
+                  }
+                 },
+                 "test": {
+                  "anyOf": [
+                   {
+                    "type": "object",
+                    "properties": {
+                     "passed": {
+                      "type": "boolean"
+                     },
+                     "problems": {
+                      "maxItems": 500,
+                      "type": "array",
+                      "items": {
+                       "type": "object",
+                       "properties": {
+                        "rule": {
+                         "type": "string",
+                         "enum": [
+                          "missing-station",
+                          "open-circuit",
+                          "track-collision",
+                          "ground",
+                          "object-collision",
+                          "sharp-join",
+                          "stall",
+                          "station-speed",
+                          "g-force"
+                         ]
+                        },
+                        "from": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "to": {
+                         "type": "number",
+                         "minimum": -1000000000,
+                         "maximum": 1000000000
+                        },
+                        "explanation": {
+                         "type": "string",
+                         "maxLength": 400
+                        }
+                       },
+                       "required": [
+                        "rule",
+                        "from",
+                        "to",
+                        "explanation"
+                       ],
+                       "additionalProperties": false
+                      }
+                     },
+                     "ratings": {
+                      "anyOf": [
+                       {
+                        "type": "object",
+                        "properties": {
+                         "excitement": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "intensity": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         },
+                         "nausea": {
+                          "type": "object",
+                          "properties": {
+                           "score": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                           },
+                           "reasons": {
+                            "maxItems": 20,
+                            "type": "array",
+                            "items": {
+                             "type": "string",
+                             "maxLength": 400
+                            }
+                           }
+                          },
+                          "required": [
+                           "score",
+                           "reasons"
+                          ],
+                          "additionalProperties": false
+                         }
+                        },
+                        "required": [
+                         "excitement",
+                         "intensity",
+                         "nausea"
+                        ],
+                        "additionalProperties": false
+                       },
+                       {
+                        "type": "null"
+                       }
+                      ]
+                     },
+                     "seconds": {
+                      "type": "number",
+                      "minimum": -1000000000,
+                      "maximum": 1000000000
+                     }
+                    },
+                    "required": [
+                     "passed",
+                     "problems",
+                     "ratings",
+                     "seconds"
+                    ],
+                    "additionalProperties": false
+                   },
+                   {
+                    "type": "null"
+                   }
+                  ]
+                 }
+                },
+                "required": [
+                 "kind",
+                 "id",
+                 "x",
+                 "z",
+                 "level",
+                 "rotation",
+                 "open",
+                 "price",
+                 "inspectEvery",
+                 "name",
+                 "style",
+                 "theme",
+                 "pieces",
+                 "test"
+                ],
+                "additionalProperties": false
+               }
+              ]
+             },
+             {
+              "type": "null"
+             }
+            ]
+           }
+          },
+          "required": [
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "paths": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "key": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 20480
+           },
+           "before": {
+            "anyOf": [
+             {
+              "type": "object",
+              "properties": {
+               "kind": {
+                "type": "string",
+                "enum": [
+                 "path",
+                 "queue"
+                ]
+               },
+               "level": {
+                "type": "integer",
+                "minimum": -20,
+                "maximum": 40
+               },
+               "links": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+               }
+              },
+              "required": [
+               "kind",
+               "level",
+               "links"
+              ],
+              "additionalProperties": false
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "after": {
+            "anyOf": [
+             {
+              "type": "object",
+              "properties": {
+               "kind": {
+                "type": "string",
+                "enum": [
+                 "path",
+                 "queue"
+                ]
+               },
+               "level": {
+                "type": "integer",
+                "minimum": -20,
+                "maximum": 40
+               },
+               "links": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+               }
+              },
+              "required": [
+               "kind",
+               "level",
+               "links"
+              ],
+              "additionalProperties": false
+             },
+             {
+              "type": "null"
+             }
+            ]
+           }
+          },
+          "required": [
+           "key",
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "land": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "key": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 20480
+           },
+           "before": {
+            "type": "object",
+            "properties": {
+             "level": {
+              "type": "integer",
+              "minimum": -4,
+              "maximum": 8
+             },
+             "water": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "level",
+             "water"
+            ],
+            "additionalProperties": false
+           },
+           "after": {
+            "type": "object",
+            "properties": {
+             "level": {
+              "type": "integer",
+              "minimum": -4,
+              "maximum": 8
+             },
+             "water": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "level",
+             "water"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "required": [
+           "key",
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "zones": {
+         "maxItems": 20000,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "key": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 20480
+           },
+           "before": {
+            "anyOf": [
+             {
+              "type": "string",
+              "maxLength": 80,
+              "pattern": "^[a-z][a-z0-9-]*$"
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "after": {
+            "anyOf": [
+             {
+              "type": "string",
+              "maxLength": 80,
+              "pattern": "^[a-z][a-z0-9-]*$"
+             },
+             {
+              "type": "null"
+             }
+            ]
+           }
+          },
+          "required": [
+           "key",
+           "before",
+           "after"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "money": {
+         "type": "object",
+         "properties": {
+          "category": {
+           "type": "string",
+           "enum": [
+            "entry",
+            "passes",
+            "rides",
+            "stalls",
+            "salvage",
+            "borrowed",
+            "building",
+            "land",
+            "running",
+            "wages",
+            "stock",
+            "research",
+            "shows",
+            "interest",
+            "repaid"
+           ]
+          },
+          "pennies": {
+           "type": "integer",
+           "minimum": -10000000000000,
+           "maximum": 10000000000000
+          }
+         },
+         "required": [
+          "category",
+          "pennies"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "required": [
+        "objects",
+        "paths",
+        "land",
+        "zones",
+        "money"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "undo",
+     "redo"
+    ],
+    "additionalProperties": false
+   },
+   "attractions": {
+    "type": "object",
+    "propertyNames": {
+     "type": "string",
+     "pattern": "^\\d{1,9}$"
+    },
+    "additionalProperties": {
+     "type": "object",
+     "properties": {
+      "phase": {
+       "type": "string",
+       "enum": [
+        "loading",
+        "running",
+        "unloading",
+        "testing",
+        "broken",
+        "inspecting"
+       ]
+      },
+      "since": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "lastBoarding": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "queue": {
+       "maxItems": 2100,
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "who": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "at": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         }
+        },
+        "required": [
+         "who",
+         "at"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "riders": {
+       "maxItems": 2100,
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "who": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "since": {
+          "type": "integer",
+          "minimum": -1000000000,
+          "maximum": 10000000000
+         },
+         "seated": {
+          "type": "boolean"
+         }
+        },
+        "required": [
+         "who",
+         "seat",
+         "since",
+         "seated"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "cycles": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "train": {
+       "anyOf": [
+        {
+         "type": "object",
+         "properties": {
+          "distance": {
+           "type": "number",
+           "minimum": -1000000000,
+           "maximum": 1000000000
+          },
+          "speed": {
+           "type": "number",
+           "minimum": -1000000000,
+           "maximum": 1000000000
+          },
+          "acceleration": {
+           "type": "number",
+           "minimum": -1000000000,
+           "maximum": 1000000000
+          },
+          "phase": {
+           "type": "string",
+           "enum": [
+            "parked",
+            "running"
+           ]
+          },
+          "stalled": {
+           "type": "boolean"
+          },
+          "lapsCompleted": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 1000000000
+          },
+          "gForces": {
+           "maxItems": 40,
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "vertical": {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+             },
+             "sideways": {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+             },
+             "forward": {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+             }
+            },
+            "required": [
+             "vertical",
+             "sideways",
+             "forward"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "distance",
+          "speed",
+          "acceleration",
+          "phase",
+          "stalled",
+          "lapsCompleted",
+          "gForces"
+         ],
+         "additionalProperties": false
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "test": {
+       "anyOf": [
+        {
+         "type": "object",
+         "properties": {
+          "train": {
+           "type": "object",
+           "properties": {
+            "distance": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            },
+            "speed": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            },
+            "acceleration": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            },
+            "phase": {
+             "type": "string",
+             "enum": [
+              "parked",
+              "running"
+             ]
+            },
+            "stalled": {
+             "type": "boolean"
+            },
+            "lapsCompleted": {
+             "type": "integer",
+             "minimum": 0,
+             "maximum": 1000000000
+            },
+            "gForces": {
+             "maxItems": 40,
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "vertical": {
+                "type": "number",
+                "minimum": -1000000000,
+                "maximum": 1000000000
+               },
+               "sideways": {
+                "type": "number",
+                "minimum": -1000000000,
+                "maximum": 1000000000
+               },
+               "forward": {
+                "type": "number",
+                "minimum": -1000000000,
+                "maximum": 1000000000
+               }
+              },
+              "required": [
+               "vertical",
+               "sideways",
+               "forward"
+              ],
+              "additionalProperties": false
+             }
+            }
+           },
+           "required": [
+            "distance",
+            "speed",
+            "acceleration",
+            "phase",
+            "stalled",
+            "lapsCompleted",
+            "gForces"
+           ],
+           "additionalProperties": false
+          },
+          "steps": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 1000000000
+          },
+          "problems": {
+           "maxItems": 500,
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "rule": {
+              "type": "string",
+              "enum": [
+               "missing-station",
+               "open-circuit",
+               "track-collision",
+               "ground",
+               "object-collision",
+               "sharp-join",
+               "stall",
+               "station-speed",
+               "g-force"
+              ]
+             },
+             "from": {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+             },
+             "to": {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+             },
+             "explanation": {
+              "type": "string",
+              "maxLength": 400
+             }
+            },
+            "required": [
+             "rule",
+             "from",
+             "to",
+             "explanation"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "figures": {
+           "type": "object",
+           "properties": {
+            "topSpeed": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            },
+            "mostVerticalG": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            },
+            "leastVerticalG": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            },
+            "mostSidewaysG": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            },
+            "airtime": {
+             "type": "number",
+             "minimum": -1000000000,
+             "maximum": 1000000000
+            }
+           },
+           "required": [
+            "topSpeed",
+            "mostVerticalG",
+            "leastVerticalG",
+            "mostSidewaysG",
+            "airtime"
+           ],
+           "additionalProperties": false
+          },
+          "finished": {
+           "type": "boolean"
+          }
+         },
+         "required": [
+          "train",
+          "steps",
+          "problems",
+          "figures",
+          "finished"
+         ],
+         "additionalProperties": false
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "refused": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "reliability": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 100
+      },
+      "hold": {
+       "anyOf": [
+        {
+         "type": "string",
+         "enum": [
+          "fault",
+          "inspection"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "builtAt": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "inspectedAt": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "breakdowns": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "busy": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "lever": {
+       "anyOf": [
+        {
+         "type": "object",
+         "properties": {
+          "seat": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 1000000000
+          },
+          "value": {
+           "type": "number",
+           "minimum": -1000000000,
+           "maximum": 1000000000
+          }
+         },
+         "required": [
+          "seat",
+          "value"
+         ],
+         "additionalProperties": false
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "cars": {
+       "anyOf": [
+        {
+         "maxItems": 100,
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "x": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "z": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "heading": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "speed": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "pushX": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "pushZ": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "progress": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "steer": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           },
+           "mood": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           }
+          },
+          "required": [
+           "x",
+           "z",
+           "heading",
+           "speed",
+           "pushX",
+           "pushZ",
+           "progress",
+           "steer",
+           "mood"
+          ],
+          "additionalProperties": false
+         }
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     },
+     "required": [
+      "phase",
+      "since",
+      "lastBoarding",
+      "queue",
+      "riders",
+      "cycles",
+      "train",
+      "test",
+      "refused",
+      "reliability",
+      "hold",
+      "builtAt",
+      "inspectedAt",
+      "breakdowns",
+      "busy",
+      "lever",
+      "cars"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "stalls": {
+    "type": "object",
+    "propertyNames": {
+     "type": "string",
+     "pattern": "^\\d{1,9}$"
+    },
+    "additionalProperties": {
+     "type": "object",
+     "properties": {
+      "queue": {
+       "maxItems": 2100,
+       "type": "array",
+       "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1000000000
+       }
+      },
+      "serving": {
+       "anyOf": [
+        {
+         "type": "integer",
+         "minimum": -1000000000,
+         "maximum": 10000000000
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "sold": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "refused": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "stock": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "takings": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10000000000000
+      },
+      "costs": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10000000000000
+      },
+      "passed": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      }
+     },
+     "required": [
+      "queue",
+      "serving",
+      "sold",
+      "refused",
+      "stock",
+      "takings",
+      "costs",
+      "passed"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "facilities": {
+    "type": "object",
+    "propertyNames": {
+     "type": "string",
+     "pattern": "^\\d{1,9}$"
+    },
+    "additionalProperties": {
+     "type": "object",
+     "properties": {
+      "users": {
+       "maxItems": 2100,
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "who": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "place": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "since": {
+          "anyOf": [
+           {
+            "type": "integer",
+            "minimum": -1000000000,
+            "maximum": 10000000000
+           },
+           {
+            "type": "null"
+           }
+          ]
+         }
+        },
+        "required": [
+         "who",
+         "place",
+         "since"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "used": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "rubbish": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      }
+     },
+     "required": [
+      "users",
+      "used",
+      "rubbish"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "litter": {
+    "type": "object",
+    "propertyNames": {
+     "type": "string",
+     "pattern": "^\\d{1,9}$"
+    },
+    "additionalProperties": {
+     "type": "object",
+     "properties": {
+      "litter": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "sick": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      }
+     },
+     "required": [
+      "litter",
+      "sick"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "staff": {
+    "maxItems": 100,
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "x": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "y": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "z": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "heading": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "walked": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "tile": {
+       "type": "integer",
+       "minimum": -64,
+       "maximum": 20480
+      },
+      "previous": {
+       "type": "integer",
+       "minimum": -64,
+       "maximum": 20480
+      },
+      "route": {
+       "maxItems": 400,
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "x": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "y": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "z": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         }
+        },
+        "required": [
+         "x",
+         "y",
+         "z"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "pace": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 20
+      },
+      "role": {
+       "type": "string",
+       "enum": [
+        "mechanic",
+        "cleaner",
+        "entertainer"
+       ]
+      },
+      "act": {
+       "anyOf": [
+        {
+         "type": "string",
+         "enum": [
+          "bear",
+          "clown",
+          "jester",
+          "magician",
+          "pirate",
+          "fairy",
+          "robot",
+          "astronaut",
+          "dinosaur",
+          "penguin",
+          "lion",
+          "superhero",
+          "wizard",
+          "cowboy",
+          "one-man-band",
+          "scarecrow",
+          "unicorn",
+          "snowman",
+          "knight",
+          "bee"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "activity": {
+       "type": "string",
+       "enum": [
+        "walking",
+        "working"
+       ]
+      },
+      "task": {
+       "anyOf": [
+        {
+         "oneOf": [
+          {
+           "type": "object",
+           "properties": {
+            "kind": {
+             "type": "string",
+             "enum": [
+              "repair",
+              "inspect",
+              "empty"
+             ]
+            },
+            "id": {
+             "type": "integer",
+             "minimum": 0,
+             "maximum": 1000000000
+            }
+           },
+           "required": [
+            "kind",
+            "id"
+           ],
+           "additionalProperties": false
+          },
+          {
+           "type": "object",
+           "properties": {
+            "kind": {
+             "type": "string",
+             "const": "clean"
+            },
+            "tile": {
+             "type": "integer",
+             "minimum": -64,
+             "maximum": 20480
+            }
+           },
+           "required": [
+            "kind",
+            "tile"
+           ],
+           "additionalProperties": false
+          },
+          {
+           "type": "object",
+           "properties": {
+            "kind": {
+             "type": "string",
+             "const": "perform"
+            },
+            "tile": {
+             "type": "integer",
+             "minimum": -64,
+             "maximum": 20480
+            }
+           },
+           "required": [
+            "kind",
+            "tile"
+           ],
+           "additionalProperties": false
+          }
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "since": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "area": {
+       "anyOf": [
+        {
+         "type": "object",
+         "properties": {
+          "from": {
+           "type": "object",
+           "properties": {
+            "x": {
+             "type": "integer",
+             "minimum": -64,
+             "maximum": 128
+            },
+            "z": {
+             "type": "integer",
+             "minimum": -64,
+             "maximum": 128
+            }
+           },
+           "required": [
+            "x",
+            "z"
+           ],
+           "additionalProperties": false
+          },
+          "to": {
+           "type": "object",
+           "properties": {
+            "x": {
+             "type": "integer",
+             "minimum": -64,
+             "maximum": 128
+            },
+            "z": {
+             "type": "integer",
+             "minimum": -64,
+             "maximum": 128
+            }
+           },
+           "required": [
+            "x",
+            "z"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "from",
+          "to"
+         ],
+         "additionalProperties": false
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "hiredAt": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "paidUntil": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      }
+     },
+     "required": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "heading",
+      "walked",
+      "tile",
+      "previous",
+      "route",
+      "pace",
+      "role",
+      "act",
+      "activity",
+      "task",
+      "since",
+      "area",
+      "hiredAt",
+      "paidUntil"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "nextStaff": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 1000000000
+   },
+   "visitors": {
+    "maxItems": 2000,
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "x": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "y": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "z": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "heading": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "walked": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "tile": {
+       "type": "integer",
+       "minimum": -64,
+       "maximum": 20480
+      },
+      "previous": {
+       "type": "integer",
+       "minimum": -64,
+       "maximum": 20480
+      },
+      "route": {
+       "maxItems": 400,
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "x": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "y": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "z": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         }
+        },
+        "required": [
+         "x",
+         "y",
+         "z"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "pace": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 20
+      },
+      "activity": {
+       "type": "string",
+       "enum": [
+        "arriving",
+        "walking",
+        "returning",
+        "queueing",
+        "boarding",
+        "riding",
+        "alighting",
+        "buying",
+        "using",
+        "sitting",
+        "inside",
+        "departing"
+       ]
+      },
+      "goal": {
+       "oneOf": [
+        {
+         "type": "object",
+         "properties": {
+          "kind": {
+           "type": "string",
+           "const": "wander"
+          }
+         },
+         "required": [
+          "kind"
+         ],
+         "additionalProperties": false
+        },
+        {
+         "type": "object",
+         "properties": {
+          "kind": {
+           "type": "string",
+           "enum": [
+            "attraction",
+            "stall",
+            "facility"
+           ]
+          },
+          "id": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 1000000000
+          }
+         },
+         "required": [
+          "kind",
+          "id"
+         ],
+         "additionalProperties": false
+        },
+        {
+         "type": "object",
+         "properties": {
+          "kind": {
+           "type": "string",
+           "const": "home"
+          }
+         },
+         "required": [
+          "kind"
+         ],
+         "additionalProperties": false
+        }
+       ]
+      },
+      "money": {
+       "type": "integer",
+       "minimum": -10000000000000,
+       "maximum": 10000000000000
+      },
+      "generosity": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "happiness": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 100
+      },
+      "needs": {
+       "type": "object",
+       "properties": {
+        "hunger": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "thirst": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "tiredness": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "nausea": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "toilet": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 100
+        }
+       },
+       "required": [
+        "hunger",
+        "thirst",
+        "tiredness",
+        "nausea",
+        "toilet"
+       ],
+       "additionalProperties": false
+      },
+      "thoughts": {
+       "maxItems": 20,
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "kind": {
+          "type": "string",
+          "enum": [
+           "hungry",
+           "thirsty",
+           "tired",
+           "needs-toilet",
+           "ill",
+           "no-food",
+           "no-drink",
+           "no-toilet",
+           "no-bench",
+           "no-bin",
+           "no-first-aid",
+           "no-map",
+           "found-map",
+           "litter",
+           "sick",
+           "great-ride",
+           "too-intense",
+           "too-gentle",
+           "nothing-for-me",
+           "too-dear",
+           "long-queue",
+           "gave-up",
+           "broken",
+           "sold-out",
+           "treat",
+           "won",
+           "nearly-won",
+           "keepsake",
+           "entertained",
+           "fireworks",
+           "overtaken",
+           "wet",
+           "leaving"
+          ]
+         },
+         "about": {
+          "type": "string",
+          "maxLength": 200
+         },
+         "step": {
+          "type": "integer",
+          "minimum": -1000000000,
+          "maximum": 10000000000
+         }
+        },
+        "required": [
+         "kind",
+         "about",
+         "step"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "likes": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "tolerance": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "patience": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "waited": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "entertainedAt": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "knowsPark": {
+       "type": "boolean"
+      },
+      "dropAt": {
+       "anyOf": [
+        {
+         "type": "integer",
+         "minimum": -1000000000,
+         "maximum": 10000000000
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "goHomeAt": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "chooseAt": {
+       "type": "integer",
+       "minimum": -1000000000,
+       "maximum": 10000000000
+      },
+      "lastRide": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      },
+      "carrying": {
+       "anyOf": [
+        {
+         "type": "object",
+         "properties": {
+          "product": {
+           "type": "string",
+           "maxLength": 80,
+           "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "until": {
+           "type": "integer",
+           "minimum": -1000000000,
+           "maximum": 10000000000
+          }
+         },
+         "required": [
+          "product",
+          "until"
+         ],
+         "additionalProperties": false
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "keeps": {
+       "type": "object",
+       "properties": {
+        "arm": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "head": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "balloon": {
+         "type": "string",
+         "maxLength": 80,
+         "pattern": "^[a-z][a-z0-9-]*$"
+        }
+       },
+       "additionalProperties": false
+      },
+      "fastPass": {
+       "type": "boolean"
+      },
+      "games": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000000
+      }
+     },
+     "required": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "heading",
+      "walked",
+      "tile",
+      "previous",
+      "route",
+      "pace",
+      "activity",
+      "goal",
+      "money",
+      "generosity",
+      "happiness",
+      "needs",
+      "thoughts",
+      "likes",
+      "tolerance",
+      "patience",
+      "waited",
+      "entertainedAt",
+      "knowsPark",
+      "dropAt",
+      "goHomeAt",
+      "chooseAt",
+      "lastRide",
+      "carrying",
+      "keeps",
+      "fastPass",
+      "games"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "nextVisitor": {
+    "type": "integer",
+    "minimum": 0,
+    "maximum": 1000000000
+   },
+   "avatar": {
+    "oneOf": [
+     {
+      "type": "object",
+      "properties": {
+       "status": {
+        "type": "string",
+        "const": "walking"
+       }
+      },
+      "required": [
+       "status"
+      ],
+      "additionalProperties": false
+     },
+     {
+      "type": "object",
+      "properties": {
+       "status": {
+        "type": "string",
+        "const": "queueing"
+       },
+       "attraction": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1000000000
+       },
+       "seat": {
+        "type": "string",
+        "enum": [
+         "front",
+         "back"
+        ]
+       }
+      },
+      "required": [
+       "status",
+       "attraction",
+       "seat"
+      ],
+      "additionalProperties": false
+     },
+     {
+      "type": "object",
+      "properties": {
+       "status": {
+        "type": "string",
+        "const": "riding"
+       },
+       "attraction": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1000000000
+       },
+       "seat": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1000000000
+       }
+      },
+      "required": [
+       "status",
+       "attraction",
+       "seat"
+      ],
+      "additionalProperties": false
+     }
+    ]
+   },
+   "steering": {
+    "type": "object",
+    "properties": {
+     "right": {
+      "type": "number",
+      "minimum": -1,
+      "maximum": 1
+     },
+     "ahead": {
+      "type": "number",
+      "minimum": -1,
+      "maximum": 1
+     }
+    },
+    "required": [
+     "right",
+     "ahead"
+    ],
+    "additionalProperties": false
+   },
+   "avatarItems": {
+    "type": "object",
+    "properties": {
+     "hand": {
+      "type": "object",
+      "properties": {
+       "product": {
+        "type": "string",
+        "maxLength": 80,
+        "pattern": "^[a-z][a-z0-9-]*$"
+       },
+       "bites": {
+        "anyOf": [
+         {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "product",
+       "bites"
+      ],
+      "additionalProperties": false
+     },
+     "arm": {
+      "type": "object",
+      "properties": {
+       "product": {
+        "type": "string",
+        "maxLength": 80,
+        "pattern": "^[a-z][a-z0-9-]*$"
+       },
+       "bites": {
+        "anyOf": [
+         {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "product",
+       "bites"
+      ],
+      "additionalProperties": false
+     },
+     "head": {
+      "type": "object",
+      "properties": {
+       "product": {
+        "type": "string",
+        "maxLength": 80,
+        "pattern": "^[a-z][a-z0-9-]*$"
+       },
+       "bites": {
+        "anyOf": [
+         {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "product",
+       "bites"
+      ],
+      "additionalProperties": false
+     },
+     "balloon": {
+      "type": "object",
+      "properties": {
+       "product": {
+        "type": "string",
+        "maxLength": 80,
+        "pattern": "^[a-z][a-z0-9-]*$"
+       },
+       "bites": {
+        "anyOf": [
+         {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "product",
+       "bites"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "required": [
+   "mode",
+   "challenge",
+   "name",
+   "step",
+   "random",
+   "speed",
+   "open",
+   "money",
+   "unlimitedMoney",
+   "loan",
+   "belowSince",
+   "failed",
+   "research",
+   "weather",
+   "news",
+   "entryPrice",
+   "refusedEntry",
+   "fastPass",
+   "event",
+   "fireworks",
+   "report",
+   "nextId",
+   "layoutVersion",
+   "objects",
+   "paths",
+   "land",
+   "zones",
+   "plots",
+   "history",
+   "attractions",
+   "stalls",
+   "facilities",
+   "litter",
+   "staff",
+   "nextStaff",
+   "visitors",
+   "nextVisitor",
+   "avatar",
+   "steering",
+   "avatarItems"
+  ],
+  "additionalProperties": false
+ }
+}

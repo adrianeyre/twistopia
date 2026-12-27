@@ -1,0 +1,326 @@
+{
+  "id": "rapids-rocket",
+  "name": "Rapids Rocket",
+  "description": "Three, two, one, splash! A rocket boat blasts off twice, and takes a short cut under the launch pad.",
+  "style": "water",
+  "theme": {
+    "car": "rapids-rocket-car",
+    "station": "rapids-rocket-station",
+    "track": {
+      "rails": "#e2382c",
+      "body": "#eef2f5",
+      "ties": "#2f55a8",
+      "supports": "#d3dbe2",
+      "braces": "#9fb0c0",
+      "lights": "#ffe3b0",
+      "launch": "#ffc21f"
+    },
+    "scenes": {
+      "rocket": {
+        "kind": "model",
+        "model": "rapids-rocket-pad",
+        "width": 14,
+        "length": 16,
+        "height": 24,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 2308300,
+  "runningCost": 1013,
+  "price": 1400,
+  "excitement": 6.7,
+  "intensity": 5.4,
+  "nausea": 3.2,
+  "colour": "#e2382c",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 26,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 19
+    },
+    {
+      "kind": "track",
+      "length": 11.6,
+      "turn": 0,
+      "slope": 36,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.1,
+      "turn": 0,
+      "slope": 36,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.5,
+      "turn": 0,
+      "slope": -36,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.5,
+      "turn": 0,
+      "slope": -36,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 38.7,
+      "turn": -90,
+      "slope": 3,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 32.9,
+      "turn": -90,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.1,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 22,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 20,
+      "scene": "rocket"
+    },
+    {
+      "kind": "track",
+      "length": 11.4,
+      "turn": 0,
+      "slope": 32,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.3,
+      "turn": 0,
+      "slope": 32,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 39
+    },
+    {
+      "kind": "track",
+      "length": 28.3,
+      "turn": 180,
+      "slope": -3,
+      "bank": 39
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 19.9,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.7,
+      "turn": 0,
+      "slope": 18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 46.5,
+      "turn": -180,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 45.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 45.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 14.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 25.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": -30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": -30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -18
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -18
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 220000,
+    "after": ["kraken-splash", "launched"]
+  }
+}

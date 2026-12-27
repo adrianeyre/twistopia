@@ -1,0 +1,45 @@
+{
+  "id": "slush-stall",
+  "name": "Slush Igloo",
+  "description": "Icy fruit slush for hot days. Hardly anybody wants one in the rain.",
+  "model": "slush-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.6,
+  "cost": 60000,
+  "runningCost": 65,
+  "colour": "#4bb7d8",
+  "serviceSeconds": 3,
+  "product": {
+    "kind": "drink",
+    "name": "Slush",
+    "cost": 45,
+    "price": 350,
+    "worth": 410,
+    "model": "slush",
+    "lasts": 50,
+    "bites": 6,
+    "satisfies": {
+      "hunger": 4,
+      "thirst": 50,
+      "toilet": -6
+    },
+    "delight": 3,
+    "demand": {
+      "sunny": 1.9,
+      "cloudy": 0.9,
+      "rainy": 0.3
+    },
+    "stock": 50
+  },
+  "research": {
+    "cost": 17000,
+    "after": ["drinks-stall"]
+  },
+  "light": {
+    "colour": "#bfeaff",
+    "radius": 6
+  }
+}

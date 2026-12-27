@@ -1,0 +1,103 @@
+{
+  "id": "waltzer",
+  "name": "Waltzer",
+  "description": "Tubs that whirl over the hills as the floor goes round. The louder you scream, the faster they spin.",
+  "engine": "spinner",
+  "model": "waltzer",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 7.6,
+  "capacity": 30,
+  "duration": 70,
+  "cost": 560000,
+  "runningCost": 300,
+  "price": 750,
+  "excitement": 5.6,
+  "intensity": 5.2,
+  "nausea": 6.4,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#7a2a86",
+  "motion": {
+    "easeSeconds": 9,
+    "stages": [
+      {
+        "part": "deck",
+        "count": 1,
+        "radius": 0,
+        "height": 0.55,
+        "turns": 9
+      },
+      {
+        "part": "board",
+        "count": 10,
+        "radius": 4.3,
+        "height": 0.1,
+        "turns": 0,
+        "hills": {
+          "count": 3,
+          "height": 0.62
+        }
+      },
+      {
+        "part": "car",
+        "shapes": 5,
+        "count": 1,
+        "radius": 0,
+        "height": 0.1,
+        "turns": -10,
+        "sway": {
+          "degrees": 110,
+          "times": 11
+        },
+        "space": {
+          "radius": 1.2,
+          "below": 0.05,
+          "above": 1.6
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.526,
+        "y": 0.5,
+        "z": 0.329,
+        "faces": -58
+      },
+      {
+        "x": 0.0,
+        "y": 0.5,
+        "z": 0.62,
+        "faces": 0
+      },
+      {
+        "x": 0.526,
+        "y": 0.5,
+        "z": 0.329,
+        "faces": 58
+      }
+    ],
+    "bounds": {
+      "inner": 1.6,
+      "outer": 6,
+      "floor": 0.5
+    }
+  },
+  "research": {
+    "cost": 60000,
+    "after": ["teacups"]
+  },
+  "light": {
+    "colour": "#ffc9e2",
+    "radius": 12
+  },
+  "inRain": 0.85
+}

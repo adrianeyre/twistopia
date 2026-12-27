@@ -1,0 +1,18 @@
+{
+  "id": "neon-tower",
+  "name": "Neon Tower",
+  "description": "Lit signs climb a dark tower: a bowl of noodles, a cat and an arrow to who knows where.",
+  "model": "neon-tower",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 10.6,
+  "cost": 38000,
+  "colour": "#ff3fa4",
+  "placing": "ground",
+  "light": {
+    "colour": "#ff7ad0",
+    "radius": 9
+  }
+}

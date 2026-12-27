@@ -1,0 +1,204 @@
+{
+  "id": "water-chute",
+  "name": "Water Chute",
+  "description": "A grand old boat for twelve climbs to the pavilion, then skims down the chute into the lagoon.",
+  "engine": "water",
+  "model": "water-chute",
+  "size": {
+    "width": 8,
+    "depth": 12
+  },
+  "height": 17.5,
+  "capacity": 48,
+  "duration": 41,
+  "cost": 1760000,
+  "runningCost": 610,
+  "price": 800,
+  "excitement": 6.6,
+  "intensity": 5.4,
+  "nausea": 2.6,
+  "entrance": {
+    "x": 1,
+    "z": 12
+  },
+  "exit": {
+    "x": 4,
+    "z": 12
+  },
+  "colour": "#c9463d",
+  "motion": {
+    "interval": 12,
+    "boarding": 7.4,
+    "boats": 4,
+    "halfWidth": 1.6,
+    "course": [
+      {
+        "x": -1.6,
+        "y": 0.7,
+        "z": 13,
+        "radius": 0,
+        "speed": 1.8,
+        "change": 1.2
+      },
+      {
+        "x": -8.8,
+        "y": 0.7,
+        "z": 13,
+        "radius": 4.6,
+        "speed": 1.8
+      },
+      {
+        "x": -8.8,
+        "y": 0.7,
+        "z": 6.8,
+        "radius": 4,
+        "speed": 1.5,
+        "lift": true
+      },
+      {
+        "x": -8.8,
+        "y": 10.2,
+        "z": -9.4,
+        "radius": 4,
+        "speed": 2
+      },
+      {
+        "x": -8.8,
+        "y": 10.16,
+        "z": -14.8,
+        "radius": 3.8,
+        "speed": 2
+      },
+      {
+        "x": 4.6,
+        "y": 10.1,
+        "z": -14.8,
+        "radius": 3.8,
+        "speed": 2.1
+      },
+      {
+        "x": 4.6,
+        "y": 10,
+        "z": -9.8,
+        "radius": 3.2,
+        "speed": 11.5,
+        "change": 6.4
+      },
+      {
+        "x": 4.6,
+        "y": 0.7,
+        "z": 1.6,
+        "radius": 8,
+        "speed": 10,
+        "change": 7.6
+      },
+      {
+        "x": 4.6,
+        "y": 0.7,
+        "z": 13,
+        "radius": 4.6,
+        "speed": 2,
+        "change": 2
+      }
+    ],
+    "boat": {
+      "length": 4.4,
+      "width": 2.1,
+      "round": false,
+      "shapes": 2,
+      "bob": 0.03,
+      "rock": 0.8,
+      "seats": [
+        {
+          "x": -0.58,
+          "y": 0.5,
+          "z": -1.25,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": -1.25,
+          "faces": 0
+        },
+        {
+          "x": 0.58,
+          "y": 0.5,
+          "z": -1.25,
+          "faces": 0
+        },
+        {
+          "x": -0.58,
+          "y": 0.5,
+          "z": -0.45,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": -0.45,
+          "faces": 0
+        },
+        {
+          "x": 0.58,
+          "y": 0.5,
+          "z": -0.45,
+          "faces": 0
+        },
+        {
+          "x": -0.58,
+          "y": 0.5,
+          "z": 0.35,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": 0.35,
+          "faces": 0
+        },
+        {
+          "x": 0.58,
+          "y": 0.5,
+          "z": 0.35,
+          "faces": 0
+        },
+        {
+          "x": -0.58,
+          "y": 0.5,
+          "z": 1.15,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": 1.15,
+          "faces": 0
+        },
+        {
+          "x": 0.58,
+          "y": 0.5,
+          "z": 1.15,
+          "faces": 0
+        }
+      ]
+    },
+    "splashes": [
+      {
+        "at": 7,
+        "strength": 8,
+        "drops": 78
+      }
+    ],
+    "foam": 26
+  },
+  "research": {
+    "cost": 170000,
+    "after": ["log-flume"]
+  },
+  "light": {
+    "colour": "#ffdca6",
+    "radius": 19
+  },
+  "inRain": 0.65
+}

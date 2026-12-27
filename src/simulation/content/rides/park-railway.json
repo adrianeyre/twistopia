@@ -1,0 +1,252 @@
+{
+  "id": "park-railway",
+  "name": "Park Railway",
+  "description": "A little steam train that puffs all the way round the park on tracks that you lay.",
+  "engine": "transport",
+  "model": "park-railway",
+  "size": {
+    "width": 6,
+    "depth": 3
+  },
+  "height": 6.6,
+  "capacity": 36,
+  "duration": 33,
+  "cost": 520000,
+  "runningCost": 260,
+  "price": 450,
+  "excitement": 3.0,
+  "intensity": 1.0,
+  "nausea": 0.6,
+  "entrance": {
+    "x": 1,
+    "z": 3
+  },
+  "exit": {
+    "x": 4,
+    "z": 3
+  },
+  "colour": "#2f6b45",
+  "motion": {
+    "interval": 22,
+    "boarding": 13,
+    "loading": "stopped",
+    "trains": 2,
+    "speed": {
+      "open": 3.2,
+      "platform": 1,
+      "change": 0.7
+    },
+    "track": {
+      "kind": "rail",
+      "station": 0.3,
+      "open": 0.3,
+      "slope": 0.1,
+      "halfWidth": 1.15,
+      "above": 2.9,
+      "below": 0.3,
+      "colour": "#7a828a"
+    },
+    "leaves": {
+      "x": 7,
+      "z": 0
+    },
+    "returns": {
+      "x": -2,
+      "z": 0
+    },
+    "course": [
+      {
+        "x": 8,
+        "z": -5
+      },
+      {
+        "x": 4,
+        "z": -8
+      },
+      {
+        "x": -1,
+        "z": -7
+      },
+      {
+        "x": -3,
+        "z": -4
+      }
+    ],
+    "limits": {
+      "corners": 12,
+      "length": 420,
+      "bend": 4.5,
+      "tightest": 3.4,
+      "cost": 1500
+    },
+    "train": [
+      {
+        "part": "engine",
+        "behind": -6.15,
+        "length": 2.9,
+        "wheelbase": 1.5
+      },
+      {
+        "part": "tender",
+        "behind": -3.85,
+        "length": 1.5,
+        "wheelbase": 0.8
+      },
+      {
+        "part": "carriage-0",
+        "behind": -1.35,
+        "length": 3.2,
+        "wheelbase": 1.9
+      },
+      {
+        "part": "carriage-1",
+        "behind": 2.05,
+        "length": 3.2,
+        "wheelbase": 1.9
+      },
+      {
+        "part": "carriage-2",
+        "behind": 5.45,
+        "length": 3.2,
+        "wheelbase": 1.9
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": -0.72,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": -0.72,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": 0.2,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": 0.2,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": 1.12,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": 1.12,
+        "faces": 0,
+        "car": 2
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": -0.72,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": -0.72,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": 0.2,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": 0.2,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": 1.12,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": 1.12,
+        "faces": 0,
+        "car": 3
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": -0.72,
+        "faces": 0,
+        "car": 4
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": -0.72,
+        "faces": 0,
+        "car": 4
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": 0.2,
+        "faces": 0,
+        "car": 4
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": 0.2,
+        "faces": 0,
+        "car": 4
+      },
+      {
+        "x": -0.36,
+        "y": 0.78,
+        "z": 1.12,
+        "faces": 0,
+        "car": 4
+      },
+      {
+        "x": 0.36,
+        "y": 0.78,
+        "z": 1.12,
+        "faces": 0,
+        "car": 4
+      }
+    ]
+  },
+  "research": {
+    "cost": 45000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 11
+  },
+  "inRain": 0.85
+}

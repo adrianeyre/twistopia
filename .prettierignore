@@ -1,0 +1,16 @@
+dist
+coverage
+test-results
+playwright-report
+pnpm-lock.yaml
+.impeccable
+# Hand-formatted documents
+GLOSSARY.md
+docs/architectural-decision-record
+docs/product-requirements-document
+# Written by "pnpm run saves:record"
+src/simulation/save-format.json
+src/simulation/testing/fixtures
+.claude
+# Written by semantic-release
+CHANGELOG.md

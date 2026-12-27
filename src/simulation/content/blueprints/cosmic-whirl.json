@@ -1,0 +1,268 @@
+{
+  "id": "cosmic-whirl",
+  "name": "Cosmic Whirl",
+  "description": "Tumble through space in a spinning satellite, once round the ringed planet and home again.",
+  "style": "spinning",
+  "theme": {
+    "car": "cosmic-whirl-car",
+    "station": "cosmic-whirl-station",
+    "track": {
+      "rails": "#cfdcff",
+      "body": "#2c2f73",
+      "ties": "#8a63ea",
+      "supports": "#474d86",
+      "braces": "#343966",
+      "lights": "#8fdcff",
+      "launch": "#ff7ad0"
+    },
+    "scenes": {
+      "planet": {
+        "kind": "model",
+        "model": "cosmic-whirl-planet",
+        "width": 18,
+        "length": 18,
+        "height": 18,
+        "across": -16
+      }
+    }
+  },
+  "capacity": 16,
+  "cost": 1327700,
+  "runningCost": 611,
+  "price": 1200,
+  "excitement": 6.5,
+  "intensity": 4.7,
+  "nausea": 5.9,
+  "colour": "#6a4fd8",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 13,
+      "turn": -90,
+      "slope": 0,
+      "bank": -8
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 27.9,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 7
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 90,
+      "slope": 0,
+      "bank": 7
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": -20,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 23,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 37.7,
+      "turn": -135,
+      "slope": 2,
+      "bank": -45,
+      "scene": "planet"
+    },
+    {
+      "kind": "track",
+      "length": 37.7,
+      "turn": -135,
+      "slope": 4,
+      "bank": -38
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.8,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 43
+    },
+    {
+      "kind": "track",
+      "length": 41.4,
+      "turn": 180,
+      "slope": 0,
+      "bank": 43
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 36,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 35.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": -90,
+      "slope": 0,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.3,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 20.5,
+      "turn": -90,
+      "slope": 0,
+      "bank": -43
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 170000,
+    "after": ["teacup-tornado"]
+  }
+}

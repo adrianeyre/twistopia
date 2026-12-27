@@ -1,0 +1,50 @@
+{
+  "id": "swan-circle",
+  "name": "Swan Circle",
+  "description": "Glide round a lily pond in a stately swan for two, or bob along behind on a cygnet.",
+  "engine": "carousel",
+  "model": "swan-circle",
+  "size": { "width": 5, "depth": 5 },
+  "height": 9.6,
+  "capacity": 24,
+  "duration": 100,
+  "cost": 500000,
+  "runningCost": 240,
+  "price": 600,
+  "excitement": 3.4,
+  "intensity": 0.9,
+  "nausea": 0.8,
+  "entrance": { "x": 1, "z": 5 },
+  "exit": { "x": 3, "z": 5 },
+  "colour": "#dfeaf2",
+  "motion": {
+    "turns": 6,
+    "easeSeconds": 14,
+    "deckHeight": 0.32,
+    "rows": [
+      {
+        "radius": 4.85,
+        "seats": 9,
+        "offset": 0,
+        "saddleHeight": 0.6,
+        "rise": 0.06,
+        "risesPerTurn": 5,
+        "shapes": [0, 1, 2],
+        "swell": 2,
+        "bench": { "riders": 2, "width": 1.04 }
+      },
+      {
+        "radius": 2.85,
+        "seats": 6,
+        "offset": 0.5,
+        "saddleHeight": 0.82,
+        "rise": 0.09,
+        "risesPerTurn": 9,
+        "shapes": [3, 4]
+      }
+    ]
+  },
+  "research": { "cost": 40000, "after": ["gallopers"] },
+  "light": { "colour": "#e8f0ff", "radius": 11 },
+  "inRain": 0.8
+}

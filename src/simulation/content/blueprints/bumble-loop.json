@@ -1,0 +1,67 @@
+{
+  "id": "bumble-loop",
+  "name": "Bumble Loop",
+  "description": "Busy bees buzz round a figure of eight and straight through the middle of their own hive.",
+  "style": "junior",
+  "theme": {
+    "car": "bumble-loop-car",
+    "station": "bumble-loop-station",
+    "track": {
+      "rails": "#ffd34d",
+      "body": "#4a3420",
+      "ties": "#fff3cf",
+      "supports": "#8fc95a",
+      "braces": "#6fae3f",
+      "lights": "#ffe48a",
+      "launch": "#f5b921"
+    },
+    "scenes": {
+      "hive": {
+        "kind": "model",
+        "model": "bumble-loop-hive",
+        "width": 9.5,
+        "length": 9.5,
+        "height": 9.5,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 578600,
+  "runningCost": 328,
+  "price": 500,
+  "excitement": 3.8,
+  "intensity": 2.5,
+  "nausea": 1.8,
+  "colour": "#f5b921",
+  "pieces": [
+    { "kind": "station", "length": 18, "turn": 0, "slope": 0, "bank": 0 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 3 },
+    { "kind": "lift", "turn": 0, "slope": 15, "bank": 0, "length": 9 },
+    { "kind": "lift", "turn": 0, "slope": 15, "bank": 0, "length": 18 },
+    { "kind": "lift", "turn": 0, "slope": 0, "bank": 0, "length": 9 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 5 },
+    { "kind": "track", "turn": 0, "slope": -5, "bank": 4, "length": 5 },
+    { "kind": "track", "turn": 135, "slope": -5, "bank": 4, "length": 25.9 },
+    { "kind": "track", "turn": 135, "slope": -5, "bank": 4, "length": 25.9 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 5 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 12.1 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": -33, "length": 5.9 },
+    { "kind": "track", "turn": -90, "slope": 0, "bank": -33, "length": 15.7 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 5.6 },
+    { "kind": "track", "turn": 0, "slope": 5.9, "bank": 0, "length": 6 },
+    { "kind": "track", "turn": 0, "slope": 5.9, "bank": 0, "length": 3 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 6 },
+    { "kind": "track", "turn": 0, "slope": -11, "bank": 0, "length": 6 },
+    { "kind": "track", "turn": 0, "slope": -11, "bank": 0, "length": 7.5 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 6 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 10, "scene": "hive" },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 9 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": -30.8, "length": 5.6 },
+    { "kind": "track", "turn": -180, "slope": 0, "bank": -30.8, "length": 34.6 },
+    { "kind": "track", "turn": 0, "slope": 0, "bank": 0, "length": 5.3 },
+    { "kind": "brakes", "turn": 0, "slope": 0, "bank": 0, "length": 8 },
+    { "kind": "close", "length": 0, "turn": 0, "slope": 0, "bank": 0 }
+  ],
+  "research": { "cost": 35000, "after": ["junior"] }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "queue-screen",
+  "name": "Queue Screen",
+  "description": "A picture show for people who are waiting.",
+  "model": "queue-screen",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4,
+  "placing": "queue",
+  "cost": 9000,
+  "colour": "#3b6ea5",
+  "light": {
+    "colour": "#cfe4ff",
+    "radius": 6
+  },
+  "anywhere": true
+}

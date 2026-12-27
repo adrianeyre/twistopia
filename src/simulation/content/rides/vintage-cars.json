@@ -1,0 +1,168 @@
+{
+  "id": "vintage-cars",
+  "name": "Vintage Cars",
+  "description": "Squeeze the horn and rattle along a winding lane in a polished motor car from long ago.",
+  "engine": "transport",
+  "model": "vintage-cars",
+  "size": {
+    "width": 7,
+    "depth": 4
+  },
+  "height": 7.4,
+  "capacity": 20,
+  "duration": 46,
+  "cost": 460000,
+  "runningCost": 230,
+  "price": 450,
+  "excitement": 3.1,
+  "intensity": 0.9,
+  "nausea": 0.5,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 5,
+    "z": 4
+  },
+  "colour": "#7a2f38",
+  "motion": {
+    "interval": 9,
+    "boarding": 5.5,
+    "loading": "stopped",
+    "trains": 10,
+    "speed": {
+      "open": 2.5,
+      "platform": 1,
+      "change": 0.9
+    },
+    "track": {
+      "kind": "road",
+      "station": 0.16,
+      "open": 0.16,
+      "slope": 0.1,
+      "halfWidth": 1.4,
+      "above": 2.6,
+      "below": 0.16,
+      "colour": "#b99f78"
+    },
+    "leaves": {
+      "x": 8,
+      "z": 1
+    },
+    "returns": {
+      "x": -2,
+      "z": 1
+    },
+    "course": [
+      {
+        "x": 9,
+        "z": -5
+      },
+      {
+        "x": 6,
+        "z": -8
+      },
+      {
+        "x": 3,
+        "z": -5
+      },
+      {
+        "x": 0,
+        "z": -8
+      },
+      {
+        "x": -3,
+        "z": -5
+      }
+    ],
+    "limits": {
+      "corners": 14,
+      "length": 380,
+      "bend": 4.4,
+      "tightest": 3.2,
+      "cost": 1300
+    },
+    "train": [
+      {
+        "part": "car-0",
+        "behind": 0,
+        "length": 3.1,
+        "wheelbase": 1.8
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.31,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.31,
+        "y": 0.82,
+        "z": 0.12,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.31,
+        "y": 0.82,
+        "z": 1,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.31,
+        "y": 0.82,
+        "z": 1,
+        "faces": 0,
+        "car": 0
+      }
+    ],
+    "wheels": [
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": -0.66,
+        "y": 0.36,
+        "z": -0.92,
+        "radius": 0.36
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": 0.66,
+        "y": 0.36,
+        "z": -0.92,
+        "radius": 0.36
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": -0.66,
+        "y": 0.36,
+        "z": 0.9,
+        "radius": 0.36
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": 0.66,
+        "y": 0.36,
+        "z": 0.9,
+        "radius": 0.36
+      }
+    ]
+  },
+  "research": {
+    "cost": 42000,
+    "after": ["tractor-trail"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 11
+  },
+  "inRain": 0.45
+}

@@ -1,0 +1,318 @@
+{
+  "id": "neon-maze",
+  "name": "Neon Maze",
+  "description": "Blast off into an arcade game made of light, and dodge left and right before the next level begins.",
+  "style": "indoor",
+  "theme": {
+    "car": "neon-maze-car",
+    "station": "neon-maze-station",
+    "track": {
+      "rails": "#ff4fd8",
+      "body": "#1b1436",
+      "ties": "#3ef0ff",
+      "supports": "#2a1d57",
+      "braces": "#1f1542",
+      "lights": "#3ef0ff",
+      "launch": "#f7ff4a"
+    },
+    "scenes": {
+      "gate": {
+        "kind": "model",
+        "model": "neon-maze-gate",
+        "width": 9,
+        "length": 8,
+        "height": 8.5,
+        "across": 0
+      },
+      "light-speed": {
+        "kind": "tunnel",
+        "lining": "rings",
+        "colour": "#ff3fcf",
+        "trim": "#2ee9ff"
+      }
+    },
+    "shed": {
+      "walls": "#1d1538",
+      "trim": "#6a3fd0",
+      "roof": "#130d29",
+      "outside": "arcade",
+      "inside": "neon",
+      "lights": ["#ff3fcf", "#2ee9ff", "#f5f04a", "#7dff5a"],
+      "brightness": 0.13,
+      "crown": "neon-maze-crown"
+    }
+  },
+  "capacity": 20,
+  "cost": 2107400,
+  "runningCost": 892,
+  "price": 1400,
+  "excitement": 7.1,
+  "intensity": 6.3,
+  "nausea": 5.5,
+  "colour": "#d63fd0",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -7
+    },
+    {
+      "kind": "track",
+      "length": 6.9,
+      "turn": -50,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 5.5,
+      "turn": -39.6,
+      "slope": 0,
+      "bank": -50
+    },
+    {
+      "kind": "launch",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": -63,
+      "speed": 17,
+      "push": 11,
+      "scene": "gate"
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": -56.3,
+      "slope": 37,
+      "bank": -57
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": -32.9,
+      "slope": 8,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 11.4,
+      "turn": -83,
+      "slope": -8,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": -8,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.3,
+      "turn": 70.2,
+      "slope": 9,
+      "bank": 54
+    },
+    {
+      "kind": "track",
+      "length": 17.6,
+      "turn": 85.8,
+      "slope": 6,
+      "bank": 49
+    },
+    {
+      "kind": "track",
+      "length": 13,
+      "turn": 77.3,
+      "slope": -12,
+      "bank": 42
+    },
+    {
+      "kind": "track",
+      "length": 19.9,
+      "turn": 66.2,
+      "slope": -19,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24.1,
+      "turn": -67,
+      "slope": 14,
+      "bank": -57
+    },
+    {
+      "kind": "track",
+      "length": 6.9,
+      "turn": -50.3,
+      "slope": 3,
+      "bank": -66
+    },
+    {
+      "kind": "track",
+      "length": 5.6,
+      "turn": -40.2,
+      "slope": -14,
+      "bank": -66
+    },
+    {
+      "kind": "track",
+      "length": 9.4,
+      "turn": -68,
+      "slope": -3,
+      "bank": -63
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "launch",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "speed": 15.5,
+      "push": 9,
+      "scene": "light-speed"
+    },
+    {
+      "kind": "corkscrew",
+      "length": 50,
+      "turn": 45,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.4,
+      "turn": -39.2,
+      "slope": 4,
+      "bank": -66
+    },
+    {
+      "kind": "track",
+      "length": 13.1,
+      "turn": -94.8,
+      "slope": 3,
+      "bank": -66
+    },
+    {
+      "kind": "track",
+      "length": 11,
+      "turn": -73.6,
+      "slope": -4,
+      "bank": -40
+    },
+    {
+      "kind": "track",
+      "length": 11.2,
+      "turn": -8,
+      "slope": -4,
+      "bank": 0,
+      "scene": "gate"
+    },
+    {
+      "kind": "track",
+      "length": 13.6,
+      "turn": 56.1,
+      "slope": 18,
+      "bank": 48
+    },
+    {
+      "kind": "track",
+      "length": 7.8,
+      "turn": 19.6,
+      "slope": 3,
+      "bank": 51
+    },
+    {
+      "kind": "track",
+      "length": 10.1,
+      "turn": 73.5,
+      "slope": -9,
+      "bank": 62
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 71,
+      "slope": -19,
+      "bank": 59
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -26
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": -4.8,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.6,
+      "turn": 26.3,
+      "slope": 0,
+      "bank": 54
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 12.3,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18.3,
+      "turn": -75.3,
+      "slope": 0,
+      "bank": -61
+    },
+    {
+      "kind": "track",
+      "length": 17.5,
+      "turn": -127.2,
+      "slope": 0,
+      "bank": -63
+    },
+    {
+      "kind": "brakes",
+      "length": 14.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 130000,
+    "after": ["black-comet"]
+  }
+}

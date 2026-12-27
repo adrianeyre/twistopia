@@ -1,0 +1,115 @@
+{
+  "id": "flying-elephants-of-brass",
+  "name": "Flying Elephants of Brass",
+  "description": "Polished brass elephants puff steam, flap their canvas wings and climb round a clockwork tower.",
+  "engine": "arm-lifter",
+  "model": "flying-elephants-of-brass",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 10.8,
+  "capacity": 16,
+  "duration": 76,
+  "cost": 580000,
+  "runningCost": 300,
+  "price": 760,
+  "excitement": 5,
+  "intensity": 2.4,
+  "nausea": 2.2,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#c98f3a",
+  "motion": {
+    "turns": 6,
+    "easeSeconds": 9,
+    "settleSeconds": 8,
+    "hub": {
+      "radius": 1.35,
+      "height": 2.2
+    },
+    "arms": {
+      "count": 8,
+      "length": 3.9,
+      "radius": 0.13,
+      "low": -17,
+      "high": 38
+    },
+    "rises": 4,
+    "waves": 1,
+    "leverSeconds": 3.4,
+    "lean": 5,
+    "shapes": 4,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": -0.27,
+        "y": 1.34,
+        "z": 0.12,
+        "faces": 0
+      },
+      {
+        "x": 0.27,
+        "y": 1.34,
+        "z": 0.12,
+        "faces": 0
+      }
+    ],
+    "trims": [
+      {
+        "part": "wing-left",
+        "x": -0.5,
+        "y": 0.95,
+        "z": 0.1,
+        "kind": "rock",
+        "axis": "z",
+        "amount": -20,
+        "perTurn": 7
+      },
+      {
+        "part": "wing-right",
+        "x": 0.5,
+        "y": 0.95,
+        "z": 0.1,
+        "kind": "rock",
+        "axis": "z",
+        "amount": 20,
+        "perTurn": 7
+      },
+      {
+        "part": "propeller",
+        "x": 0,
+        "y": 0.78,
+        "z": 1.3,
+        "kind": "turn",
+        "axis": "z",
+        "amount": 1,
+        "perTurn": 14
+      }
+    ],
+    "car": {
+      "length": 2.8,
+      "width": 2.7,
+      "below": 0.15,
+      "above": 2.9
+    },
+    "floor": 0.3,
+    "middle": 2.0
+  },
+  "research": {
+    "cost": 62000,
+    "after": ["biplanes"]
+  },
+  "light": {
+    "colour": "#ffcf8a",
+    "radius": 12
+  },
+  "inRain": 0.55,
+  "follow": 6
+}

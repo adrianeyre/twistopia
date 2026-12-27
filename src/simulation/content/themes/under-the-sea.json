@@ -1,0 +1,35 @@
+{
+  "id": "under-the-sea",
+  "name": "Under the Sea",
+  "description": "Sea-green pebbles between coral and wrecks, at the bottom of an ocean that somebody drained.",
+  "colour": "#1fc8c0",
+  "paving": {
+    "path": {
+      "style": "cobbles",
+      "rows": 8,
+      "tones": ["#4fb3b0", "#66c4bb", "#3f9fa6", "#7fd0c4", "#e9b6a4"],
+      "gaps": "#1d5f73"
+    },
+    "queue": {
+      "style": "sand",
+      "rows": 7,
+      "tones": ["#f0dfb4", "#f7e9c6", "#e6d09c", "#ffd9c4"],
+      "gaps": "#a98a5a"
+    }
+  },
+  "kerb": "#ff8f7a",
+  "rail": "#8ff0e4",
+  "post": "#1c7f94",
+  "fence": "rope-fence",
+  "lamp": "jellyfish-lamp",
+  "scenery": [
+    "coral-arch",
+    "treasure-chest",
+    "giant-anchor",
+    "beached-boat",
+    "alien-plant",
+    "crystal-cluster",
+    "ship-wheel",
+    "lily-pond"
+  ]
+}

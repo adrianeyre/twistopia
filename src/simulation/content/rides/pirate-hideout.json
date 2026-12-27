@@ -1,0 +1,1147 @@
+{
+  "id": "pirate-hideout",
+  "name": "Pirate Hideout",
+  "description": "Creep past the sleeping crew, cross the rope bridge and find where the treasure is kept.",
+  "engine": "walk-through",
+  "model": "pirate-hideout",
+  "size": {
+    "width": 6,
+    "depth": 6
+  },
+  "height": 11,
+  "capacity": 13,
+  "duration": 85,
+  "cost": 420000,
+  "runningCost": 210,
+  "price": 550,
+  "excitement": 4.2,
+  "intensity": 1.9,
+  "nausea": 0.7,
+  "entrance": {
+    "x": 1,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#8a7a62",
+  "motion": {
+    "interval": 7,
+    "wall": {
+      "thick": 0.4,
+      "height": 4.3
+    },
+    "walls": [
+      {
+        "from": [-8.7, 3.9],
+        "to": [-5.4, 3.9]
+      },
+      {
+        "from": [-4.2, 3.9],
+        "to": [4.2, 3.9]
+      },
+      {
+        "from": [5.4, 3.9],
+        "to": [8.7, 3.9]
+      },
+      {
+        "from": [-8.7, -8.7],
+        "to": [8.7, -8.7]
+      },
+      {
+        "from": [-8.7, -8.7],
+        "to": [-8.7, 3.9]
+      },
+      {
+        "from": [8.7, -8.7],
+        "to": [8.7, 3.9]
+      },
+      {
+        "from": [-8.7, 0.4],
+        "to": [-7.5, 0.4]
+      },
+      {
+        "from": [-5.7, 0.4],
+        "to": [-2, 0.4]
+      },
+      {
+        "from": [-8.7, -4],
+        "to": [-7.5, -4]
+      },
+      {
+        "from": [-5.7, -4],
+        "to": [1.8, -4]
+      },
+      {
+        "from": [-2, -4],
+        "to": [-2, 0.8]
+      },
+      {
+        "from": [-2, 3.4],
+        "to": [-2, 3.9]
+      },
+      {
+        "from": [1.8, -8.7],
+        "to": [1.8, -7.3]
+      },
+      {
+        "from": [1.8, -5.5],
+        "to": [1.8, 3.9]
+      },
+      {
+        "from": [1.8, -3.4],
+        "to": [5.5, -3.4]
+      },
+      {
+        "from": [7.3, -3.4],
+        "to": [8.7, -3.4]
+      },
+      {
+        "from": [1.8, 0.8],
+        "to": [2.5, 0.8]
+      },
+      {
+        "from": [4.3, 0.8],
+        "to": [8.7, 0.8]
+      },
+      {
+        "from": [-5.2, -7.05],
+        "to": [-0.8, -7.05],
+        "thick": 0.1,
+        "top": 1.5
+      },
+      {
+        "from": [-5.2, -5.75],
+        "to": [-0.8, -5.75],
+        "thick": 0.1,
+        "top": 1.5
+      },
+      {
+        "from": [-5.2, -8.7],
+        "to": [-5.2, -7.05],
+        "thick": 0.1,
+        "top": 1.5
+      },
+      {
+        "from": [-5.2, -5.75],
+        "to": [-5.2, -4],
+        "thick": 0.1,
+        "top": 1.5
+      },
+      {
+        "from": [-0.8, -8.7],
+        "to": [-0.8, -7.05],
+        "thick": 0.1,
+        "top": 1.5
+      },
+      {
+        "from": [-0.8, -5.75],
+        "to": [-0.8, -4],
+        "thick": 0.1,
+        "top": 1.5
+      },
+      {
+        "from": [-0.1, -1.6],
+        "to": [-0.1, -1.6],
+        "thick": 1.5,
+        "top": 1
+      },
+      {
+        "from": [3.4, -7.9],
+        "to": [4.6, -7.9],
+        "thick": 1.3,
+        "top": 1.6
+      },
+      {
+        "from": [8, -6.2],
+        "to": [8, -4.6],
+        "thick": 1.1,
+        "top": 1.4
+      },
+      {
+        "from": [4.4, -2.6],
+        "to": [4.4, -1.6],
+        "thick": 0.9,
+        "top": 1.2
+      },
+      {
+        "from": [-3.3, -3.2],
+        "to": [-3.3, -3.2],
+        "thick": 1,
+        "top": 1.2
+      }
+    ],
+    "pace": 1.05,
+    "lane": 0.3,
+    "floors": [
+      {
+        "from": [-8.7, -8.7],
+        "to": [8.7, 9],
+        "height": 0.1
+      },
+      {
+        "from": [-6.2, -7.05],
+        "to": [-5.2, -5.75],
+        "height": 0.1,
+        "slope": {
+          "along": "x",
+          "height": 0.6
+        }
+      },
+      {
+        "from": [-0.8, -7.05],
+        "to": [0.2, -5.75],
+        "height": 0.6,
+        "slope": {
+          "along": "x",
+          "height": 0.1
+        }
+      },
+      {
+        "from": [-5.2, -7.05],
+        "to": [-4.65, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.026,
+          "period": 2.6,
+          "offset": 0
+        }
+      },
+      {
+        "from": [-4.65, -7.05],
+        "to": [-4.1, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.039,
+          "period": 2.6,
+          "offset": 0.06
+        }
+      },
+      {
+        "from": [-4.1, -7.05],
+        "to": [-3.55, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.051,
+          "period": 2.6,
+          "offset": 0.12
+        }
+      },
+      {
+        "from": [-3.55, -7.05],
+        "to": [-3, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.064,
+          "period": 2.6,
+          "offset": 0.18
+        }
+      },
+      {
+        "from": [-3, -7.05],
+        "to": [-2.45, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.064,
+          "period": 2.6,
+          "offset": 0.24
+        }
+      },
+      {
+        "from": [-2.45, -7.05],
+        "to": [-1.9, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.051,
+          "period": 2.6,
+          "offset": 0.3
+        }
+      },
+      {
+        "from": [-1.9, -7.05],
+        "to": [-1.35, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.039,
+          "period": 2.6,
+          "offset": 0.36
+        }
+      },
+      {
+        "from": [-1.35, -7.05],
+        "to": [-0.8, -5.75],
+        "height": 0.6,
+        "bobs": {
+          "amount": 0.026,
+          "period": 2.6,
+          "offset": 0.42
+        }
+      }
+    ],
+    "places": {
+      "gate": [-4.5, 0.1, 8.4],
+      "porch": [-4.5, 0.1, 5.2],
+      "cave": [-4.5, 0.1, 2.6],
+      "turn": [-6.6, 0.1, 2],
+      "bunks": [-6.6, 0.1, -1.8],
+      "bank": [-6.6, 0.1, -6.4],
+      "on": [-5.2, 0.6, -6.4],
+      "off": [-0.8, 0.6, -6.4],
+      "land": [0.2, 0.1, -6.4],
+      "bankEdge": [-6.2, 0.1, -6.4],
+      "hoard": [4.2, 0.1, -6.1],
+      "chest": [6.4, 0.1, -5.5],
+      "deck": [6.4, 0.1, -1.4],
+      "gun": [3.4, 0.1, -0.6],
+      "way": [3.4, 0.1, 2.4],
+      "mouth": [4.5, 0.1, 2.6],
+      "out": [4.5, 0.1, 5.2],
+      "exit": [4.5, 0.1, 8.4],
+      "passage": [-2, 0.1, 2.2],
+      "tavern": [-0.1, 0.1, 1.7],
+      "corner": [-4.3, 0.1, -2.7],
+      "pile": [3, 0.1, -4.9],
+      "wheel": [7.2, 0.1, -0.5],
+      "store": [6.7, 0.1, 2.7]
+    },
+    "links": [
+      {
+        "from": "gate",
+        "to": "porch"
+      },
+      {
+        "from": "porch",
+        "to": "cave"
+      },
+      {
+        "from": "cave",
+        "to": "turn"
+      },
+      {
+        "from": "turn",
+        "to": "bunks"
+      },
+      {
+        "from": "bunks",
+        "to": "bank"
+      },
+      {
+        "from": "bank",
+        "to": "bankEdge"
+      },
+      {
+        "from": "bankEdge",
+        "to": "on"
+      },
+      {
+        "from": "on",
+        "to": "off"
+      },
+      {
+        "from": "off",
+        "to": "land"
+      },
+      {
+        "from": "land",
+        "to": "hoard"
+      },
+      {
+        "from": "hoard",
+        "to": "chest"
+      },
+      {
+        "from": "chest",
+        "to": "deck"
+      },
+      {
+        "from": "deck",
+        "to": "gun"
+      },
+      {
+        "from": "gun",
+        "to": "way"
+      },
+      {
+        "from": "way",
+        "to": "mouth"
+      },
+      {
+        "from": "mouth",
+        "to": "out"
+      },
+      {
+        "from": "out",
+        "to": "exit"
+      },
+      {
+        "from": "cave",
+        "to": "passage"
+      },
+      {
+        "from": "passage",
+        "to": "tavern"
+      },
+      {
+        "from": "bunks",
+        "to": "corner"
+      },
+      {
+        "from": "hoard",
+        "to": "pile"
+      },
+      {
+        "from": "deck",
+        "to": "wheel"
+      },
+      {
+        "from": "mouth",
+        "to": "store"
+      }
+    ],
+    "start": "gate",
+    "end": "exit",
+    "pauses": {
+      "bunks": 2,
+      "tavern": 3.5,
+      "hoard": 2,
+      "chest": 2,
+      "deck": 2
+    },
+    "variety": 24,
+    "wrong": 0.55,
+    "avatar": {
+      "start": [-4.5, 0.1, 2.9],
+      "faces": 0,
+      "out": [4.5, 3],
+      "within": 0.7
+    },
+    "actors": [
+      {
+        "part": "inside-lantern",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.6,
+            "y": 4.1,
+            "z": 1.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 9,
+            "period": 3.4
+          }
+        ]
+      },
+      {
+        "part": "inside-lantern",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3.6,
+            "y": 4.1,
+            "z": 2.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 8,
+            "period": 3
+          }
+        ]
+      },
+      {
+        "part": "inside-lantern",
+        "keys": [
+          {
+            "at": 0,
+            "x": -0.1,
+            "y": 4.1,
+            "z": -1.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 5,
+            "period": 3.8
+          }
+        ]
+      },
+      {
+        "part": "inside-parrot",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.75,
+            "y": 1.62,
+            "z": 2.9,
+            "yaw": -60
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 1.8
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 22,
+            "period": 5
+          }
+        ]
+      },
+      {
+        "part": "inside-hammock",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4,
+            "y": 1.95,
+            "z": -1.2,
+            "yaw": 0
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 10,
+            "period": 3.6
+          }
+        ]
+      },
+      {
+        "part": "inside-rat",
+        "keys": [
+          {
+            "at": 0,
+            "x": -8.2,
+            "y": 0.1,
+            "z": -3.4,
+            "yaw": 0
+          },
+          {
+            "at": 2,
+            "x": -8.2,
+            "y": 0.1,
+            "z": -3.4,
+            "yaw": 0
+          },
+          {
+            "at": 4.5,
+            "x": -8.2,
+            "y": 0.1,
+            "z": 0,
+            "yaw": 0
+          },
+          {
+            "at": 5,
+            "x": -8.2,
+            "y": 0.1,
+            "z": 0.05,
+            "yaw": 180
+          },
+          {
+            "at": 7,
+            "x": -8.2,
+            "y": 0.1,
+            "z": 0.05,
+            "yaw": 180
+          },
+          {
+            "at": 9.5,
+            "x": -8.2,
+            "y": 0.1,
+            "z": -3.4,
+            "yaw": 180
+          },
+          {
+            "at": 10,
+            "x": -8.2,
+            "y": 0.1,
+            "z": -3.4,
+            "yaw": 360
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.015,
+            "period": 0.5
+          }
+        ]
+      },
+      {
+        "part": "inside-crocodile",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3,
+            "y": 0.16,
+            "z": -4.85,
+            "yaw": 215
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.05,
+            "period": 3.2
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 8,
+            "period": 6.4
+          }
+        ],
+        "limbs": [
+          {
+            "part": "inside-crocodile-jaw",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0,
+                "y": 0.1,
+                "z": 0.42,
+                "yaw": 0,
+                "pitch": 0
+              },
+              {
+                "at": 2,
+                "x": 0,
+                "y": 0.1,
+                "z": 0.42,
+                "yaw": 0,
+                "pitch": 0
+              },
+              {
+                "at": 2.5,
+                "x": 0,
+                "y": 0.1,
+                "z": 0.42,
+                "yaw": 0,
+                "pitch": -32
+              },
+              {
+                "at": 3.2,
+                "x": 0,
+                "y": 0.1,
+                "z": 0.42,
+                "yaw": 0,
+                "pitch": -32
+              },
+              {
+                "at": 3.6,
+                "x": 0,
+                "y": 0.1,
+                "z": 0.42,
+                "yaw": 0,
+                "pitch": 0
+              },
+              {
+                "at": 6.4,
+                "x": 0,
+                "y": 0.1,
+                "z": 0.42,
+                "yaw": 0,
+                "pitch": 0
+              }
+            ],
+            "loops": true
+          }
+        ]
+      },
+      {
+        "part": "inside-tentacle",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.1,
+            "y": 0.1,
+            "z": -8,
+            "yaw": 20
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 12,
+            "period": 4
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 10,
+            "period": 3.1
+          }
+        ]
+      },
+      {
+        "part": "inside-tentacle",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.9,
+            "y": 0.1,
+            "z": -8.15,
+            "yaw": 160
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 14,
+            "period": 3.6,
+            "offset": 0.3
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 9,
+            "period": 4.4
+          }
+        ]
+      },
+      {
+        "part": "inside-tentacle",
+        "keys": [
+          {
+            "at": 0,
+            "x": -1.7,
+            "y": 0.1,
+            "z": -7.95,
+            "yaw": 250
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 11,
+            "period": 4.6,
+            "offset": 0.6
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 12,
+            "period": 3.4
+          }
+        ]
+      },
+      {
+        "part": "inside-chest-lid",
+        "keys": [
+          {
+            "at": 0,
+            "x": 4,
+            "y": 0.98,
+            "z": -8.42,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 1.5,
+            "x": 4,
+            "y": 0.98,
+            "z": -8.42,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 3,
+            "x": 4,
+            "y": 0.98,
+            "z": -8.42,
+            "yaw": 0,
+            "pitch": -70
+          },
+          {
+            "at": 8,
+            "x": 4,
+            "y": 0.98,
+            "z": -8.42,
+            "yaw": 0,
+            "pitch": -70
+          },
+          {
+            "at": 9.5,
+            "x": 4,
+            "y": 0.98,
+            "z": -8.42,
+            "yaw": 0,
+            "pitch": 0
+          },
+          {
+            "at": 10,
+            "x": 4,
+            "y": 0.98,
+            "z": -8.42,
+            "yaw": 0,
+            "pitch": 0
+          }
+        ],
+        "loops": true
+      },
+      {
+        "part": "inside-captain",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8,
+            "y": 0.62,
+            "z": -5.4,
+            "yaw": -90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 10,
+            "period": 5
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 3,
+            "period": 2.5
+          }
+        ]
+      },
+      {
+        "part": "inside-gunner",
+        "keys": [
+          {
+            "at": 0,
+            "x": 3,
+            "y": 0.1,
+            "z": -2.6,
+            "yaw": 20
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 4
+          }
+        ]
+      },
+      {
+        "part": "inside-wheel",
+        "keys": [
+          {
+            "at": 0,
+            "x": 8.1,
+            "y": 1.45,
+            "z": -1.3,
+            "yaw": -90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 70,
+            "period": 9
+          }
+        ]
+      },
+      {
+        "part": "inside-ship",
+        "keys": [
+          {
+            "at": 0,
+            "x": 4.6,
+            "y": 1.95,
+            "z": -3.05,
+            "yaw": 0
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "x",
+            "amount": 0.5,
+            "period": 12
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 5,
+            "period": 4
+          },
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.04,
+            "period": 4
+          }
+        ]
+      },
+      {
+        "part": "inside-gambler",
+        "keys": [
+          {
+            "at": 0,
+            "x": -1.25,
+            "y": 0.02,
+            "z": -1.6,
+            "yaw": 90
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 9,
+            "period": 3.4
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 3,
+            "period": 2.1
+          }
+        ]
+      },
+      {
+        "part": "inside-mate",
+        "keys": [
+          {
+            "at": 0,
+            "x": -0.1,
+            "y": 0.02,
+            "z": -2.8,
+            "yaw": 0
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 11,
+            "period": 4.2
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 4,
+            "period": 2.7
+          }
+        ]
+      },
+      {
+        "part": "flag",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3.3,
+            "y": 9.75,
+            "z": -3.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 14,
+            "period": 3.2
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.925,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.026,
+            "period": 2.6,
+            "offset": 0
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -4.375,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.039,
+            "period": 2.6,
+            "offset": 0.06
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3.825,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.051,
+            "period": 2.6,
+            "offset": 0.12
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3.275,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.064,
+            "period": 2.6,
+            "offset": 0.18
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.725,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.064,
+            "period": 2.6,
+            "offset": 0.24
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.175,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.051,
+            "period": 2.6,
+            "offset": 0.3
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -1.625,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.039,
+            "period": 2.6,
+            "offset": 0.36
+          }
+        ]
+      },
+      {
+        "part": "inside-board",
+        "keys": [
+          {
+            "at": 0,
+            "x": -1.075,
+            "y": 0.6,
+            "z": -6.4
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.026,
+            "period": 2.6,
+            "offset": 0.42
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 60000,
+    "after": ["pirate-galleon"]
+  },
+  "light": {
+    "colour": "#ffb35c",
+    "radius": 13
+  },
+  "inRain": 1,
+  "interior": {
+    "from": [-8.7, 0, -8.7],
+    "to": [8.7, 4.3, 3.9],
+    "brightness": 0.95
+  }
+}

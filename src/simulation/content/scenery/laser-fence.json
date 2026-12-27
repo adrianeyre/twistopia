@@ -1,0 +1,14 @@
+{
+  "id": "laser-fence",
+  "name": "Laser Fence",
+  "description": "White posts with three beams of harmless blue light between them.",
+  "model": "laser-fence",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 1400,
+  "colour": "#46dcff",
+  "placing": "edge"
+}

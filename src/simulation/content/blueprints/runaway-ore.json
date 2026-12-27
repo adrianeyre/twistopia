@@ -1,0 +1,373 @@
+{
+  "id": "runaway-ore",
+  "name": "Runaway Ore",
+  "description": "Loose ore wagons plunge under the ground, up through the works and down again.",
+  "style": "mine",
+  "theme": {
+    "car": "runaway-ore-car",
+    "station": "runaway-ore-station",
+    "track": {
+      "rails": "#7e5d4a",
+      "body": "#3d4a43",
+      "ties": "#5c4a3a",
+      "supports": "#6d7a70",
+      "braces": "#4d5850",
+      "lights": "#ffe0a0",
+      "launch": "#c8642a"
+    },
+    "scenes": {
+      "deep": {
+        "kind": "tunnel",
+        "lining": "timbers",
+        "colour": "#6b6257",
+        "trim": "#4f5b52"
+      },
+      "works": {
+        "kind": "model",
+        "model": "runaway-ore-works",
+        "width": 10,
+        "length": 10,
+        "height": 11,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 1606300,
+  "runningCost": 695,
+  "price": 1000,
+  "excitement": 6.7,
+  "intensity": 5.5,
+  "nausea": 4.1,
+  "colour": "#4f7a5a",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 25.8,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": -5,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -32,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24.5,
+      "turn": 0,
+      "slope": -32,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "deep"
+    },
+    {
+      "kind": "track",
+      "length": 8.6,
+      "turn": 0,
+      "slope": 18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24.5,
+      "turn": 0,
+      "slope": 18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 13.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.8,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 48
+    },
+    {
+      "kind": "track",
+      "length": 19.1,
+      "turn": 90,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 19.7,
+      "turn": -90,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 22.1,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": -5,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.7,
+      "turn": 0,
+      "slope": -26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 50,
+      "scene": "works"
+    },
+    {
+      "kind": "track",
+      "length": 19.8,
+      "turn": 90,
+      "slope": 0,
+      "bank": 50
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.6,
+      "turn": 0,
+      "slope": -13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": -13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 19.7,
+      "turn": -90,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 51.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -44
+    },
+    {
+      "kind": "track",
+      "length": 19.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -44
+    },
+    {
+      "kind": "track",
+      "length": 33,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 33,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 140000,
+    "after": ["gold-gulch"]
+  }
+}

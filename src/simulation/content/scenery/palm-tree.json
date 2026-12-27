@@ -1,0 +1,16 @@
+{
+  "id": "palm-tree",
+  "name": "Palm Tree",
+  "description": "A leaning palm for a sunnier corner.",
+  "model": "palm-tree",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 6.1,
+  "solid": 0.3,
+  "placing": "ground",
+  "cost": 4500,
+  "colour": "#5f9a4a",
+  "anywhere": true
+}

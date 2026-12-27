@@ -1,0 +1,15 @@
+{
+  "id": "satellite-dish",
+  "name": "Satellite Dish",
+  "description": "It listens to the stars all day, and to the radio at night.",
+  "model": "satellite-dish",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.4,
+  "solid": 1,
+  "cost": 9500,
+  "colour": "#eceff5",
+  "placing": "ground"
+}

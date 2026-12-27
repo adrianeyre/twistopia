@@ -1,0 +1,15 @@
+{
+  "id": "tree-fern",
+  "name": "Tree Fern",
+  "description": "A shaggy trunk with a crown of long fronds.",
+  "model": "tree-fern",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.4,
+  "solid": 0.3,
+  "cost": 4000,
+  "colour": "#4f8f3d",
+  "placing": "ground"
+}

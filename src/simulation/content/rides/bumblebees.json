@@ -1,0 +1,104 @@
+{
+  "id": "bumblebees",
+  "name": "Bumblebees",
+  "description": "Buzz round the hive on a fuzzy bee, and pull the lever to fly up among the flowers.",
+  "engine": "arm-lifter",
+  "model": "bumblebees",
+  "size": {
+    "width": 4,
+    "depth": 4
+  },
+  "height": 7,
+  "capacity": 16,
+  "duration": 62,
+  "cost": 300000,
+  "runningCost": 170,
+  "price": 500,
+  "excitement": 3.8,
+  "intensity": 1.6,
+  "nausea": 1.8,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 2,
+    "z": 4
+  },
+  "colour": "#f0b62c",
+  "motion": {
+    "turns": 7,
+    "easeSeconds": 8,
+    "settleSeconds": 6,
+    "hub": {
+      "radius": 0.95,
+      "height": 1.7
+    },
+    "arms": {
+      "count": 8,
+      "length": 2.9,
+      "radius": 0.09,
+      "low": -16,
+      "high": 32
+    },
+    "rises": 6,
+    "waves": 4,
+    "leverSeconds": 2.5,
+    "lean": 6,
+    "shapes": 2,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": -0.27,
+        "y": 0.74,
+        "z": 0.02,
+        "faces": 0
+      },
+      {
+        "x": 0.27,
+        "y": 0.74,
+        "z": 0.02,
+        "faces": 0
+      }
+    ],
+    "trims": [
+      {
+        "part": "wing-left",
+        "x": -0.16,
+        "y": 1.02,
+        "z": 0.62,
+        "kind": "rock",
+        "axis": "z",
+        "amount": -13,
+        "perTurn": 10
+      },
+      {
+        "part": "wing-right",
+        "x": 0.16,
+        "y": 1.02,
+        "z": 0.62,
+        "kind": "rock",
+        "axis": "z",
+        "amount": 13,
+        "perTurn": 10
+      }
+    ],
+    "car": {
+      "length": 2.1,
+      "width": 1.5,
+      "below": 0.15,
+      "above": 1.9
+    },
+    "floor": 0.3,
+    "middle": 1.75
+  },
+  "research": {
+    "cost": 30000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#ffe08a",
+    "radius": 9
+  },
+  "inRain": 0.5
+}

@@ -1,0 +1,15 @@
+{
+  "id": "planet-globe",
+  "name": "Planet Globe",
+  "description": "A striped planet with brass rings and one small moon.",
+  "model": "planet-globe",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3,
+  "solid": 0.8,
+  "cost": 8000,
+  "colour": "#e8894a",
+  "placing": "ground"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "fire-engines",
+  "name": "Fire Engines",
+  "description": "All aboard! Four little firefighters to an engine, off through town to a house on fire.",
+  "engine": "driving",
+  "model": "fire-engines",
+  "size": { "width": 8, "depth": 8 },
+  "height": 11,
+  "capacity": 20,
+  "duration": 84,
+  "cost": 430000,
+  "runningCost": 260,
+  "price": 420,
+  "excitement": 3.6,
+  "intensity": 1.2,
+  "nausea": 0.5,
+  "entrance": { "x": 2, "z": 8 },
+  "exit": { "x": 5, "z": 8 },
+  "colour": "#d5332a",
+  "motion": {
+    "floor": 0.08,
+    "topSpeed": 2.6,
+    "acceleration": 1.1,
+    "turnRate": 95,
+    "empties": "go",
+    "car": {
+      "length": 2.7,
+      "width": 1.36,
+      "shapes": 1,
+      "seats": [
+        { "x": -0.31, "y": 0.62, "z": -0.22 },
+        { "x": 0.31, "y": 0.62, "z": -0.22 },
+        { "x": -0.31, "y": 0.7, "z": 0.62 },
+        { "x": 0.31, "y": 0.7, "z": 0.62 }
+      ],
+      "wheels": [
+        { "part": "tyre", "x": -0.56, "y": 0.24, "z": -0.86, "radius": 0.24, "steers": true },
+        { "part": "tyre", "x": 0.56, "y": 0.24, "z": -0.86, "radius": 0.24, "steers": true },
+        { "part": "tyre", "x": -0.56, "y": 0.24, "z": 0.78, "radius": 0.24, "steers": false },
+        { "part": "tyre", "x": 0.56, "y": 0.24, "z": 0.78, "radius": 0.24, "steers": false }
+      ],
+      "steering": { "part": "steering-wheel", "x": -0.31, "y": 0.99, "z": -0.66, "tilt": 38 },
+      "fittings": [
+        {
+          "part": "beacon",
+          "keys": [{ "at": 0, "x": 0, "y": 1.0, "z": -1.02 }],
+          "moves": [{ "kind": "turn", "axis": "y", "amount": 1, "period": 1.5 }]
+        },
+        {
+          "part": "bell",
+          "keys": [{ "at": 0, "x": 0, "y": 1.62, "z": 1.13 }],
+          "moves": [{ "kind": "rock", "axis": "x", "amount": 24, "period": 1.2 }]
+        }
+      ]
+    },
+    "ground": {
+      "kind": "course",
+      "corners": [
+        { "x": -8.9, "z": 6.3, "radius": 2.8 },
+        { "x": 8.9, "z": 6.3, "radius": 2.8 },
+        { "x": 8.9, "z": -1.7, "radius": 2.5 },
+        { "x": 2.2, "z": -1.7, "radius": 2.5 },
+        { "x": 2.2, "z": -8.9, "radius": 2.5 },
+        { "x": -8.9, "z": -8.9, "radius": 2.8 }
+      ],
+      "humps": [],
+      "width": 2.7,
+      "guide": 0.9,
+      "grid": { "cars": 5, "first": 0.5, "apart": 3.2, "right": 0 },
+      "home": 40
+    },
+    "actors": [
+      {
+        "part": "ladder",
+        "keys": [{ "at": 0, "x": 5.6, "y": 1.5, "z": 2.1, "yaw": 70 }],
+        "moves": [{ "kind": "rock", "axis": "y", "amount": 5, "period": 12 }]
+      },
+      {
+        "part": "flame",
+        "keys": [{ "at": 0, "x": -4.95, "y": 3.25, "z": 0.5 }],
+        "moves": [{ "kind": "rock", "axis": "z", "amount": 9, "period": 1.4 }]
+      },
+      {
+        "part": "flame",
+        "keys": [{ "at": 0, "x": -1.85, "y": 3.25, "z": 0.5, "yaw": 120 }],
+        "moves": [{ "kind": "rock", "axis": "z", "amount": 9, "period": 1.75 }]
+      },
+      {
+        "part": "flame",
+        "keys": [{ "at": 0, "x": -0.55, "y": 3.25, "z": -2.0, "yaw": 90 }],
+        "moves": [{ "kind": "rock", "axis": "z", "amount": 9, "period": 1.5 }]
+      },
+      {
+        "part": "blaze",
+        "keys": [{ "at": 0, "x": -4.6, "y": 5.5, "z": -2.0 }],
+        "moves": [{ "kind": "rock", "axis": "z", "amount": 6, "period": 2 }]
+      }
+    ]
+  },
+  "research": { "cost": 40000, "after": ["mini-diggers"] },
+  "light": { "colour": "#ffd9a0", "radius": 13 },
+  "inRain": 0.45
+}

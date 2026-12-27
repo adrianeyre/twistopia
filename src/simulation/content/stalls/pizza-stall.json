@@ -1,0 +1,44 @@
+{
+  "id": "pizza-stall",
+  "name": "Pizza Oven",
+  "description": "Slices from a wood-fired oven. One of them fills almost anybody up.",
+  "model": "pizza-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.6,
+  "cost": 92000,
+  "runningCost": 95,
+  "colour": "#c4472c",
+  "serviceSeconds": 7,
+  "product": {
+    "kind": "food",
+    "name": "Pizza slice",
+    "cost": 170,
+    "price": 620,
+    "worth": 720,
+    "model": "pizza-slice",
+    "lasts": 40,
+    "bites": 7,
+    "satisfies": {
+      "hunger": 58,
+      "thirst": -14,
+      "tiredness": 8
+    },
+    "demand": {
+      "sunny": 0.9,
+      "cloudy": 1.1,
+      "rainy": 1.2
+    },
+    "stock": 40
+  },
+  "research": {
+    "cost": 24000,
+    "after": ["burger-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

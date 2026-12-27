@@ -1,0 +1,15 @@
+{
+  "id": "ruined-columns",
+  "name": "Ruined Columns",
+  "description": "All that is left of an old temple, covered in moss.",
+  "model": "ruined-columns",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.5,
+  "solid": 1.2,
+  "cost": 12000,
+  "colour": "#8b9078",
+  "placing": "ground"
+}

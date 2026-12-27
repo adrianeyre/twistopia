@@ -1,0 +1,15 @@
+{
+  "id": "crows-nest",
+  "name": "Crow's Nest",
+  "description": "A tall mast with a lookout, a torn sail and a pirate flag.",
+  "model": "crows-nest",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 8.6,
+  "solid": 0.4,
+  "cost": 14000,
+  "colour": "#8a5c36",
+  "placing": "ground"
+}

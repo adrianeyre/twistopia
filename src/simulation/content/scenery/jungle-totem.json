@@ -1,0 +1,15 @@
+{
+  "id": "jungle-totem",
+  "name": "Jungle Totem",
+  "description": "Three carved animals, standing on each other's heads.",
+  "model": "jungle-totem",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.9,
+  "solid": 0.6,
+  "cost": 9000,
+  "colour": "#c25b33",
+  "placing": "ground"
+}

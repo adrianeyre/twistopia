@@ -1,0 +1,14 @@
+{
+  "id": "castle-wall",
+  "name": "Castle Wall",
+  "description": "A low stone wall with battlements and painted shields.",
+  "model": "castle-wall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "cost": 1400,
+  "colour": "#a59c89",
+  "placing": "edge"
+}

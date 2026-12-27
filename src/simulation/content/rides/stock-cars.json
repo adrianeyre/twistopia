@@ -1,0 +1,70 @@
+{
+  "id": "stock-cars",
+  "name": "Stock Cars",
+  "description": "Battered old bangers, a dusty oval and a roaring grandstand. A dent or two is part of the fun!",
+  "engine": "driving",
+  "model": "stock-cars",
+  "size": { "width": 12, "depth": 8 },
+  "height": 10,
+  "capacity": 12,
+  "duration": 84,
+  "cost": 1280000,
+  "runningCost": 560,
+  "price": 1080,
+  "excitement": 7.1,
+  "intensity": 6.4,
+  "nausea": 3.6,
+  "entrance": { "x": 3, "z": 8 },
+  "exit": { "x": 8, "z": 8 },
+  "colour": "#e2571f",
+  "motion": {
+    "floor": 0.1,
+    "topSpeed": 8.4,
+    "acceleration": 3.4,
+    "turnRate": 110,
+    "empties": "wait",
+    "car": {
+      "length": 2.9,
+      "width": 1.6,
+      "shapes": 4,
+      "seats": [
+        { "x": -0.32, "y": 0.66, "z": 0.24 },
+        { "x": 0.32, "y": 0.66, "z": 0.24 }
+      ],
+      "wheels": [
+        { "part": "tyre", "x": -0.66, "y": 0.31, "z": -0.86, "radius": 0.31, "steers": true },
+        { "part": "tyre", "x": 0.66, "y": 0.31, "z": -0.86, "radius": 0.31, "steers": true },
+        { "part": "tyre", "x": -0.66, "y": 0.31, "z": 0.84, "radius": 0.31, "steers": false },
+        { "part": "tyre", "x": 0.66, "y": 0.31, "z": 0.84, "radius": 0.31, "steers": false }
+      ],
+      "steering": { "part": "steering-wheel", "x": -0.32, "y": 1.03, "z": -0.2, "tilt": 32 }
+    },
+    "ground": {
+      "kind": "course",
+      "corners": [
+        { "x": -13.4, "z": 6.1, "radius": 5.4 },
+        { "x": 13.4, "z": 6.1, "radius": 5.4 },
+        { "x": 13.4, "z": -5.3, "radius": 5.4 },
+        { "x": -13.4, "z": -5.3, "radius": 5.4 }
+      ],
+      "humps": [],
+      "width": 5,
+      "guide": 0.5,
+      "grid": { "cars": 6, "first": 0.8, "apart": 3.3, "right": 1.2 },
+      "home": 20
+    },
+    "actors": [
+      {
+        "part": "chequered-flag",
+        "keys": [{ "at": 0, "x": 0.5, "y": 3.42, "z": 2.35 }],
+        "moves": [
+          { "kind": "rock", "axis": "z", "amount": 32, "period": 1.5 },
+          { "kind": "rock", "axis": "x", "amount": 14, "period": 1.2 }
+        ]
+      }
+    ]
+  },
+  "research": { "cost": 140000, "after": ["go-karts"] },
+  "light": { "colour": "#fff1d0", "radius": 18 },
+  "inRain": 0.45
+}

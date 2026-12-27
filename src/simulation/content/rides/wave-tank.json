@@ -1,0 +1,147 @@
+{
+  "id": "wave-tank",
+  "name": "Wave Tank",
+  "description": "Ride out the storm in a giant paper boat, round and round the biggest bath in the world.",
+  "engine": "water",
+  "model": "wave-tank",
+  "size": {
+    "width": 9,
+    "depth": 11
+  },
+  "height": 9.6,
+  "capacity": 8,
+  "duration": 41,
+  "cost": 860000,
+  "runningCost": 430,
+  "price": 650,
+  "excitement": 5.2,
+  "intensity": 3.8,
+  "nausea": 4.6,
+  "entrance": {
+    "x": 2,
+    "z": 11
+  },
+  "exit": {
+    "x": 6,
+    "z": 11
+  },
+  "colour": "#7fc4d8",
+  "motion": {
+    "interval": 12,
+    "boarding": 7,
+    "boats": 4,
+    "halfWidth": 1.35,
+    "course": [
+      {
+        "x": 0,
+        "y": 1,
+        "z": 10.6,
+        "radius": 0,
+        "speed": 1.6
+      },
+      {
+        "x": 7.7,
+        "y": 1,
+        "z": 10.6,
+        "radius": 3.6,
+        "speed": 1.75
+      },
+      {
+        "x": 7.7,
+        "y": 1,
+        "z": -11.3,
+        "radius": 7.4,
+        "speed": 1.8
+      },
+      {
+        "x": -7.7,
+        "y": 1,
+        "z": -11.3,
+        "radius": 7.4,
+        "speed": 1.8
+      },
+      {
+        "x": -7.7,
+        "y": 1,
+        "z": 10.6,
+        "radius": 3.6,
+        "speed": 1.8
+      }
+    ],
+    "boat": {
+      "length": 2.9,
+      "width": 1.5,
+      "round": false,
+      "shapes": 3,
+      "bob": 0.03,
+      "rock": 1.6,
+      "seats": [
+        {
+          "x": 0,
+          "y": 0.42,
+          "z": -0.42,
+          "faces": 0
+        },
+        {
+          "x": 0,
+          "y": 0.42,
+          "z": 0.42,
+          "faces": 0
+        }
+      ]
+    },
+    "splashes": [],
+    "foam": 14,
+    "swell": {
+      "x": 0,
+      "z": -3.6,
+      "inner": 4.2,
+      "outer": 11.4,
+      "crests": 5,
+      "height": 0.5,
+      "period": 3
+    },
+    "scenes": [
+      {
+        "part": "plug",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0,
+            "y": 1,
+            "z": -3.6
+          }
+        ],
+        "moves": [
+          {
+            "kind": "slide",
+            "axis": "y",
+            "amount": 0.12,
+            "period": 6
+          },
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 5,
+            "period": 8
+          },
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 5,
+            "period": 6
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 85000,
+    "after": ["swan-boats"]
+  },
+  "light": {
+    "colour": "#d4f0ff",
+    "radius": 16
+  },
+  "inRain": 0.7
+}

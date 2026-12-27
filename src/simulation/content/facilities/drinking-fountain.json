@@ -1,0 +1,39 @@
+{
+  "id": "drinking-fountain",
+  "name": "Drinking Fountain",
+  "description": "Free water for thirsty Visitors. It does less than a drink from a Stall.",
+  "model": "drinking-fountain",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.9,
+  "cost": 45000,
+  "runningCost": 20,
+  "colour": "#3f8fb0",
+  "serves": "water",
+  "capacity": 3,
+  "seconds": 5,
+  "places": [
+    {
+      "x": -0.8,
+      "y": 0,
+      "z": 1.2
+    },
+    {
+      "x": 0.0,
+      "y": 0,
+      "z": 1.2
+    },
+    {
+      "x": 0.8,
+      "y": 0,
+      "z": 1.2
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 8000,
+    "after": ["toilets"]
+  }
+}

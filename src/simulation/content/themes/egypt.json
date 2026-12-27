@@ -1,0 +1,35 @@
+{
+  "id": "egypt",
+  "name": "Ancient Egypt",
+  "description": "Golden slabs lead past the sphinx, to a door that should have stayed shut.",
+  "colour": "#f0b429",
+  "paving": {
+    "path": {
+      "style": "bricks",
+      "rows": 4,
+      "tones": ["#dcb56c", "#e6c382", "#d1a75c", "#e0bc78"],
+      "gaps": "#96713a"
+    },
+    "queue": {
+      "style": "tiles",
+      "rows": 8,
+      "tones": ["#1f5fa8", "#e6c382", "#1c8a8a", "#e6c382"],
+      "gaps": "#7a5a2c"
+    }
+  },
+  "kerb": "#c99a4e",
+  "rail": "#e2a93b",
+  "post": "#1f5fa8",
+  "fence": "iron-fence",
+  "lamp": "iron-brazier",
+  "scenery": [
+    "great-sphinx",
+    "obelisk",
+    "palm-tree",
+    "ruined-columns",
+    "lily-pond",
+    "treasure-chest",
+    "market-cart",
+    "stone-well"
+  ]
+}

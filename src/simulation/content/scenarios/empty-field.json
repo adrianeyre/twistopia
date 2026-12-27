@@ -1,0 +1,55 @@
+{
+  "id": "empty-field",
+  "name": "Empty Field",
+  "order": 2,
+  "difficulty": "easy",
+  "introduction": "All that you have is a field, a gate and some money. People will only come if there is plenty to do. Fill the park with Rides, and then fill it with Visitors.",
+  "months": 10,
+  "budget": 1600000,
+  "loan": 0,
+  "goals": [{ "kind": "visitors", "least": 300 }],
+  "available": [
+    "gallopers",
+    "helter-skelter",
+    "pirate-galleon",
+    "chair-o-planes",
+    "teacups",
+    "sea-horses",
+    "waltzer",
+    "dodgems",
+    "balloon-wheel",
+    "mini-wheel",
+    "frog-hopper",
+    "ice-cream-stall",
+    "burger-stall",
+    "drinks-stall",
+    "doughnut-stall",
+    "chip-stall",
+    "coffee-stall",
+    "hook-a-duck",
+    "toilets",
+    "bench",
+    "bin",
+    "first-aid",
+    "park-map"
+  ],
+  "park": {
+    "land": [],
+    "zones": [],
+    "litter": 0,
+    "staff": [],
+    "isOpen": false,
+    "entryPrice": 500,
+    "seed": 202,
+    "paths": [
+      {
+        "kind": "path",
+        "corners": [
+          [32, 63],
+          [32, 56]
+        ]
+      }
+    ],
+    "buildings": []
+  }
+}

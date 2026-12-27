@@ -1,0 +1,14 @@
+{
+  "id": "temple-head",
+  "name": "Temple Head",
+  "description": "A stone giant who has slept under the vines for centuries.",
+  "model": "temple-head",
+  "size": {
+    "width": 2,
+    "depth": 2
+  },
+  "height": 5.6,
+  "cost": 34000,
+  "colour": "#7f8a6d",
+  "placing": "ground"
+}

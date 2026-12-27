@@ -1,0 +1,265 @@
+{
+  "id": "timber-fang",
+  "name": "Timber Fang",
+  "description": "A wooden Coaster with a steep first drop and three banked turns.",
+  "style": "wooden",
+  "theme": {
+    "car": "timber-fang-car",
+    "station": "timber-fang-station",
+    "track": {
+      "rails": "#b3b8bf",
+      "body": "#a26f42",
+      "ties": "#c39a68",
+      "supports": "#a9794a",
+      "braces": "#86592f",
+      "lights": "#fff3d6",
+      "launch": "#c8642a"
+    },
+    "scenes": {}
+  },
+  "capacity": 20,
+  "cost": 1503100,
+  "runningCost": 646,
+  "price": 1100,
+  "excitement": 7.5,
+  "intensity": 6.6,
+  "nausea": 4.2,
+  "colour": "#8a5a34",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16,
+      "turn": 90,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 25,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 45,
+      "turn": 0,
+      "slope": 25,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 90,
+      "slope": -4,
+      "bank": 14
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": -48,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.5,
+      "turn": 0,
+      "slope": -48,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 30,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 22,
+      "turn": 0,
+      "slope": -28,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": -28,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12,
+      "turn": 0,
+      "slope": 14,
+      "bank": 30
+    },
+    {
+      "kind": "track",
+      "length": 22,
+      "turn": 90,
+      "slope": 4,
+      "bank": 54
+    },
+    {
+      "kind": "track",
+      "length": 22,
+      "turn": 90,
+      "slope": -11,
+      "bank": 50
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": -13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": 4,
+      "bank": -26
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": -90,
+      "slope": 3,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 20,
+      "turn": -90,
+      "slope": -8,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": -9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": -16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": -3,
+      "bank": 24
+    },
+    {
+      "kind": "track",
+      "length": 19,
+      "turn": 90,
+      "slope": 1,
+      "bank": 46
+    },
+    {
+      "kind": "track",
+      "length": 19,
+      "turn": 90,
+      "slope": -5,
+      "bank": 38
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": -2,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": -1,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 150000,
+    "after": ["pirate-galleon"]
+  }
+}

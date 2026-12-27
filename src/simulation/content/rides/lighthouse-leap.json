@@ -1,0 +1,193 @@
+{
+  "id": "lighthouse-leap",
+  "name": "Lighthouse Leap",
+  "description": "A lifeboat is winched to the top of the lighthouse for a fine sea view, then dropped to ride the waves.",
+  "engine": "drop-tower",
+  "model": "lighthouse-leap",
+  "size": {
+    "width": 5,
+    "depth": 4
+  },
+  "height": 26,
+  "capacity": 10,
+  "duration": 58.5,
+  "cost": 720000,
+  "runningCost": 390,
+  "price": 850,
+  "excitement": 5.9,
+  "intensity": 5.2,
+  "nausea": 3.9,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 3,
+    "z": 4
+  },
+  "colour": "#c8322b",
+  "motion": {
+    "base": 1.05,
+    "benches": [
+      {
+        "z": 2.2,
+        "height": 0.3,
+        "seats": 5,
+        "width": 3.4
+      },
+      {
+        "z": 3.05,
+        "height": 0,
+        "seats": 5,
+        "width": 3.4
+      }
+    ],
+    "moves": [
+      {
+        "kind": "pause",
+        "seconds": 1
+      },
+      {
+        "kind": "rise",
+        "to": 15,
+        "seconds": 11,
+        "speedUp": 0.2,
+        "slowDown": 0.2
+      },
+      {
+        "kind": "pause",
+        "seconds": 2.5
+      },
+      {
+        "kind": "drop",
+        "to": 2,
+        "seconds": 3,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 1.3,
+        "times": 3,
+        "seconds": 2.3,
+        "keeps": 0.75
+      },
+      {
+        "kind": "rise",
+        "to": 9,
+        "seconds": 4,
+        "speedUp": 0.4,
+        "slowDown": 0.4
+      },
+      {
+        "kind": "pause",
+        "seconds": 1
+      },
+      {
+        "kind": "drop",
+        "to": 3,
+        "seconds": 2.2,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 1.1,
+        "times": 2,
+        "seconds": 2.1,
+        "keeps": 0.75
+      },
+      {
+        "kind": "rise",
+        "to": 15,
+        "seconds": 7,
+        "speedUp": 0.3,
+        "slowDown": 0.3
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.5
+      },
+      {
+        "kind": "drop",
+        "to": 10,
+        "seconds": 1.8,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.8
+      },
+      {
+        "kind": "drop",
+        "to": 1,
+        "seconds": 2.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.9,
+        "times": 3,
+        "seconds": 2.2,
+        "keeps": 0.75
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.8
+      }
+    ],
+    "carriage": {
+      "inner": 1.52,
+      "below": 0.65,
+      "above": 2.35
+    },
+    "tower": {
+      "radius": 1.46,
+      "top": 19.4
+    },
+    "trims": [
+      {
+        "part": "lamp",
+        "place": [0, 21.9, 0],
+        "kind": "turn",
+        "axis": "y",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0
+          },
+          {
+            "at": 3,
+            "to": 90
+          },
+          {
+            "at": 55.5,
+            "to": 2070
+          },
+          {
+            "at": 58.5,
+            "to": 2160
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 80000,
+    "after": ["frog-hopper"]
+  },
+  "light": {
+    "colour": "#ffe6b0",
+    "radius": 13
+  },
+  "inRain": 0.55
+}

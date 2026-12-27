@@ -1,0 +1,53 @@
+{
+  "id": "frost-fillies",
+  "name": "Frost Fillies",
+  "description": "Snow-white fillies leap one after another round a crystal palace, with sleighs for two.",
+  "engine": "carousel",
+  "model": "frost-fillies",
+  "size": { "width": 5, "depth": 5 },
+  "height": 10.6,
+  "capacity": 20,
+  "duration": 84,
+  "cost": 580000,
+  "runningCost": 310,
+  "price": 700,
+  "excitement": 4.4,
+  "intensity": 2.3,
+  "nausea": 2.1,
+  "entrance": { "x": 1, "z": 5 },
+  "exit": { "x": 3, "z": 5 },
+  "colour": "#bfe0f2",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 11,
+    "deckHeight": 0.45,
+    "rows": [
+      {
+        "radius": 4.8,
+        "seats": 10,
+        "offset": 0,
+        "saddleHeight": 1.68,
+        "rise": 0.42,
+        "risesPerTurn": 3,
+        "shapes": [0, 1, 2, 0, 1],
+        "swell": 1,
+        "tilt": { "degrees": 9, "pole": 0.42 },
+        "space": { "below": 0.98, "length": 2.2, "width": 0.8 }
+      },
+      {
+        "radius": 2.9,
+        "seats": 5,
+        "offset": 0.5,
+        "saddleHeight": 0.72,
+        "rise": 0.05,
+        "risesPerTurn": 4,
+        "shapes": [3],
+        "bench": { "riders": 2, "width": 1.06 },
+        "space": { "below": 0.62, "length": 2, "width": 1.5 }
+      }
+    ]
+  },
+  "research": { "cost": 60000, "after": ["swan-circle"] },
+  "light": { "colour": "#bfe6ff", "radius": 12 },
+  "inRain": 0.9
+}

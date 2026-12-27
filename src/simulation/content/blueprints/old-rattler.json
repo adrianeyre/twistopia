@@ -1,0 +1,282 @@
+{
+  "id": "old-rattler",
+  "name": "Old Rattler",
+  "description": "A long wooden Coaster that rattles out across the desert and back, through the bones of something bigger.",
+  "style": "wooden",
+  "theme": {
+    "car": "old-rattler-car",
+    "station": "old-rattler-station",
+    "track": {
+      "rails": "#b9a994",
+      "body": "#8a4b2c",
+      "ties": "#d2a56c",
+      "supports": "#b98a55",
+      "braces": "#94603a",
+      "lights": "#ffe2a8",
+      "launch": "#c8642a"
+    },
+    "scenes": {
+      "bones": {
+        "kind": "model",
+        "model": "old-rattler-bones",
+        "width": 7,
+        "length": 13,
+        "height": 6,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 1697100,
+  "runningCost": 666,
+  "price": 1050,
+  "excitement": 7.7,
+  "intensity": 6.7,
+  "nausea": 3.5,
+  "colour": "#c9813f",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "lift",
+      "length": 15,
+      "turn": -90,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "lift",
+      "length": 15,
+      "turn": -90,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 25,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 47.9,
+      "turn": 0,
+      "slope": 25,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 13
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": 90,
+      "slope": -4,
+      "bank": 13
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -4,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.2,
+      "turn": 0,
+      "slope": -48,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17.9,
+      "turn": 0,
+      "slope": -48,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.8,
+      "turn": 0,
+      "slope": 28,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.6,
+      "turn": 0,
+      "slope": 28,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.3,
+      "turn": 0,
+      "slope": -28,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.9,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.7,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.3,
+      "turn": 0,
+      "slope": 6,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 6,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 19.6,
+      "turn": -90,
+      "slope": 4,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 16,
+      "turn": -90,
+      "slope": -10,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 49,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": 0,
+      "slope": 17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 17.1,
+      "turn": 0,
+      "slope": -17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.4,
+      "turn": 0,
+      "slope": 17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.2,
+      "turn": 0,
+      "slope": -17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.6,
+      "turn": 0,
+      "slope": -17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 21.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -47,
+      "scene": "bones"
+    },
+    {
+      "kind": "track",
+      "length": 31.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -47
+    },
+    {
+      "kind": "track",
+      "length": 14.1,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 26,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 140000,
+    "after": ["timber-fang"]
+  }
+}

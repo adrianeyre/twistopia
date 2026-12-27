@@ -1,0 +1,95 @@
+{
+  "id": "octopus",
+  "name": "Octopus",
+  "description": "A giant octopus waves its eight arms, with a spinning shell on the end of each one.",
+  "engine": "spinner",
+  "model": "octopus",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 7.4,
+  "capacity": 16,
+  "duration": 68,
+  "cost": 520000,
+  "runningCost": 280,
+  "price": 720,
+  "excitement": 5.2,
+  "intensity": 4.8,
+  "nausea": 5.6,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#d4553a",
+  "motion": {
+    "easeSeconds": 9,
+    "stages": [
+      {
+        "part": "hub",
+        "count": 1,
+        "radius": 0,
+        "height": 0,
+        "turns": 9
+      },
+      {
+        "part": "shell",
+        "shapes": 4,
+        "count": 8,
+        "radius": 1.5,
+        "height": 1.95,
+        "turns": -13,
+        "sway": {
+          "degrees": 60,
+          "times": 7
+        },
+        "arm": {
+          "part": "arm",
+          "length": 4.2,
+          "radius": 0.22,
+          "low": -16,
+          "high": 30,
+          "rises": 13,
+          "waves": 3
+        },
+        "space": {
+          "radius": 1.0,
+          "below": 0.45,
+          "above": 1.9
+        }
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.31,
+        "y": 0.62,
+        "z": 0.22,
+        "faces": 0
+      },
+      {
+        "x": 0.31,
+        "y": 0.62,
+        "z": 0.22,
+        "faces": 0
+      }
+    ],
+    "bounds": {
+      "inner": 1.5,
+      "outer": 6.9,
+      "floor": 0.3
+    }
+  },
+  "research": {
+    "cost": 55000,
+    "after": ["teacups"]
+  },
+  "light": {
+    "colour": "#ffc9a8",
+    "radius": 12
+  },
+  "inRain": 0.6
+}

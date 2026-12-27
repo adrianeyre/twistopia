@@ -1,0 +1,389 @@
+{
+  "id": "zephyr",
+  "name": "Zephyr",
+  "description": "Float along on the breath of the west wind, over soft clouds and past his puffed-out cheeks.",
+  "style": "flying",
+  "theme": {
+    "car": "zephyr-car",
+    "station": "zephyr-station",
+    "track": {
+      "rails": "#ffffff",
+      "body": "#9ec9ef",
+      "ties": "#f3d58a",
+      "supports": "#dbe7f3",
+      "braces": "#b9cfe6",
+      "lights": "#fff3d0",
+      "launch": "#9fe0ff"
+    },
+    "scenes": {
+      "wind": {
+        "kind": "model",
+        "model": "zephyr-wind",
+        "width": 16,
+        "length": 14,
+        "height": 15,
+        "across": -16
+      },
+      "clouds": {
+        "kind": "model",
+        "model": "zephyr-clouds",
+        "width": 14,
+        "length": 16,
+        "height": 11,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 2981300,
+  "runningCost": 1121,
+  "price": 1100,
+  "excitement": 6.3,
+  "intensity": 4.1,
+  "nausea": 3.1,
+  "colour": "#9ec9ef",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 23.7,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 34,
+      "turn": -150,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "track",
+      "length": 3.5,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 21.7,
+      "turn": 0,
+      "slope": -22,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "clouds"
+    },
+    {
+      "kind": "track",
+      "length": 6.6,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.9,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 30
+    },
+    {
+      "kind": "track",
+      "length": 46,
+      "turn": 155,
+      "slope": -7,
+      "bank": 30
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 15.1,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.3,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.8,
+      "turn": 0,
+      "slope": 12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -31
+    },
+    {
+      "kind": "track",
+      "length": 3.142,
+      "turn": -10,
+      "slope": -0.2632,
+      "bank": -31
+    },
+    {
+      "kind": "track",
+      "length": 53.416,
+      "turn": -170,
+      "slope": -4.7368,
+      "bank": -31,
+      "scene": "wind"
+    },
+    {
+      "kind": "track",
+      "length": 3.142,
+      "turn": -10,
+      "slope": -5,
+      "bank": -31
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.2,
+      "turn": 0,
+      "slope": 11,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16.2,
+      "turn": 0,
+      "slope": 11,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 25.2,
+      "turn": 0,
+      "slope": -9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 22.3,
+      "turn": -85,
+      "slope": 0,
+      "bank": -45
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.6,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.8,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 21.5,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 30.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -41
+    },
+    {
+      "kind": "track",
+      "length": 23.6,
+      "turn": -90,
+      "slope": 0,
+      "bank": -41
+    },
+    {
+      "kind": "track",
+      "length": 5.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 16,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 170000,
+    "after": ["flying"]
+  }
+}

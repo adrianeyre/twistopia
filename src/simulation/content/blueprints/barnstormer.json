@@ -1,0 +1,310 @@
+{
+  "id": "barnstormer",
+  "name": "Barnstormer",
+  "description": "Fly an old biplane straight through the barn, then climb away over the fields and round the haystack.",
+  "style": "wooden",
+  "theme": {
+    "car": "barnstormer-car",
+    "station": "barnstormer-station",
+    "track": {
+      "rails": "#b3b8bf",
+      "body": "#a8322a",
+      "ties": "#e9dcc0",
+      "supports": "#efe6d2",
+      "braces": "#d8cbb0",
+      "lights": "#fff0c8",
+      "launch": "#c8642a"
+    },
+    "scenes": {
+      "barn": {
+        "kind": "model",
+        "model": "barnstormer-barn",
+        "width": 9.6,
+        "length": 12,
+        "height": 9.5,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 1818200,
+  "runningCost": 705,
+  "price": 1000,
+  "excitement": 7.3,
+  "intensity": 6.3,
+  "nausea": 3.6,
+  "colour": "#b5382c",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -13
+    },
+    {
+      "kind": "lift",
+      "length": 15,
+      "turn": -90,
+      "slope": 0,
+      "bank": -13
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": -13
+    },
+    {
+      "kind": "lift",
+      "length": 15,
+      "turn": -90,
+      "slope": 0,
+      "bank": -13
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 43.5,
+      "turn": 0,
+      "slope": 26,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 14
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": 90,
+      "slope": 0,
+      "bank": 28
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": 90,
+      "slope": -20,
+      "bank": 28
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.1,
+      "turn": 0,
+      "slope": -44,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 11.2,
+      "turn": 0,
+      "slope": -44,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "barn"
+    },
+    {
+      "kind": "track",
+      "length": 11.1,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.3,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 18.8,
+      "turn": -90,
+      "slope": 0,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 20.7,
+      "turn": -90,
+      "slope": -12,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.3,
+      "turn": 0,
+      "slope": 18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.3,
+      "turn": 0,
+      "slope": -18,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8,
+      "turn": 0,
+      "slope": 17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13.1,
+      "turn": 0,
+      "slope": -17,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 43.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 31.2,
+      "turn": -180,
+      "slope": -5,
+      "bank": -55
+    },
+    {
+      "kind": "track",
+      "length": 38.2,
+      "turn": -180,
+      "slope": -5,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 21.7,
+      "turn": -90,
+      "slope": -3,
+      "bank": -54
+    },
+    {
+      "kind": "track",
+      "length": 24.9,
+      "turn": 0,
+      "slope": -3,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 26.8,
+      "turn": -90,
+      "slope": 0,
+      "bank": -50
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 24,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 130000,
+    "after": ["timber-fang"]
+  }
+}

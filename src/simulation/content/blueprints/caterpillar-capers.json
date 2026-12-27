@@ -1,0 +1,226 @@
+{
+  "id": "caterpillar-capers",
+  "name": "Caterpillar Capers",
+  "description": "A gentle ride on a smiling caterpillar, over the leaves and right through a juicy apple.",
+  "style": "junior",
+  "theme": {
+    "car": "caterpillar-capers-car",
+    "station": "caterpillar-capers-station",
+    "track": {
+      "rails": "#f7d23e",
+      "body": "#e2463f",
+      "ties": "#f7efe0",
+      "supports": "#5aa83a",
+      "braces": "#3f8a2c",
+      "lights": "#fff0a8",
+      "launch": "#e2463f"
+    },
+    "scenes": {
+      "apple": {
+        "kind": "model",
+        "model": "caterpillar-capers-apple",
+        "width": 8,
+        "length": 8,
+        "height": 8.2,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 12,
+  "cost": 571300,
+  "runningCost": 332,
+  "price": 500,
+  "excitement": 3.7,
+  "intensity": 2.1,
+  "nausea": 1.8,
+  "colour": "#6fbf3f",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "lift",
+      "length": 14,
+      "turn": -90,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 7.6,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": -3,
+      "bank": -4
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -3,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 23.4,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -27
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -27
+    },
+    {
+      "kind": "track",
+      "length": 10,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "apple"
+    },
+    {
+      "kind": "track",
+      "length": 15.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -22
+    },
+    {
+      "kind": "track",
+      "length": 13.4,
+      "turn": -90,
+      "slope": 0,
+      "bank": -22
+    },
+    {
+      "kind": "track",
+      "length": 46.6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 30000,
+    "after": ["junior"]
+  }
+}

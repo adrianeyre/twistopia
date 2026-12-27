@@ -1,0 +1,53 @@
+{
+  "id": "star-steeds",
+  "name": "Star Steeds",
+  "description": "Winged horses that soar in a wave under a dome of stars, with moon seats for two.",
+  "engine": "carousel",
+  "model": "star-steeds",
+  "size": { "width": 6, "depth": 6 },
+  "height": 11.6,
+  "capacity": 24,
+  "duration": 95,
+  "cost": 680000,
+  "runningCost": 340,
+  "price": 750,
+  "excitement": 4.7,
+  "intensity": 2.2,
+  "nausea": 2,
+  "entrance": { "x": 1, "z": 6 },
+  "exit": { "x": 4, "z": 6 },
+  "colour": "#2b3a86",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 11,
+    "deckHeight": 0.45,
+    "rows": [
+      {
+        "radius": 5.8,
+        "seats": 12,
+        "offset": 0,
+        "saddleHeight": 1.75,
+        "rise": 0.45,
+        "risesPerTurn": 2,
+        "shapes": [0, 1, 2],
+        "swell": 2,
+        "tilt": { "degrees": 9, "pole": 0.42 },
+        "space": { "below": 0.95, "length": 2.2, "width": 1.8 }
+      },
+      {
+        "radius": 3.6,
+        "seats": 6,
+        "offset": 0.5,
+        "saddleHeight": 0.95,
+        "rise": 0.12,
+        "risesPerTurn": 3,
+        "shapes": [3],
+        "bench": { "riders": 2, "width": 1.1 },
+        "space": { "below": 0.62, "length": 1.8, "width": 1.5 }
+      }
+    ]
+  },
+  "research": { "cost": 75000, "after": ["sea-horses"] },
+  "light": { "colour": "#b9c6ff", "radius": 13 },
+  "inRain": 0.95
+}

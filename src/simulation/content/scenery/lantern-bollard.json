@@ -1,0 +1,20 @@
+{
+  "id": "lantern-bollard",
+  "name": "Lantern Bollard",
+  "description": "A low lantern that lights the edge of a path.",
+  "model": "lantern-bollard",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.2,
+  "solid": 0.2,
+  "placing": "ground",
+  "cost": 3000,
+  "colour": "#3a3f45",
+  "light": {
+    "colour": "#ffd090",
+    "radius": 6
+  },
+  "anywhere": true
+}

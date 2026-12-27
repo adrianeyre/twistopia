@@ -1,0 +1,40 @@
+{
+  "id": "shooting-gallery",
+  "name": "Shooting Gallery",
+  "description": "Knock down tin stars and ducks with a cork gun.",
+  "model": "shooting-gallery",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.4,
+  "cost": 84000,
+  "runningCost": 60,
+  "colour": "#1f7f86",
+  "serviceSeconds": 11,
+  "product": {
+    "kind": "game",
+    "name": "Cuddly bear",
+    "cost": 700,
+    "price": 350,
+    "worth": 420,
+    "model": "cuddly-bear",
+    "place": "arm",
+    "appeal": 0.45,
+    "chance": 0.25,
+    "demand": {
+      "sunny": 1.1,
+      "cloudy": 1,
+      "rainy": 0.5
+    },
+    "stock": 30
+  },
+  "research": {
+    "cost": 26000,
+    "after": ["coconut-shy"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "bat-loft",
+  "name": "Bat Loft",
+  "description": "Swing out from the hay loft with a family of sleepy bats. A gentle first go at hanging under the rails.",
+  "style": "inverted",
+  "theme": {
+    "car": "bat-loft-car",
+    "station": "bat-loft-station",
+    "track": {
+      "rails": "#f0c25a",
+      "body": "#7a3f6b",
+      "ties": "#d88c3a",
+      "supports": "#9a6a48",
+      "braces": "#6e4630",
+      "lights": "#ffd58a",
+      "launch": "#ffb84a"
+    },
+    "scenes": {
+      "loft": {
+        "kind": "model",
+        "model": "bat-loft-barn",
+        "width": 12,
+        "length": 15,
+        "height": 12,
+        "across": 0
+      }
+    }
+  },
+  "capacity": 14,
+  "cost": 1896700,
+  "runningCost": 827,
+  "price": 900,
+  "excitement": 5.3,
+  "intensity": 4.4,
+  "nausea": 3.1,
+  "colour": "#7a3f6b",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 17,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 8,
+      "turn": 0,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 33,
+      "turn": -180,
+      "slope": 0,
+      "bank": -12
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.4,
+      "turn": 0,
+      "slope": -21.856787605958825,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 19.7,
+      "turn": 0,
+      "slope": -21.856787605958825,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "loft"
+    },
+    {
+      "kind": "track",
+      "length": 7.2,
+      "turn": 0,
+      "slope": 15.508637789509297,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.4,
+      "turn": 0,
+      "slope": 15.508637789509297,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 33
+    },
+    {
+      "kind": "track",
+      "length": 22.7,
+      "turn": 100,
+      "slope": -6,
+      "bank": 33
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 13,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -46
+    },
+    {
+      "kind": "track",
+      "length": 27.2,
+      "turn": -120,
+      "slope": 10,
+      "bank": -37
+    },
+    {
+      "kind": "track",
+      "length": 19.3,
+      "turn": -85,
+      "slope": -8,
+      "bank": -37
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 25.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 2.9140292633708857,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.1,
+      "turn": 0,
+      "slope": 2.9140292633708857,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 14.3,
+      "turn": 0,
+      "slope": -10,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.9,
+      "turn": 0,
+      "slope": 0,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 17,
+      "turn": -75,
+      "slope": 0,
+      "bank": -43
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 12,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 140000,
+    "after": ["inverted"]
+  }
+}

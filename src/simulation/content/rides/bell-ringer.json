@@ -1,0 +1,382 @@
+{
+  "id": "bell-ringer",
+  "name": "Bell Ringer",
+  "description": "A giant hammer sends you up the strength tester. Will this swing be the one that rings the bell?",
+  "engine": "drop-tower",
+  "model": "bell-ringer",
+  "size": {
+    "width": 4,
+    "depth": 3
+  },
+  "height": 19,
+  "capacity": 8,
+  "duration": 43.55,
+  "cost": 340000,
+  "runningCost": 190,
+  "price": 560,
+  "excitement": 4.7,
+  "intensity": 4.0,
+  "nausea": 2.9,
+  "entrance": {
+    "x": 0,
+    "z": 3
+  },
+  "exit": {
+    "x": 3,
+    "z": 3
+  },
+  "colour": "#c9282d",
+  "motion": {
+    "base": 1,
+    "benches": [
+      {
+        "z": 1.15,
+        "height": 0,
+        "seats": 8,
+        "width": 4.96
+      }
+    ],
+    "moves": [
+      {
+        "kind": "pause",
+        "seconds": 2
+      },
+      {
+        "kind": "rise",
+        "to": 4.2,
+        "seconds": 1.3,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.3
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.7,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.5,
+        "times": 2,
+        "seconds": 0.9,
+        "keeps": 0.6
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.8
+      },
+      {
+        "kind": "rise",
+        "to": 7.4,
+        "seconds": 1.65,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.3
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 2.2,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.7,
+        "times": 2,
+        "seconds": 1.1,
+        "keeps": 0.6
+      },
+      {
+        "kind": "pause",
+        "seconds": 2
+      },
+      {
+        "kind": "rise",
+        "to": 10.4,
+        "seconds": 2,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.6
+      },
+      {
+        "kind": "drop",
+        "to": 4,
+        "seconds": 2,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 1.2,
+        "times": 2,
+        "seconds": 1.4,
+        "keeps": 0.7
+      },
+      {
+        "kind": "drop",
+        "to": 1,
+        "seconds": 1.4,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.2
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 0.9,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.4
+      },
+      {
+        "kind": "rise",
+        "to": 10.4,
+        "seconds": 2,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 1.2
+      },
+      {
+        "kind": "drop",
+        "to": 6.5,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 3,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "pause",
+        "seconds": 0.5
+      },
+      {
+        "kind": "drop",
+        "to": 0,
+        "seconds": 1.6,
+        "speedUp": 0.5,
+        "slowDown": 0.5
+      },
+      {
+        "kind": "bounce",
+        "height": 0.6,
+        "times": 3,
+        "seconds": 1,
+        "keeps": 0.6
+      },
+      {
+        "kind": "pause",
+        "seconds": 1
+      }
+    ],
+    "carriage": {
+      "inner": 0.55,
+      "below": 0.4,
+      "above": 2.45
+    },
+    "tower": {
+      "radius": 0.48,
+      "top": 13.9
+    },
+    "trims": [
+      {
+        "part": "hammer",
+        "place": [5, 0.62, -1.75],
+        "kind": "turn",
+        "axis": "z",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0
+          },
+          {
+            "at": 0.8,
+            "to": -18
+          },
+          {
+            "at": 1.95,
+            "to": 79
+          },
+          {
+            "at": 2.5,
+            "to": 74
+          },
+          {
+            "at": 3.9,
+            "to": 0
+          },
+          {
+            "at": 7.7,
+            "to": -18
+          },
+          {
+            "at": 8.85,
+            "to": 79
+          },
+          {
+            "at": 9.4,
+            "to": 74
+          },
+          {
+            "at": 10.8,
+            "to": 0
+          },
+          {
+            "at": 16.05,
+            "to": -18
+          },
+          {
+            "at": 17.2,
+            "to": 79
+          },
+          {
+            "at": 17.75,
+            "to": 74
+          },
+          {
+            "at": 19.15,
+            "to": 0
+          },
+          {
+            "at": 29.35,
+            "to": -18
+          },
+          {
+            "at": 30.5,
+            "to": 79
+          },
+          {
+            "at": 31.05,
+            "to": 74
+          },
+          {
+            "at": 32.45,
+            "to": 0
+          }
+        ]
+      },
+      {
+        "part": "bell",
+        "place": [0, 16.27, 0.3],
+        "kind": "turn",
+        "axis": "x",
+        "keys": [
+          {
+            "at": 0,
+            "to": 0
+          },
+          {
+            "at": 19.17,
+            "to": 0
+          },
+          {
+            "at": 19.52,
+            "to": 20
+          },
+          {
+            "at": 20.22,
+            "to": -14.4
+          },
+          {
+            "at": 20.92,
+            "to": 10.4
+          },
+          {
+            "at": 21.62,
+            "to": -7.5
+          },
+          {
+            "at": 22.32,
+            "to": 5.4
+          },
+          {
+            "at": 23.02,
+            "to": -3.9
+          },
+          {
+            "at": 23.72,
+            "to": 2.8
+          },
+          {
+            "at": 24.42,
+            "to": 0
+          },
+          {
+            "at": 32.47,
+            "to": 0
+          },
+          {
+            "at": 32.82,
+            "to": 20
+          },
+          {
+            "at": 33.52,
+            "to": -14.4
+          },
+          {
+            "at": 34.22,
+            "to": 10.4
+          },
+          {
+            "at": 34.92,
+            "to": -7.5
+          },
+          {
+            "at": 35.62,
+            "to": 5.4
+          },
+          {
+            "at": 36.32,
+            "to": -3.9
+          },
+          {
+            "at": 37.02,
+            "to": 2.8
+          },
+          {
+            "at": 37.72,
+            "to": 0
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 45000,
+    "after": ["frog-hopper"]
+  },
+  "light": {
+    "colour": "#ffd79a",
+    "radius": 10
+  },
+  "inRain": 0.65
+}

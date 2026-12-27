@@ -1,0 +1,77 @@
+{
+  "id": "viking-longboat",
+  "name": "Viking Longboat",
+  "description": "Two crews sit back to back behind their shields as a dragon ship surges over the waves.",
+  "engine": "pendulum",
+  "model": "viking-longboat",
+  "size": {
+    "width": 8,
+    "depth": 4
+  },
+  "height": 12.6,
+  "capacity": 24,
+  "duration": 76,
+  "cost": 860000,
+  "runningCost": 440,
+  "price": 900,
+  "excitement": 5.8,
+  "intensity": 5.2,
+  "nausea": 5,
+  "entrance": {
+    "x": 2,
+    "z": 4
+  },
+  "exit": {
+    "x": 5,
+    "z": 4
+  },
+  "colour": "#8a5a30",
+  "motion": {
+    "maxAngle": 54,
+    "period": 6.6,
+    "buildUpSeconds": 28,
+    "slowDownSeconds": 24,
+    "axleHeight": 9.2,
+    "cradle": {
+      "arm": 6.6,
+      "level": 0.5,
+      "rows": [
+        {
+          "y": -0.35,
+          "z": 0.34,
+          "seats": 12,
+          "width": 7.44,
+          "faces": 180
+        },
+        {
+          "y": -0.35,
+          "z": -0.34,
+          "seats": 12,
+          "width": 7.44,
+          "faces": 0
+        }
+      ],
+      "above": 0.8,
+      "below": 1.5
+    },
+    "hull": {
+      "halfLength": 5.6,
+      "halfWidth": 1.6,
+      "below": 8.9
+    },
+    "frame": {
+      "legZ": 2.6,
+      "footX": 4.4,
+      "platformTop": 1.8
+    }
+  },
+  "research": {
+    "cost": 95000,
+    "after": ["pirate-galleon"]
+  },
+  "light": {
+    "colour": "#ffcf94",
+    "radius": 12
+  },
+  "inRain": 0.6
+}

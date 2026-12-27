@@ -1,0 +1,15 @@
+{
+  "id": "astronaut-statue",
+  "name": "Astronaut Statue",
+  "description": "A brave explorer who waves to everybody who walks by.",
+  "model": "astronaut-statue",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3,
+  "solid": 0.9,
+  "cost": 11000,
+  "colour": "#f1f2f5",
+  "placing": "ground"
+}

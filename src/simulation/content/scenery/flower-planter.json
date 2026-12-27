@@ -1,0 +1,16 @@
+{
+  "id": "flower-planter",
+  "name": "Flower Planter",
+  "description": "A wooden tub of bright flowers.",
+  "model": "flower-planter",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 1.4,
+  "solid": 1.0,
+  "cost": 2500,
+  "colour": "#c8553d",
+  "placing": "ground",
+  "anywhere": true
+}

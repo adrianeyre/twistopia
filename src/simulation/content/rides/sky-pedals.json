@@ -1,0 +1,143 @@
+{
+  "id": "sky-pedals",
+  "name": "Sky Pedals",
+  "description": "Pedal a flying machine for two along slim rails, with a propeller that spins as you go.",
+  "engine": "transport",
+  "model": "sky-pedals",
+  "size": {
+    "width": 6,
+    "depth": 4
+  },
+  "height": 9.8,
+  "capacity": 10,
+  "duration": 50,
+  "cost": 720000,
+  "runningCost": 250,
+  "price": 500,
+  "excitement": 4,
+  "intensity": 1.9,
+  "nausea": 0.9,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 4,
+    "z": 4
+  },
+  "colour": "#3f7f6f",
+  "motion": {
+    "interval": 9,
+    "boarding": 6,
+    "loading": "stopped",
+    "trains": 12,
+    "speed": {
+      "open": 2.6,
+      "platform": 1,
+      "change": 0.8
+    },
+    "track": {
+      "kind": "trestle",
+      "station": 2.4,
+      "open": 5,
+      "slope": 0.16,
+      "halfWidth": 1.3,
+      "above": 2.8,
+      "below": 0.8,
+      "colour": "#3f7f6f"
+    },
+    "leaves": {
+      "x": 7,
+      "z": 1
+    },
+    "returns": {
+      "x": -2,
+      "z": 1
+    },
+    "course": [
+      {
+        "x": 8,
+        "z": -5
+      },
+      {
+        "x": 4,
+        "z": -7
+      },
+      {
+        "x": 6,
+        "z": -11
+      },
+      {
+        "x": -1,
+        "z": -11
+      },
+      {
+        "x": 1,
+        "z": -7
+      },
+      {
+        "x": -3,
+        "z": -4
+      }
+    ],
+    "limits": {
+      "corners": 14,
+      "length": 420,
+      "bend": 3.6,
+      "tightest": 2.8,
+      "cost": 2400
+    },
+    "train": [
+      {
+        "part": "flyer",
+        "behind": 0,
+        "length": 2.9,
+        "wheelbase": 1.5
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.32,
+        "y": 0.62,
+        "z": 0.1,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.32,
+        "y": 0.62,
+        "z": 0.1,
+        "faces": 0,
+        "car": 0
+      }
+    ],
+    "wheels": [
+      {
+        "part": "propeller",
+        "car": 0,
+        "x": 0,
+        "y": 0.78,
+        "z": 1.42,
+        "radius": 0.55,
+        "axis": "z"
+      },
+      {
+        "part": "chain-wheel",
+        "car": 0,
+        "x": 0,
+        "y": 0.5,
+        "z": -0.72,
+        "radius": 0.32
+      }
+    ]
+  },
+  "research": {
+    "cost": 75000,
+    "after": ["chairlift"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 10
+  },
+  "inRain": 0.4
+}

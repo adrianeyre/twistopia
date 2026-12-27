@@ -1,0 +1,334 @@
+{
+  "id": "soft-play-barn",
+  "name": "Soft Play Barn",
+  "description": "Bounce along the hay, clamber over the foam logs and slide down among the squashy farm animals.",
+  "engine": "route",
+  "model": "soft-play-barn",
+  "size": {
+    "width": 6,
+    "depth": 5
+  },
+  "height": 11.5,
+  "capacity": 12,
+  "duration": 35.8,
+  "cost": 300000,
+  "runningCost": 140,
+  "price": 360,
+  "excitement": 3.3,
+  "intensity": 1.3,
+  "nausea": 0.7,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 4,
+    "z": 5
+  },
+  "colour": "#c23b30",
+  "motion": {
+    "interval": 3,
+    "start": [-4.5, 0, 7.5],
+    "sections": [
+      {
+        "kind": "line",
+        "to": [-4.5, 0, 5.2],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-6.4, 0.35, 3.2],
+        "speed": 1,
+        "endSpeed": 1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-6.4, 0.35, -3],
+        "speed": 1.35,
+        "endSpeed": 1.35,
+        "stance": "stand",
+        "hops": {
+          "count": 4,
+          "height": 0.55
+        }
+      },
+      {
+        "kind": "line",
+        "to": [-6.4, 0.35, -4.9],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-5.4, 0.35, -4.9],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [-1.4, 2.75, -4.9],
+        "speed": 0.8,
+        "endSpeed": 0.8,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [0, 2.75, -4.9],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [1.2, 2.85, -4.9],
+          [2.4, 2.6, -4.9],
+          [3.6, 2.85, -4.9],
+          [4.8, 2.75, -4.9]
+        ],
+        "speed": 0.8,
+        "endSpeed": 0.8,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [6.4, 2.75, -4.9],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [6.4, 2.75, -3.9],
+        "speed": 0.9,
+        "endSpeed": 0.7,
+        "stance": "walk"
+      },
+      {
+        "kind": "curve",
+        "through": [
+          [6.4, 2.45, -3.2],
+          [6.4, 1.5, -1.4],
+          [6.4, 1.25, -0.2],
+          [6.4, 0.55, 1.6]
+        ],
+        "speed": 0.8,
+        "endSpeed": 3.6,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [6.4, 0.35, 3],
+        "speed": 3,
+        "endSpeed": 0.8,
+        "stance": "slide"
+      },
+      {
+        "kind": "line",
+        "to": [4.5, 0, 5.4],
+        "speed": 1.1,
+        "endSpeed": 1.1,
+        "stance": "walk"
+      },
+      {
+        "kind": "line",
+        "to": [4.5, 0, 7.5],
+        "speed": 1.2,
+        "endSpeed": 1.2,
+        "stance": "walk"
+      }
+    ],
+    "actors": [
+      {
+        "part": "ducks",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0.2,
+            "y": 0.25,
+            "z": 0.6,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 0.2,
+            "y": 0.25,
+            "z": 0.6,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "turn",
+            "axis": "y",
+            "amount": 1,
+            "period": 12
+          }
+        ]
+      },
+      {
+        "part": "hen",
+        "keys": [
+          {
+            "at": 0,
+            "x": -2.6,
+            "y": 7.35,
+            "z": 2,
+            "yaw": 20
+          },
+          {
+            "at": 1,
+            "x": -2.6,
+            "y": 7.35,
+            "z": 2,
+            "yaw": 20
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 8,
+            "period": 3.6
+          }
+        ]
+      },
+      {
+        "part": "hen-two",
+        "keys": [
+          {
+            "at": 0,
+            "x": -0.6,
+            "y": 7.35,
+            "z": 2,
+            "yaw": -30
+          },
+          {
+            "at": 1,
+            "x": -0.6,
+            "y": 7.35,
+            "z": 2,
+            "yaw": -30
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 3.9
+          }
+        ]
+      },
+      {
+        "part": "hen-three",
+        "keys": [
+          {
+            "at": 0,
+            "x": 2.9,
+            "y": 7.35,
+            "z": 2,
+            "yaw": 10
+          },
+          {
+            "at": 1,
+            "x": 2.9,
+            "y": 7.35,
+            "z": 2,
+            "yaw": 10
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "z",
+            "amount": 7,
+            "period": 3.4,
+            "offset": 0.5
+          }
+        ]
+      },
+      {
+        "part": "cow-head",
+        "keys": [
+          {
+            "at": 0,
+            "x": -3,
+            "y": 1.55,
+            "z": -0.75,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": -3,
+            "y": 1.55,
+            "z": -0.75,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "x",
+            "amount": 7,
+            "period": 3.6
+          },
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 10,
+            "period": 6.1
+          }
+        ]
+      },
+      {
+        "part": "vane",
+        "keys": [
+          {
+            "at": 0,
+            "x": 0,
+            "y": 10.9,
+            "z": -4,
+            "yaw": 0
+          },
+          {
+            "at": 1,
+            "x": 0,
+            "y": 10.9,
+            "z": -4,
+            "yaw": 0
+          }
+        ],
+        "loops": true,
+        "moves": [
+          {
+            "kind": "rock",
+            "axis": "y",
+            "amount": 50,
+            "period": 12
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 40000,
+    "after": ["ball-pit-fort"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 10
+  },
+  "inRain": 0.75,
+  "follow": 3.5
+}

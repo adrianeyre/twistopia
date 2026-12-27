@@ -1,0 +1,82 @@
+{
+  "id": "quad-trek",
+  "name": "Quad Trek",
+  "description": "Ride your own quad bike over dusty humps, past cacti and under a huge arch of red rock.",
+  "engine": "driving",
+  "model": "quad-trek",
+  "size": { "width": 12, "depth": 10 },
+  "height": 9,
+  "capacity": 8,
+  "duration": 96,
+  "cost": 940000,
+  "runningCost": 420,
+  "price": 920,
+  "excitement": 6.4,
+  "intensity": 5.2,
+  "nausea": 2.4,
+  "entrance": { "x": 3, "z": 10 },
+  "exit": { "x": 8, "z": 10 },
+  "colour": "#c9683c",
+  "motion": {
+    "floor": 0.12,
+    "topSpeed": 5.7,
+    "acceleration": 2.6,
+    "turnRate": 125,
+    "empties": "wait",
+    "car": {
+      "length": 1.95,
+      "width": 1.24,
+      "shapes": 4,
+      "astride": true,
+      "seats": [{ "x": 0, "y": 0.78, "z": 0.26 }],
+      "wheels": [
+        { "part": "tyre", "x": -0.47, "y": 0.29, "z": -0.6, "radius": 0.29, "steers": true },
+        { "part": "tyre", "x": 0.47, "y": 0.29, "z": -0.6, "radius": 0.29, "steers": true },
+        { "part": "tyre", "x": -0.47, "y": 0.29, "z": 0.6, "radius": 0.29, "steers": false },
+        { "part": "tyre", "x": 0.47, "y": 0.29, "z": 0.6, "radius": 0.29, "steers": false }
+      ],
+      "steering": { "part": "handlebars", "x": 0, "y": 1.04, "z": -0.19, "tilt": 25 }
+    },
+    "ground": {
+      "kind": "course",
+      "corners": [
+        { "x": -14.2, "z": 8.6, "radius": 3.4 },
+        { "x": 14.2, "z": 8.6, "radius": 3.4 },
+        { "x": 14.2, "z": -11, "radius": 3.2 },
+        { "x": 6.2, "z": -11, "radius": 3.2 },
+        { "x": 3.2, "z": 1.4, "radius": 2.7 },
+        { "x": -5.4, "z": 1.4, "radius": 2.7 },
+        { "x": -5.9, "z": -11, "radius": 3 },
+        { "x": -14.2, "z": -11, "radius": 3.2 }
+      ],
+      "humps": [
+        { "at": 8, "length": 5.5, "height": 0.6 },
+        { "at": 31.5, "length": 5, "height": 0.5 },
+        { "at": 70, "length": 4.6, "height": 0.45 },
+        { "at": 76, "length": 4.6, "height": 0.45 }
+      ],
+      "width": 3.6,
+      "guide": 0.6,
+      "grid": { "cars": 8, "first": 0.6, "apart": 2.6, "right": 0.8 },
+      "home": 30
+    },
+    "actors": [
+      {
+        "part": "pump-wheel",
+        "keys": [{ "at": 0, "x": 9.9, "y": 6.2, "z": 1.35 }],
+        "moves": [{ "kind": "turn", "axis": "z", "amount": 1, "period": 6 }]
+      },
+      {
+        "part": "eagle",
+        "keys": [{ "at": 0, "x": -1, "y": 8, "z": -7 }],
+        "moves": [
+          { "kind": "turn", "axis": "y", "amount": 1, "period": 16 },
+          { "kind": "slide", "axis": "y", "amount": 0.3, "period": 8 }
+        ]
+      }
+    ]
+  },
+  "research": { "cost": 110000, "after": ["moon-buggies"] },
+  "light": { "colour": "#ffd3a0", "radius": 16 },
+  "inRain": 0.4
+}

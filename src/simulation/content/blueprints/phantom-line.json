@@ -1,0 +1,432 @@
+{
+  "id": "phantom-line",
+  "name": "Phantom Line",
+  "description": "A ghostly conductor calls all aboard for the last train through an underground station that closed long ago.",
+  "style": "indoor",
+  "theme": {
+    "car": "phantom-line-car",
+    "station": "phantom-line-station",
+    "track": {
+      "rails": "#a9b8ae",
+      "body": "#3d4a44",
+      "ties": "#5c4634",
+      "supports": "#4a5750",
+      "braces": "#36413c",
+      "lights": "#9dffd0",
+      "launch": "#7dffc8"
+    },
+    "scenes": {
+      "platform": {
+        "kind": "model",
+        "model": "phantom-line-platform",
+        "width": 5,
+        "length": 14,
+        "height": 7,
+        "across": -4.1
+      },
+      "old-tunnel": {
+        "kind": "tunnel",
+        "lining": "rock",
+        "colour": "#4b4f4c",
+        "trim": "#8effd2"
+      }
+    },
+    "shed": {
+      "walls": "#7c4a3c",
+      "trim": "#d8cdb2",
+      "roof": "#46545c",
+      "outside": "terminus",
+      "inside": "lanterns",
+      "lights": ["#a8ffd8", "#4fd6a4", "#d6ff9a"],
+      "brightness": 0.16,
+      "crown": "phantom-line-crown"
+    }
+  },
+  "capacity": 20,
+  "cost": 2119700,
+  "runningCost": 898,
+  "price": 1150,
+  "excitement": 7.2,
+  "intensity": 4.4,
+  "nausea": 4.9,
+  "colour": "#5fae90",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "track",
+      "length": 8.3,
+      "turn": -59,
+      "slope": 0,
+      "bank": -5
+    },
+    {
+      "kind": "track",
+      "length": 6.3,
+      "turn": -45.5,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 3,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 10,
+      "turn": 0,
+      "slope": 22,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 5.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 7.2,
+      "turn": -48.5,
+      "slope": -27,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": -43.4,
+      "slope": -11,
+      "bank": -13
+    },
+    {
+      "kind": "track",
+      "length": 4.8,
+      "turn": 0,
+      "slope": -9,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.6,
+      "turn": 0,
+      "slope": -3,
+      "bank": 30
+    },
+    {
+      "kind": "track",
+      "length": 6.6,
+      "turn": 47.5,
+      "slope": 0,
+      "bank": 28
+    },
+    {
+      "kind": "track",
+      "length": 8.8,
+      "turn": 36,
+      "slope": 0,
+      "bank": 18,
+      "scene": "platform"
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 4,
+      "bank": -27
+    },
+    {
+      "kind": "track",
+      "length": 6.6,
+      "turn": -47.2,
+      "slope": 0,
+      "bank": -31
+    },
+    {
+      "kind": "track",
+      "length": 5.7,
+      "turn": -41,
+      "slope": 0,
+      "bank": -26
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -3,
+      "bank": -23
+    },
+    {
+      "kind": "track",
+      "length": 9.4,
+      "turn": -60.2,
+      "slope": 0,
+      "bank": -19
+    },
+    {
+      "kind": "track",
+      "length": 3.6,
+      "turn": -8.1,
+      "slope": 0,
+      "bank": -10
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 7.7,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 11.9,
+      "turn": 0,
+      "slope": 24,
+      "bank": 0
+    },
+    {
+      "kind": "lift",
+      "length": 12.5,
+      "turn": 0,
+      "slope": 0,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 7.4,
+      "turn": -53.9,
+      "slope": -4,
+      "bank": -13
+    },
+    {
+      "kind": "track",
+      "length": 6.4,
+      "turn": -46.7,
+      "slope": -6,
+      "bank": -11
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": -24,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 4,
+      "turn": 0,
+      "slope": 0,
+      "bank": -18
+    },
+    {
+      "kind": "track",
+      "length": 6.7,
+      "turn": -41.4,
+      "slope": 13,
+      "bank": -20
+    },
+    {
+      "kind": "track",
+      "length": 5.4,
+      "turn": -26.1,
+      "slope": 8,
+      "bank": -16
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 0,
+      "slope": -8,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.8,
+      "turn": 0,
+      "slope": 5,
+      "bank": -13
+    },
+    {
+      "kind": "track",
+      "length": 7.6,
+      "turn": -54.9,
+      "slope": -3,
+      "bank": -14
+    },
+    {
+      "kind": "track",
+      "length": 10.2,
+      "turn": -68.2,
+      "slope": -26,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 5.9,
+      "turn": 26,
+      "slope": 0,
+      "bank": 23
+    },
+    {
+      "kind": "track",
+      "length": 9,
+      "turn": 53.9,
+      "slope": 0,
+      "bank": 25
+    },
+    {
+      "kind": "track",
+      "length": 4.5,
+      "turn": 0,
+      "slope": 29,
+      "bank": 24
+    },
+    {
+      "kind": "track",
+      "length": 12.7,
+      "turn": 83.8,
+      "slope": -14,
+      "bank": 22
+    },
+    {
+      "kind": "track",
+      "length": 8.4,
+      "turn": 51.5,
+      "slope": -19,
+      "bank": 14
+    },
+    {
+      "kind": "track",
+      "length": 4.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 3
+    },
+    {
+      "kind": "track",
+      "length": 15,
+      "turn": 8,
+      "slope": 0,
+      "bank": 8
+    },
+    {
+      "kind": "track",
+      "length": 28.4,
+      "turn": 57.6,
+      "slope": 0,
+      "bank": 24
+    },
+    {
+      "kind": "track",
+      "length": 9.8,
+      "turn": 71,
+      "slope": 0,
+      "bank": 28
+    },
+    {
+      "kind": "track",
+      "length": 12.5,
+      "turn": 50.7,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 9.3,
+      "turn": -8.2,
+      "slope": 0,
+      "bank": -4
+    },
+    {
+      "kind": "track",
+      "length": 5.4,
+      "turn": 0,
+      "slope": 5,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.4,
+      "turn": 0,
+      "slope": -30,
+      "bank": -33
+    },
+    {
+      "kind": "track",
+      "length": 16.2,
+      "turn": -117.3,
+      "slope": 0,
+      "bank": -43,
+      "scene": "old-tunnel"
+    },
+    {
+      "kind": "track",
+      "length": 10.5,
+      "turn": -76.2,
+      "slope": 0,
+      "bank": -39
+    },
+    {
+      "kind": "brakes",
+      "length": 13.3,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 100000,
+    "after": ["indoor"]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "pterosaur-perch",
+  "name": "Pterosaur Perch",
+  "description": "Steer a flapping pterosaur high round its nest, on top of a rumbling volcano.",
+  "engine": "arm-lifter",
+  "model": "pterosaur-perch",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 11,
+  "capacity": 16,
+  "duration": 74,
+  "cost": 540000,
+  "runningCost": 280,
+  "price": 740,
+  "excitement": 5.3,
+  "intensity": 3.6,
+  "nausea": 3.0,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#8a6a4a",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 9,
+    "settleSeconds": 8,
+    "hub": {
+      "radius": 1.3,
+      "height": 2.1
+    },
+    "arms": {
+      "count": 8,
+      "length": 4,
+      "radius": 0.14,
+      "low": -17,
+      "high": 44
+    },
+    "rises": 6,
+    "waves": 3,
+    "leverSeconds": 3.5,
+    "lean": 11,
+    "shapes": 3,
+    "stance": "astride",
+    "seats": [
+      {
+        "x": 0,
+        "y": 1.02,
+        "z": 0,
+        "faces": 0
+      },
+      {
+        "x": 0,
+        "y": 1.02,
+        "z": 0.72,
+        "faces": 0
+      }
+    ],
+    "trims": [
+      {
+        "part": "wing-left",
+        "x": -0.2,
+        "y": 0.74,
+        "z": -0.55,
+        "kind": "rock",
+        "axis": "z",
+        "amount": -13,
+        "perTurn": 4
+      },
+      {
+        "part": "wing-right",
+        "x": 0.2,
+        "y": 0.74,
+        "z": -0.55,
+        "kind": "rock",
+        "axis": "z",
+        "amount": 13,
+        "perTurn": 4
+      }
+    ],
+    "car": {
+      "length": 3.1,
+      "width": 2.7,
+      "below": 0.15,
+      "above": 2.2
+    },
+    "floor": 0.3,
+    "middle": 2.1
+  },
+  "research": {
+    "cost": 65000,
+    "after": ["biplanes"]
+  },
+  "light": {
+    "colour": "#ffb978",
+    "radius": 12
+  },
+  "inRain": 0.5
+}

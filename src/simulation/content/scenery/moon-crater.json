@@ -1,0 +1,15 @@
+{
+  "id": "moon-crater",
+  "name": "Moon Crater",
+  "description": "Something fell from the sky, and it is still warm.",
+  "model": "moon-crater",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.2,
+  "solid": 1.2,
+  "cost": 7000,
+  "colour": "#9c97ae",
+  "placing": "ground"
+}

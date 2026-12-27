@@ -1,0 +1,80 @@
+{
+  "id": "balloon-wheel",
+  "name": "Balloon Wheel",
+  "description": "Eight hot-air balloons that rise over the park, one basket at a time.",
+  "engine": "big-wheel",
+  "model": "balloon-wheel",
+  "size": {
+    "width": 6,
+    "depth": 4
+  },
+  "height": 19.2,
+  "capacity": 32,
+  "duration": 74,
+  "cost": 480000,
+  "runningCost": 260,
+  "price": 650,
+  "excitement": 4,
+  "intensity": 2,
+  "nausea": 1.6,
+  "entrance": {
+    "x": 2,
+    "z": 4
+  },
+  "exit": {
+    "x": 3,
+    "z": 4
+  },
+  "colour": "#d9483b",
+  "motion": {
+    "interval": 10,
+    "boarding": 6,
+    "radius": 7,
+    "axleHeight": 9.45,
+    "cabins": 8,
+    "loading": "stopped",
+    "shapes": 4,
+    "seats": [
+      {
+        "x": -0.66,
+        "y": -1.45,
+        "z": -0.32,
+        "faces": -90
+      },
+      {
+        "x": -0.66,
+        "y": -1.45,
+        "z": 0.32,
+        "faces": -90
+      },
+      {
+        "x": 0.66,
+        "y": -1.45,
+        "z": -0.32,
+        "faces": 90
+      },
+      {
+        "x": 0.66,
+        "y": -1.45,
+        "z": 0.32,
+        "faces": 90
+      }
+    ],
+    "cabin": {
+      "width": 2.1,
+      "depth": 2.1,
+      "above": 2.4,
+      "below": 2.05
+    },
+    "gap": 2.4
+  },
+  "research": {
+    "cost": 55000,
+    "after": ["mini-wheel"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 12
+  },
+  "inRain": 0.5
+}

@@ -1,0 +1,276 @@
+{
+  "id": "tram",
+  "name": "Tram",
+  "description": "Ring the bell and ride on top of an old open-topped tram, down a street that you lay.",
+  "engine": "transport",
+  "model": "tram",
+  "size": {
+    "width": 7,
+    "depth": 4
+  },
+  "height": 8.4,
+  "capacity": 40,
+  "duration": 39,
+  "cost": 880000,
+  "runningCost": 360,
+  "price": 450,
+  "excitement": 3.3,
+  "intensity": 0.9,
+  "nausea": 0.5,
+  "entrance": {
+    "x": 1,
+    "z": 4
+  },
+  "exit": {
+    "x": 5,
+    "z": 4
+  },
+  "colour": "#1f4f3f",
+  "motion": {
+    "interval": 24,
+    "boarding": 13,
+    "loading": "stopped",
+    "trains": 3,
+    "speed": {
+      "open": 3.6,
+      "platform": 1,
+      "change": 0.7
+    },
+    "track": {
+      "kind": "tram",
+      "station": 0.16,
+      "open": 0.16,
+      "slope": 0.1,
+      "halfWidth": 1.6,
+      "above": 5.9,
+      "below": 0.16,
+      "colour": "#8f8a80"
+    },
+    "leaves": {
+      "x": 9,
+      "z": 0
+    },
+    "returns": {
+      "x": -3,
+      "z": 0
+    },
+    "course": [
+      {
+        "x": 10,
+        "z": -6
+      },
+      {
+        "x": 7,
+        "z": -10
+      },
+      {
+        "x": -1,
+        "z": -10
+      },
+      {
+        "x": -4,
+        "z": -6
+      }
+    ],
+    "limits": {
+      "corners": 12,
+      "length": 560,
+      "bend": 6.5,
+      "tightest": 5,
+      "cost": 2400
+    },
+    "train": [
+      {
+        "part": "tram",
+        "behind": 0,
+        "length": 8,
+        "wheelbase": 2.6
+      }
+    ],
+    "seats": [
+      {
+        "x": -0.66,
+        "y": 0.98,
+        "z": -1.6,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.66,
+        "y": 0.98,
+        "z": -1.6,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.66,
+        "y": 0.98,
+        "z": -0.75,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.66,
+        "y": 0.98,
+        "z": -0.75,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.66,
+        "y": 0.98,
+        "z": 0.1,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.66,
+        "y": 0.98,
+        "z": 0.1,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.66,
+        "y": 0.98,
+        "z": 0.95,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.66,
+        "y": 0.98,
+        "z": 0.95,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.66,
+        "y": 0.98,
+        "z": 1.8,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.66,
+        "y": 0.98,
+        "z": 1.8,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.62,
+        "y": 3.02,
+        "z": -2.05,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.62,
+        "y": 3.02,
+        "z": -2.05,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.62,
+        "y": 3.02,
+        "z": -1.2,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.62,
+        "y": 3.02,
+        "z": -1.2,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.62,
+        "y": 3.02,
+        "z": -0.35,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.62,
+        "y": 3.02,
+        "z": -0.35,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.62,
+        "y": 3.02,
+        "z": 0.5,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.62,
+        "y": 3.02,
+        "z": 0.5,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": -0.62,
+        "y": 3.02,
+        "z": 1.35,
+        "faces": 0,
+        "car": 0
+      },
+      {
+        "x": 0.62,
+        "y": 3.02,
+        "z": 1.35,
+        "faces": 0,
+        "car": 0
+      }
+    ],
+    "wheels": [
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": -0.48,
+        "y": 0.33,
+        "z": -1,
+        "radius": 0.33
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": 0.48,
+        "y": 0.33,
+        "z": -1,
+        "radius": 0.33
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": -0.48,
+        "y": 0.33,
+        "z": 1,
+        "radius": 0.33
+      },
+      {
+        "part": "wheel",
+        "car": 0,
+        "x": 0.48,
+        "y": 0.33,
+        "z": 1,
+        "radius": 0.33
+      }
+    ]
+  },
+  "research": {
+    "cost": 95000,
+    "after": ["park-railway"]
+  },
+  "light": {
+    "colour": "#ffe0b0",
+    "radius": 11
+  },
+  "inRain": 0.75
+}

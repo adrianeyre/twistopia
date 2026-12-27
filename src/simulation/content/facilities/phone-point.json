@@ -1,0 +1,48 @@
+{
+  "id": "phone-point",
+  "name": "Phone Point",
+  "description": "Flat phones send people home. A quick charge lets them stay a little longer.",
+  "model": "phone-point",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.6,
+  "cost": 85000,
+  "runningCost": 50,
+  "colour": "#7fb83a",
+  "serves": "charging",
+  "capacity": 4,
+  "seconds": 14,
+  "places": [
+    {
+      "x": -0.9299999999999999,
+      "y": 0,
+      "z": 1.25
+    },
+    {
+      "x": -0.31,
+      "y": 0,
+      "z": 1.25
+    },
+    {
+      "x": 0.31,
+      "y": 0,
+      "z": 1.25
+    },
+    {
+      "x": 0.9299999999999999,
+      "y": 0,
+      "z": 1.25
+    }
+  ],
+  "pose": "stand",
+  "research": {
+    "cost": 22000,
+    "after": ["cash-machine"]
+  },
+  "light": {
+    "colour": "#d6ff9a",
+    "radius": 5
+  }
+}

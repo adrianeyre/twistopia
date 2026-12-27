@@ -1,0 +1,359 @@
+{
+  "id": "crystal-cavern",
+  "name": "Crystal Cavern",
+  "description": "Climb up through the dark rock, then rush through a cavern of glowing crystals.",
+  "style": "mine",
+  "theme": {
+    "car": "crystal-cavern-car",
+    "station": "crystal-cavern-station",
+    "track": {
+      "rails": "#a7a3c4",
+      "body": "#3f3860",
+      "ties": "#6e6799",
+      "supports": "#544c7a",
+      "braces": "#6f669c",
+      "lights": "#d7b8ff",
+      "launch": "#b26bff"
+    },
+    "scenes": {
+      "shaft": {
+        "kind": "tunnel",
+        "lining": "rock",
+        "colour": "#5a5272",
+        "trim": "#7a5230"
+      },
+      "grotto": {
+        "kind": "tunnel",
+        "lining": "crystals",
+        "colour": "#4b4468",
+        "trim": "#b26bff"
+      }
+    }
+  },
+  "capacity": 20,
+  "cost": 1793200,
+  "runningCost": 717,
+  "price": 950,
+  "excitement": 6.1,
+  "intensity": 4.4,
+  "nausea": 2.9,
+  "colour": "#8d5bd0",
+  "pieces": [
+    {
+      "kind": "station",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "lift",
+      "length": 14,
+      "turn": -90,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "lift",
+      "length": 14,
+      "turn": -90,
+      "slope": 0,
+      "bank": -9
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0,
+      "scene": "shaft"
+    },
+    {
+      "kind": "lift",
+      "length": 37.8,
+      "turn": 0,
+      "slope": 20,
+      "bank": 0,
+      "scene": "shaft"
+    },
+    {
+      "kind": "lift",
+      "length": 9,
+      "turn": 0,
+      "slope": 0,
+      "bank": 16,
+      "scene": "shaft"
+    },
+    {
+      "kind": "track",
+      "length": 36,
+      "turn": 180,
+      "slope": -7,
+      "bank": 38
+    },
+    {
+      "kind": "track",
+      "length": 36,
+      "turn": 180,
+      "slope": -7,
+      "bank": 48
+    },
+    {
+      "kind": "track",
+      "length": 15.4,
+      "turn": 90,
+      "slope": -7,
+      "bank": 48
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -7,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 24.5,
+      "turn": 0,
+      "slope": -12,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 16,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0,
+      "scene": "grotto"
+    },
+    {
+      "kind": "track",
+      "length": 6.1,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.1,
+      "turn": 0,
+      "slope": 16,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 48
+    },
+    {
+      "kind": "track",
+      "length": 18.2,
+      "turn": 90,
+      "slope": 0,
+      "bank": 48
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 18.9,
+      "turn": -90,
+      "slope": 0,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 18,
+      "turn": -90,
+      "slope": 0,
+      "bank": -49
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 12.1,
+      "turn": 0,
+      "slope": -14,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 7,
+      "turn": 0,
+      "slope": 13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 10.8,
+      "turn": 0,
+      "slope": -13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 8.6,
+      "turn": 0,
+      "slope": -13,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 6,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 3.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 19.5,
+      "turn": -90,
+      "slope": 0,
+      "bank": -48
+    },
+    {
+      "kind": "track",
+      "length": 41.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 41.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 41.7,
+      "turn": 0,
+      "slope": 0,
+      "bank": -44
+    },
+    {
+      "kind": "track",
+      "length": 15.3,
+      "turn": -90,
+      "slope": 0,
+      "bank": -44
+    },
+    {
+      "kind": "track",
+      "length": 18.2,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "track",
+      "length": 18.8,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "brakes",
+      "length": 18,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    },
+    {
+      "kind": "close",
+      "length": 0,
+      "turn": 0,
+      "slope": 0,
+      "bank": 0
+    }
+  ],
+  "research": {
+    "cost": 120000,
+    "after": ["gold-gulch"]
+  }
+}

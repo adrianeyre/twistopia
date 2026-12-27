@@ -1,0 +1,75 @@
+name: Deploy
+
+# Builds and publishes the game. See docs/guides/releasing.md.
+
+on:
+  # release.yml calls this after every merge, once package.json has its new version.
+  workflow_call:
+    inputs:
+      commit:
+        description: The commit to publish
+        type: string
+        required: true
+  # To deploy main again by hand.
+  workflow_dispatch:
+    inputs:
+      first:
+        description: There is no site at the web address yet
+        type: boolean
+        default: false
+
+permissions: {}
+
+# One deployment at a time, because each one starts from the files of the last.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # release.yml has already checked the commit that it hands over.
+  check:
+    name: Check
+    if: ${{ github.event_name == 'workflow_dispatch' }}
+    permissions:
+      contents: read
+    uses: ./.github/workflows/checks.yml
+
+  build:
+    name: Build
+    needs: check
+    # GitHub Pages needs a public repository, so until then there is nothing to do.
+    if: ${{ !failure() && !cancelled() && !github.event.repository.private && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.commit || github.sha }}
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - run: pnpm run build && pnpm run check:download
+      - name: Keep the files of earlier versions, for tabs that are still open
+        env:
+          SITE: ${{ inputs.first && '--first' || 'https://twistopia.adrianeyre.co.uk' }}
+        run: node scripts/keep-old-files.ts "$SITE"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy
+    needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

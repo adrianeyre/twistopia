@@ -1,0 +1,35 @@
+{
+  "id": "jungle",
+  "name": "Jungle",
+  "description": "Mossy stones and bamboo round a temple that everybody forgot.",
+  "colour": "#7be04a",
+  "paving": {
+    "path": {
+      "style": "flagstones",
+      "rows": 4,
+      "tones": ["#8c917c", "#999d86", "#7f856f", "#8a9479", "#a09d87"],
+      "gaps": "#4c6a34"
+    },
+    "queue": {
+      "style": "planks",
+      "rows": 11,
+      "tones": ["#c2a254", "#cdb066", "#b3934a", "#b9a35c"],
+      "gaps": "#5e4a22"
+    }
+  },
+  "kerb": "#66704f",
+  "rail": "#c9ac5c",
+  "post": "#7b5a2b",
+  "fence": "bamboo-fence",
+  "lamp": "tiki-torch",
+  "scenery": [
+    "temple-head",
+    "ruined-columns",
+    "banana-plant",
+    "tree-fern",
+    "kapok-tree",
+    "jungle-totem",
+    "lily-pond",
+    "stone-tiger"
+  ]
+}

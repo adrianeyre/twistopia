@@ -1,0 +1,1014 @@
+{
+  "id": "space-patrol",
+  "name": "Space Patrol",
+  "description": "Pilot a twirling saucer past moon aliens and tumbling asteroids, and mind the wormhole.",
+  "engine": "dark-ride",
+  "model": "space-patrol",
+  "size": {
+    "width": 7,
+    "depth": 6
+  },
+  "height": 16.5,
+  "capacity": 16,
+  "duration": 68,
+  "cost": 900000,
+  "runningCost": 440,
+  "price": 850,
+  "excitement": 5.5,
+  "intensity": 3.4,
+  "nausea": 3.6,
+  "entrance": {
+    "x": 2,
+    "z": 6
+  },
+  "exit": {
+    "x": 4,
+    "z": 6
+  },
+  "colour": "#dfe6f0",
+  "motion": {
+    "interval": 9,
+    "boarding": 4,
+    "cars": 8,
+    "wall": {
+      "thick": 0.12,
+      "height": 4.4
+    },
+    "walls": [
+      {
+        "from": [-9.9, 3.5],
+        "to": [-9.1, 3.5]
+      },
+      {
+        "from": [-6.9, 3.5],
+        "to": [6.9, 3.5]
+      },
+      {
+        "from": [9.1, 3.5],
+        "to": [9.9, 3.5]
+      },
+      {
+        "from": [-9.9, -8.5],
+        "to": [9.9, -8.5]
+      },
+      {
+        "from": [-9.9, -8.5],
+        "to": [-9.9, 3.5]
+      },
+      {
+        "from": [9.9, -8.5],
+        "to": [9.9, 3.5]
+      },
+      {
+        "from": [4, -5.3],
+        "to": [4, 3.5]
+      },
+      {
+        "from": [4, -1.2],
+        "to": [6.3, -1.2]
+      },
+      {
+        "from": [-4, -5.3],
+        "to": [-4, 3.5]
+      },
+      {
+        "from": [-6.3, -1.2],
+        "to": [-4, -1.2]
+      }
+    ],
+    "track": [
+      [0, 5.4],
+      [8, 5.4],
+      [8, -6.6],
+      [2.6, -6.6],
+      [2.6, 0.6],
+      [-2.6, 0.6],
+      [-2.6, -6.6],
+      [-8, -6.6],
+      [-8, 5.4]
+    ],
+    "bend": 1,
+    "rail": 0.1,
+    "easeSeconds": 2.5,
+    "seats": [
+      {
+        "x": -0.36,
+        "y": 0.5,
+        "z": 0.12
+      },
+      {
+        "x": 0.36,
+        "y": 0.5,
+        "z": 0.12
+      }
+    ],
+    "car": {
+      "width": 1.72,
+      "length": 1.72
+    },
+    "doors": [
+      {
+        "at": 9.4,
+        "width": 2
+      },
+      {
+        "at": 57.55,
+        "width": 2
+      }
+    ],
+    "scenes": [
+      {
+        "name": "The launch bay",
+        "at": 10.75,
+        "until": 13.85,
+        "look": [5.2, 1.2],
+        "pace": 0.55,
+        "actors": [
+          {
+            "part": "inside-rocket",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5,
+                "y": 0.42,
+                "z": 1.4,
+                "yaw": 20
+              },
+              {
+                "at": 1.2,
+                "x": 5,
+                "y": 0.42,
+                "z": 1.4,
+                "yaw": 20
+              },
+              {
+                "at": 4.2,
+                "x": 5,
+                "y": 1.75,
+                "z": 1.4,
+                "yaw": 20
+              },
+              {
+                "at": 5.6,
+                "x": 5,
+                "y": 1.6,
+                "z": 1.4,
+                "yaw": 20
+              },
+              {
+                "at": 8.6,
+                "x": 5,
+                "y": 0.42,
+                "z": 1.4,
+                "yaw": 20
+              }
+            ]
+          },
+          {
+            "part": "inside-flame",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5,
+                "y": 0.3,
+                "z": 1.4
+              },
+              {
+                "at": 1.2,
+                "x": 5,
+                "y": 0.34,
+                "z": 1.4
+              },
+              {
+                "at": 4.2,
+                "x": 5,
+                "y": 1.67,
+                "z": 1.4
+              },
+              {
+                "at": 5.6,
+                "x": 5,
+                "y": 1.52,
+                "z": 1.4
+              },
+              {
+                "at": 8.6,
+                "x": 5,
+                "y": 0.3,
+                "z": 1.4
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 1.5
+              }
+            ]
+          },
+          {
+            "part": "inside-controller",
+            "keys": [
+              {
+                "at": 0,
+                "x": 4.85,
+                "y": 0,
+                "z": -0.5,
+                "yaw": 40
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 14,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-dish",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5,
+                "y": 2.5,
+                "z": 2.9,
+                "yaw": 125
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 18,
+                "period": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The moon base",
+        "at": 14.55,
+        "until": 18.15,
+        "look": [5.2, -3.4],
+        "pace": 0.55,
+        "actors": [
+          {
+            "part": "inside-alien",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5,
+                "y": -1.35,
+                "z": -2.4,
+                "yaw": 75
+              },
+              {
+                "at": 0.8,
+                "x": 5,
+                "y": -1.35,
+                "z": -2.4,
+                "yaw": 75
+              },
+              {
+                "at": 1.5,
+                "x": 5,
+                "y": 0.16,
+                "z": -2.4,
+                "yaw": 75
+              },
+              {
+                "at": 5.4,
+                "x": 5,
+                "y": 0.16,
+                "z": -2.4,
+                "yaw": 75
+              },
+              {
+                "at": 6,
+                "x": 5,
+                "y": -1.35,
+                "z": -2.4,
+                "yaw": 75
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 12,
+                "period": 1.5
+              }
+            ]
+          },
+          {
+            "part": "inside-alien",
+            "keys": [
+              {
+                "at": 0,
+                "x": 5.6,
+                "y": -1.35,
+                "z": -3.8,
+                "yaw": 95
+              },
+              {
+                "at": 1.9,
+                "x": 5.6,
+                "y": -1.35,
+                "z": -3.8,
+                "yaw": 95
+              },
+              {
+                "at": 2.6,
+                "x": 5.6,
+                "y": 0.16,
+                "z": -3.8,
+                "yaw": 95
+              },
+              {
+                "at": 6.6,
+                "x": 5.6,
+                "y": 0.16,
+                "z": -3.8,
+                "yaw": 95
+              },
+              {
+                "at": 7.2,
+                "x": 5.6,
+                "y": -1.35,
+                "z": -3.8,
+                "yaw": 95
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 12,
+                "period": 1.8
+              }
+            ]
+          },
+          {
+            "part": "inside-alien",
+            "keys": [
+              {
+                "at": 0,
+                "x": 4.75,
+                "y": -1.35,
+                "z": -4.7,
+                "yaw": 100
+              },
+              {
+                "at": 1.3,
+                "x": 4.75,
+                "y": -1.35,
+                "z": -4.7,
+                "yaw": 100
+              },
+              {
+                "at": 2,
+                "x": 4.75,
+                "y": 0.16,
+                "z": -4.7,
+                "yaw": 100
+              },
+              {
+                "at": 7,
+                "x": 4.75,
+                "y": 0.16,
+                "z": -4.7,
+                "yaw": 100
+              },
+              {
+                "at": 7.6,
+                "x": 4.75,
+                "y": -1.35,
+                "z": -4.7,
+                "yaw": 100
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 12,
+                "period": 2.25
+              }
+            ]
+          },
+          {
+            "part": "inside-rover",
+            "keys": [
+              {
+                "at": 0,
+                "x": 6.3,
+                "y": 0.05,
+                "z": -1.7,
+                "yaw": 190
+              },
+              {
+                "at": 3.5,
+                "x": 6.4,
+                "y": 0.05,
+                "z": -3,
+                "yaw": 176
+              },
+              {
+                "at": 4.5,
+                "x": 6.4,
+                "y": 0.05,
+                "z": -3,
+                "yaw": 176
+              },
+              {
+                "at": 8.6,
+                "x": 6.3,
+                "y": 0.05,
+                "z": -1.7,
+                "yaw": 190
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 2,
+                "period": 0.9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The asteroid belt",
+        "at": 25.1,
+        "until": 29.9,
+        "spins": 1,
+        "pace": 0.6,
+        "actors": [
+          {
+            "part": "inside-asteroid",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.3,
+                "y": 2.6,
+                "z": -2.2
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 9
+              },
+              {
+                "kind": "rock",
+                "axis": "x",
+                "amount": 20,
+                "period": 4.5
+              }
+            ]
+          },
+          {
+            "part": "inside-asteroid",
+            "keys": [
+              {
+                "at": 0,
+                "x": -0.8,
+                "y": 1.5,
+                "z": -4.2,
+                "yaw": 80
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "x",
+                "amount": 1,
+                "period": 9
+              }
+            ]
+          },
+          {
+            "part": "inside-asteroid-small",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.9,
+                "y": 1.3,
+                "z": -3.2
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": -1,
+                "period": 4.5
+              },
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.2,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-asteroid-small",
+            "keys": [
+              {
+                "at": 0,
+                "x": -0.2,
+                "y": 3.3,
+                "z": -5.2
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": 1,
+                "period": 4.5
+              },
+              {
+                "kind": "slide",
+                "axis": "y",
+                "amount": 0.15,
+                "period": 4.5
+              }
+            ]
+          },
+          {
+            "part": "inside-asteroid-small",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.7,
+                "y": 2.9,
+                "z": -0.9
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "x",
+                "amount": -1,
+                "period": 4.5
+              }
+            ]
+          },
+          {
+            "part": "inside-asteroid-small",
+            "keys": [
+              {
+                "at": 0,
+                "x": -0.9,
+                "y": 0.8,
+                "z": -1.6
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 3
+              }
+            ]
+          },
+          {
+            "part": "inside-ringed",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0,
+                "y": 2.1,
+                "z": -7.3
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 9
+              }
+            ]
+          },
+          {
+            "part": "inside-comet",
+            "keys": [
+              {
+                "at": 0,
+                "x": 3.2,
+                "y": -0.6,
+                "z": -7.9
+              },
+              {
+                "at": 2.4,
+                "x": 3.2,
+                "y": -0.6,
+                "z": -7.9
+              },
+              {
+                "at": 3.4,
+                "x": 1.6,
+                "y": 2.9,
+                "z": -7.9
+              },
+              {
+                "at": 4.2,
+                "x": -0.6,
+                "y": 3.4,
+                "z": -7.9
+              },
+              {
+                "at": 5.4,
+                "x": -3.4,
+                "y": -0.6,
+                "z": -7.9
+              },
+              {
+                "at": 9,
+                "x": 3.2,
+                "y": -0.6,
+                "z": -7.9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The repair dock",
+        "at": 31.8,
+        "until": 35.3,
+        "look": [-0.1, 3.2],
+        "pace": 0.55,
+        "actors": [
+          {
+            "part": "inside-astronaut",
+            "keys": [
+              {
+                "at": 0,
+                "x": -1,
+                "y": 1.35,
+                "z": 2.5,
+                "yaw": 170
+              },
+              {
+                "at": 3,
+                "x": -0.6,
+                "y": 1.7,
+                "z": 2.4,
+                "yaw": 200
+              },
+              {
+                "at": 6,
+                "x": -1.3,
+                "y": 1.6,
+                "z": 2.5,
+                "yaw": 160
+              },
+              {
+                "at": 9,
+                "x": -1,
+                "y": 1.35,
+                "z": 2.5,
+                "yaw": 170
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 8,
+                "period": 4.5
+              }
+            ]
+          },
+          {
+            "part": "inside-satellite",
+            "keys": [
+              {
+                "at": 0,
+                "x": 1.1,
+                "y": 2,
+                "z": 2.7
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 9
+              },
+              {
+                "kind": "rock",
+                "axis": "z",
+                "amount": 6,
+                "period": 4.5
+              }
+            ]
+          },
+          {
+            "part": "inside-spark",
+            "keys": [
+              {
+                "at": 0,
+                "x": 0.45,
+                "y": 1.7,
+                "z": 2.55
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": 1,
+                "period": 1.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The visitors",
+        "at": 48.6,
+        "until": 52.2,
+        "look": [-5.2, -3.4],
+        "pace": 0.55,
+        "actors": [
+          {
+            "part": "inside-mothership",
+            "keys": [
+              {
+                "at": 0,
+                "x": -5.3,
+                "y": 3.15,
+                "z": -3.4
+              },
+              {
+                "at": 4.5,
+                "x": -5.3,
+                "y": 3.35,
+                "z": -3.4
+              },
+              {
+                "at": 9,
+                "x": -5.3,
+                "y": 3.15,
+                "z": -3.4
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 4.5
+              }
+            ]
+          },
+          {
+            "part": "inside-cow",
+            "keys": [
+              {
+                "at": 0,
+                "x": -5.3,
+                "y": 0.06,
+                "z": -3.4,
+                "yaw": 60
+              },
+              {
+                "at": 1,
+                "x": -5.3,
+                "y": 0.06,
+                "z": -3.4,
+                "yaw": 60
+              },
+              {
+                "at": 5,
+                "x": -5.3,
+                "y": 1.5,
+                "z": -3.4,
+                "yaw": 240
+              },
+              {
+                "at": 6,
+                "x": -5.3,
+                "y": 1.5,
+                "z": -3.4,
+                "yaw": 240
+              },
+              {
+                "at": 8.6,
+                "x": -5.3,
+                "y": 0.06,
+                "z": -3.4,
+                "yaw": 420
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "x",
+                "amount": 7,
+                "period": 1.8
+              }
+            ]
+          },
+          {
+            "part": "inside-beam",
+            "keys": [
+              {
+                "at": 0,
+                "x": -5.3,
+                "y": 0,
+                "z": -3.4
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "y",
+                "amount": 1,
+                "period": 9
+              }
+            ]
+          },
+          {
+            "part": "inside-pilot",
+            "keys": [
+              {
+                "at": 0,
+                "x": -6.3,
+                "y": 0.05,
+                "z": -4.8,
+                "yaw": -40
+              }
+            ],
+            "moves": [
+              {
+                "kind": "rock",
+                "axis": "y",
+                "amount": 20,
+                "period": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The wormhole",
+        "at": 52.9,
+        "until": 56.7,
+        "spins": 1,
+        "pace": 0.6,
+        "actors": [
+          {
+            "part": "inside-ring",
+            "keys": [
+              {
+                "at": 0,
+                "x": -8,
+                "y": 1.15,
+                "z": -0.9
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": 1,
+                "period": 4.5,
+                "offset": 0
+              }
+            ]
+          },
+          {
+            "part": "inside-ring",
+            "keys": [
+              {
+                "at": 0,
+                "x": -8,
+                "y": 1.15,
+                "z": -0.05
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": -1,
+                "period": 9,
+                "offset": 0.13
+              }
+            ]
+          },
+          {
+            "part": "inside-ring",
+            "keys": [
+              {
+                "at": 0,
+                "x": -8,
+                "y": 1.15,
+                "z": 0.8
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": 1,
+                "period": 4.5,
+                "offset": 0.26
+              }
+            ]
+          },
+          {
+            "part": "inside-ring",
+            "keys": [
+              {
+                "at": 0,
+                "x": -8,
+                "y": 1.15,
+                "z": 1.65
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": -1,
+                "period": 9,
+                "offset": 0.39
+              }
+            ]
+          },
+          {
+            "part": "inside-ring",
+            "keys": [
+              {
+                "at": 0,
+                "x": -8,
+                "y": 1.15,
+                "z": 2.5
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": 1,
+                "period": 4.5,
+                "offset": 0.52
+              }
+            ]
+          },
+          {
+            "part": "inside-galaxy",
+            "keys": [
+              {
+                "at": 0,
+                "x": -4.25,
+                "y": 2,
+                "z": 1.2,
+                "yaw": -90
+              }
+            ],
+            "moves": [
+              {
+                "kind": "turn",
+                "axis": "z",
+                "amount": 1,
+                "period": 9
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "cost": 100000,
+    "after": ["candy-works"]
+  },
+  "light": {
+    "colour": "#8fc8ff",
+    "radius": 13
+  },
+  "inRain": 1,
+  "interior": {
+    "from": [-9.8, 0, -8.4],
+    "to": [9.8, 4.4, 3.44],
+    "brightness": 0.9
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "wave-swinger",
+  "name": "Wave Swinger",
+  "description": "Its painted crown rises and leans, so your chair sails up and down as it flies round.",
+  "engine": "swing",
+  "model": "wave-swinger",
+  "size": {
+    "width": 7,
+    "depth": 7
+  },
+  "height": 14,
+  "capacity": 36,
+  "duration": 92,
+  "cost": 780000,
+  "runningCost": 400,
+  "price": 800,
+  "excitement": 5.3,
+  "intensity": 4.5,
+  "nausea": 4.2,
+  "entrance": {
+    "x": 2,
+    "z": 7
+  },
+  "exit": {
+    "x": 4,
+    "z": 7
+  },
+  "colour": "#3d86c6",
+  "motion": {
+    "turns": 11,
+    "easeSeconds": 14,
+    "ringHeight": 5.6,
+    "rows": [
+      {
+        "radius": 5.5,
+        "chairs": 22,
+        "offset": 0,
+        "chain": 4.6
+      },
+      {
+        "radius": 3.9,
+        "chairs": 14,
+        "offset": 0.25,
+        "chain": 4.6
+      }
+    ],
+    "shapes": 2,
+    "chair": {
+      "riders": 1,
+      "width": 0.62,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.9
+    },
+    "floor": 0.35,
+    "climb": {
+      "after": 7,
+      "seconds": 9,
+      "height": 2.4
+    },
+    "tilt": {
+      "after": 17,
+      "seconds": 12,
+      "degrees": 11,
+      "turns": -3
+    }
+  },
+  "research": {
+    "cost": 85000,
+    "after": ["chair-o-planes"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 14
+  },
+  "inRain": 0.5
+}

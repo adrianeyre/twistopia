@@ -1,0 +1,35 @@
+{
+  "id": "prehistoric",
+  "name": "Prehistoric",
+  "description": "Cracked mud and old bones. Something large walked here, and not long ago.",
+  "colour": "#9a5b34",
+  "paving": {
+    "path": {
+      "style": "flagstones",
+      "rows": 3,
+      "tones": ["#8a6248", "#96704f", "#7b553d", "#a07a58"],
+      "gaps": "#3a2418"
+    },
+    "queue": {
+      "style": "cobbles",
+      "rows": 6,
+      "tones": ["#5b5a5c", "#6a686a", "#4e4d50", "#767174"],
+      "gaps": "#c2471c"
+    }
+  },
+  "kerb": "#4a3a30",
+  "rail": "#e4d6b4",
+  "post": "#6b4a30",
+  "fence": "bone-fence",
+  "lamp": "tiki-torch",
+  "scenery": [
+    "dinosaur-skeleton",
+    "tree-fern",
+    "palm-tree",
+    "skull-rock",
+    "moon-crater",
+    "banana-plant",
+    "kapok-tree",
+    "lily-pond"
+  ]
+}

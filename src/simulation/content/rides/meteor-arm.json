@@ -1,0 +1,68 @@
+{
+  "id": "meteor-arm",
+  "name": "Meteor Arm",
+  "description": "Sit round a red-hot meteor that spins as it swings high over its own crater.",
+  "engine": "pendulum",
+  "model": "meteor-arm",
+  "size": {
+    "width": 7,
+    "depth": 5
+  },
+  "height": 17,
+  "capacity": 16,
+  "duration": 84,
+  "cost": 1420000,
+  "runningCost": 620,
+  "price": 1150,
+  "excitement": 7.9,
+  "intensity": 8.1,
+  "nausea": 7.9,
+  "entrance": {
+    "x": 2,
+    "z": 5
+  },
+  "exit": {
+    "x": 4,
+    "z": 5
+  },
+  "colour": "#7a2f1d",
+  "motion": {
+    "maxAngle": 112,
+    "period": 6,
+    "buildUpSeconds": 32,
+    "slowDownSeconds": 26,
+    "axleHeight": 10.2,
+    "disc": {
+      "y": -8.3,
+      "radius": 2.7,
+      "seats": 16,
+      "turns": -15,
+      "easeSeconds": 14,
+      "faces": "in",
+      "floor": {
+        "height": 1.42,
+        "drop": 0.8,
+        "seconds": 6
+      }
+    },
+    "hull": {
+      "halfLength": 3.5,
+      "halfWidth": 3.5,
+      "below": 9.4
+    },
+    "frame": {
+      "legZ": 4.2,
+      "footX": 4.7,
+      "platformTop": 1.42
+    }
+  },
+  "research": {
+    "cost": 195000,
+    "after": ["frisbee-frenzy"]
+  },
+  "light": {
+    "colour": "#ff9b5c",
+    "radius": 14
+  },
+  "inRain": 0.45
+}

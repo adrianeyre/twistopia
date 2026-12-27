@@ -1,0 +1,33 @@
+{
+  "id": "quiet-room",
+  "name": "Quiet Room",
+  "description": "A calm place for Visitors who have had enough. They come out feeling better.",
+  "model": "quiet-room",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 3.9,
+  "cost": 130000,
+  "runningCost": 60,
+  "colour": "#8a7fc0",
+  "serves": "quiet",
+  "capacity": 4,
+  "seconds": 18,
+  "places": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1.2
+    }
+  ],
+  "pose": "inside",
+  "research": {
+    "cost": 21000,
+    "after": ["first-aid"]
+  },
+  "light": {
+    "colour": "#e6d8ff",
+    "radius": 4
+  }
+}

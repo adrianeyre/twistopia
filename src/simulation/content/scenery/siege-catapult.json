@@ -1,0 +1,15 @@
+{
+  "id": "siege-catapult",
+  "name": "Siege Catapult",
+  "description": "Loaded, wound up and pointing at nobody in particular.",
+  "model": "siege-catapult",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 2.1,
+  "solid": 1.1,
+  "cost": 9500,
+  "colour": "#80552f",
+  "placing": "ground"
+}

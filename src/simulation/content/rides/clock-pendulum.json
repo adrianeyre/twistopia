@@ -1,0 +1,103 @@
+{
+  "id": "clock-pendulum",
+  "name": "Clock Pendulum",
+  "description": "A cuckoo clock keeps time with a swinging balcony that always stays level.",
+  "engine": "pendulum",
+  "model": "clock-pendulum",
+  "size": {
+    "width": 4,
+    "depth": 3
+  },
+  "height": 10.7,
+  "capacity": 10,
+  "duration": 54,
+  "cost": 340000,
+  "runningCost": 210,
+  "price": 500,
+  "excitement": 3.7,
+  "intensity": 2.2,
+  "nausea": 2.4,
+  "entrance": {
+    "x": 1,
+    "z": 3
+  },
+  "exit": {
+    "x": 2,
+    "z": 3
+  },
+  "colour": "#7a4a28",
+  "motion": {
+    "maxAngle": 38,
+    "period": 4.5,
+    "buildUpSeconds": 16,
+    "slowDownSeconds": 14,
+    "axleHeight": 6.8,
+    "cradle": {
+      "arm": 5,
+      "level": 1,
+      "rows": [
+        {
+          "y": -0.35,
+          "z": 0.3,
+          "seats": 5,
+          "width": 3.1,
+          "faces": 180
+        },
+        {
+          "y": -0.35,
+          "z": -0.3,
+          "seats": 5,
+          "width": 3.1,
+          "faces": 0
+        }
+      ],
+      "above": 0.9,
+      "below": 1.05
+    },
+    "turning": [
+      {
+        "part": "hands",
+        "place": [0, 6.8, 2.12],
+        "axis": "z",
+        "turns": -2
+      },
+      {
+        "part": "cog-0",
+        "place": [-0.62, 6.35, -2.08],
+        "axis": "z",
+        "turns": 3
+      },
+      {
+        "part": "cog-1",
+        "place": [0.64, 6.35, -2.08],
+        "axis": "z",
+        "turns": -6
+      },
+      {
+        "part": "cog-2",
+        "place": [0.64, 7.4, -2.08],
+        "axis": "z",
+        "turns": 4
+      }
+    ],
+    "hull": {
+      "halfLength": 1.95,
+      "halfWidth": 1.2,
+      "below": 6.1
+    },
+    "frame": {
+      "legZ": 1.75,
+      "footX": 2.6,
+      "platformTop": 1
+    }
+  },
+  "research": {
+    "cost": 42000,
+    "after": ["rocking-tug"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 8
+  },
+  "inRain": 0.6
+}

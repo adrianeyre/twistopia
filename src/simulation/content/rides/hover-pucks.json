@@ -1,0 +1,70 @@
+{
+  "id": "hover-pucks",
+  "name": "Hover Pucks",
+  "description": "Glide about on a cushion of air and bounce off everything, on a giant's glowing games table.",
+  "engine": "driving",
+  "model": "hover-pucks",
+  "size": { "width": 8, "depth": 5 },
+  "height": 8,
+  "capacity": 10,
+  "duration": 72,
+  "cost": 620000,
+  "runningCost": 380,
+  "price": 640,
+  "excitement": 5.1,
+  "intensity": 3.9,
+  "nausea": 2.9,
+  "entrance": { "x": 2, "z": 5 },
+  "exit": { "x": 5, "z": 5 },
+  "colour": "#22c7e0",
+  "motion": {
+    "floor": 0.36,
+    "topSpeed": 3.9,
+    "acceleration": 3,
+    "turnRate": 150,
+    "empties": "wait",
+    "car": {
+      "length": 1.7,
+      "width": 1.7,
+      "shapes": 5,
+      "seats": [{ "x": 0, "y": 0.42, "z": 0.16 }],
+      "wheels": [],
+      "steering": { "part": "yoke", "x": 0, "y": 0.8, "z": -0.33, "tilt": 38 }
+    },
+    "ground": {
+      "kind": "arena",
+      "halfWidth": 8.9,
+      "halfDepth": 4.6,
+      "corner": 1.8,
+      "bounce": 1,
+      "fade": 0.95,
+      "marks": [
+        { "x": -6.2, "z": 2.9, "faces": 0 },
+        { "x": -3.1, "z": 2.9, "faces": 0 },
+        { "x": 0, "z": 2.9, "faces": 0 },
+        { "x": 3.1, "z": 2.9, "faces": 0 },
+        { "x": 6.2, "z": 2.9, "faces": 0 },
+        { "x": 6.2, "z": -2.9, "faces": 180 },
+        { "x": 3.1, "z": -2.9, "faces": 180 },
+        { "x": 0, "z": -2.9, "faces": 180 },
+        { "x": -3.1, "z": -2.9, "faces": 180 },
+        { "x": -6.2, "z": -2.9, "faces": 180 }
+      ]
+    },
+    "actors": [
+      {
+        "part": "red-hand",
+        "keys": [{ "at": 0, "x": -10.45, "y": 0.4, "z": -0.4, "yaw": -90 }],
+        "moves": [{ "kind": "slide", "axis": "x", "amount": 2.6, "period": 8 }]
+      },
+      {
+        "part": "blue-hand",
+        "keys": [{ "at": 0, "x": 10.45, "y": 0.4, "z": -0.4, "yaw": 90 }],
+        "moves": [{ "kind": "slide", "axis": "x", "amount": 2.6, "period": 9, "offset": 0.3 }]
+      }
+    ]
+  },
+  "research": { "cost": 90000, "after": ["dodgems"] },
+  "light": { "colour": "#8fe9ff", "radius": 14 },
+  "inRain": 0.5
+}

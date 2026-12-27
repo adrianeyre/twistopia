@@ -1,0 +1,116 @@
+{
+  "id": "magic-rugs",
+  "name": "Magic Rugs",
+  "description": "Four to a rug, with cushions and tassels. Sail up past the tiled tower and the lamps of the bazaar.",
+  "engine": "arm-lifter",
+  "model": "magic-rugs",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 11.8,
+  "capacity": 24,
+  "duration": 78,
+  "cost": 560000,
+  "runningCost": 290,
+  "price": 720,
+  "excitement": 4.8,
+  "intensity": 2,
+  "nausea": 2.4,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#8a2f5f",
+  "motion": {
+    "turns": 6,
+    "easeSeconds": 10,
+    "settleSeconds": 9,
+    "hub": {
+      "radius": 1.45,
+      "height": 2.1
+    },
+    "arms": {
+      "count": 6,
+      "length": 3.75,
+      "radius": 0.13,
+      "low": -17,
+      "high": 42
+    },
+    "rises": 3,
+    "waves": 2,
+    "leverSeconds": 4,
+    "lean": 7,
+    "shapes": 3,
+    "stance": "sit",
+    "seats": [
+      {
+        "x": -0.42,
+        "y": 0.68,
+        "z": -0.4,
+        "faces": 0
+      },
+      {
+        "x": 0.42,
+        "y": 0.68,
+        "z": -0.4,
+        "faces": 0
+      },
+      {
+        "x": -0.42,
+        "y": 0.68,
+        "z": 0.62,
+        "faces": 0
+      },
+      {
+        "x": 0.42,
+        "y": 0.68,
+        "z": 0.62,
+        "faces": 0
+      }
+    ],
+    "trims": [
+      {
+        "part": "curl-front",
+        "x": 0,
+        "y": 0.2,
+        "z": -1.15,
+        "kind": "rock",
+        "axis": "x",
+        "amount": 14,
+        "perTurn": 4
+      },
+      {
+        "part": "curl-back",
+        "x": 0,
+        "y": 0.2,
+        "z": 1.15,
+        "kind": "rock",
+        "axis": "x",
+        "amount": 14,
+        "perTurn": 4
+      }
+    ],
+    "car": {
+      "length": 3.4,
+      "width": 2.1,
+      "below": 0.2,
+      "above": 2
+    },
+    "floor": 0.3,
+    "middle": 2.1
+  },
+  "research": {
+    "cost": 52000,
+    "after": ["bumblebees"]
+  },
+  "light": {
+    "colour": "#ffc27a",
+    "radius": 12
+  },
+  "inRain": 0.45
+}

@@ -1,0 +1,83 @@
+{
+  "id": "sea-horses",
+  "name": "Sea Horses",
+  "description": "Sea horses and dolphins that follow each other over a rolling swell.",
+  "engine": "carousel",
+  "model": "sea-horses",
+  "size": {
+    "width": 5,
+    "depth": 5
+  },
+  "height": 9.2,
+  "capacity": 20,
+  "duration": 80,
+  "cost": 520000,
+  "runningCost": 270,
+  "price": 650,
+  "excitement": 4,
+  "intensity": 1.9,
+  "nausea": 1.8,
+  "entrance": {
+    "x": 1,
+    "z": 5
+  },
+  "exit": {
+    "x": 3,
+    "z": 5
+  },
+  "colour": "#2a9d9a",
+  "motion": {
+    "turns": 8,
+    "easeSeconds": 10,
+    "deckHeight": 0.45,
+    "rows": [
+      {
+        "radius": 4.75,
+        "seats": 12,
+        "offset": 0,
+        "saddleHeight": 1.45,
+        "rise": 0.34,
+        "risesPerTurn": 3,
+        "shapes": [0, 1, 2],
+        "swell": 3,
+        "tilt": {
+          "degrees": 7,
+          "pole": 0.42
+        },
+        "space": {
+          "below": 0.85,
+          "length": 1.6,
+          "width": 0.8
+        }
+      },
+      {
+        "radius": 3.15,
+        "seats": 8,
+        "offset": 0.5,
+        "saddleHeight": 1.3,
+        "rise": 0.28,
+        "risesPerTurn": 4,
+        "shapes": [3, 4],
+        "swell": 2,
+        "tilt": {
+          "degrees": 10,
+          "pole": 0.42
+        },
+        "space": {
+          "below": 0.6,
+          "length": 2,
+          "width": 0.8
+        }
+      }
+    ]
+  },
+  "research": {
+    "cost": 50000,
+    "after": ["gallopers"]
+  },
+  "light": {
+    "colour": "#a8f0ea",
+    "radius": 11
+  },
+  "inRain": 0.95
+}

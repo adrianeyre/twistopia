@@ -1,0 +1,52 @@
+{
+  "id": "robot-rodeo",
+  "name": "Robot Rodeo",
+  "description": "Clockwork broncos and bulls that buck in the shade of a robot's enormous hat.",
+  "engine": "carousel",
+  "model": "robot-rodeo",
+  "size": { "width": 5, "depth": 5 },
+  "height": 9.2,
+  "capacity": 16,
+  "duration": 70,
+  "cost": 620000,
+  "runningCost": 330,
+  "price": 750,
+  "excitement": 5.4,
+  "intensity": 4.4,
+  "nausea": 3.8,
+  "entrance": { "x": 1, "z": 5 },
+  "exit": { "x": 3, "z": 5 },
+  "colour": "#c07a3c",
+  "motion": {
+    "turns": 9,
+    "easeSeconds": 9,
+    "deckHeight": 0.45,
+    "rows": [
+      {
+        "radius": 4.8,
+        "seats": 10,
+        "offset": 0,
+        "saddleHeight": 1.6,
+        "rise": 0.17,
+        "risesPerTurn": 4,
+        "shapes": [0, 1, 2, 0, 1],
+        "tilt": { "degrees": 17, "pole": 0.34 },
+        "space": { "below": 0.95, "length": 2.2, "width": 0.9 }
+      },
+      {
+        "radius": 3,
+        "seats": 6,
+        "offset": 0.5,
+        "saddleHeight": 1.45,
+        "rise": 0.15,
+        "risesPerTurn": 5,
+        "shapes": [3, 4],
+        "tilt": { "degrees": 13, "pole": 0.34 },
+        "space": { "below": 0.85, "length": 1.9, "width": 0.9 }
+      }
+    ]
+  },
+  "research": { "cost": 80000, "after": ["penny-farthings"] },
+  "light": { "colour": "#ffc98a", "radius": 11 },
+  "inRain": 0.9
+}

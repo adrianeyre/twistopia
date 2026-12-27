@@ -1,0 +1,131 @@
+{
+  "id": "windy-ridge",
+  "name": "Windy Ridge",
+  "order": 3,
+  "difficulty": "medium",
+  "introduction": "A small park squeezed between two lakes and a hill. Its Visitors have been promised a Coaster worth queueing for. Design your own or build one of ours, but the bank will not lend enough for a mistake.",
+  "months": 10,
+  "budget": 1000000,
+  "loan": 800000,
+  "goals": [
+    { "kind": "coaster", "excitement": 7 },
+    { "kind": "visitors", "least": 250 }
+  ],
+  "available": [
+    "wooden",
+    "mine",
+    "timber-fang",
+    "old-rattler",
+    "runaway-ore",
+    "gold-gulch",
+    "gallopers",
+    "chair-o-planes",
+    "helter-skelter",
+    "ice-cream-stall",
+    "burger-stall",
+    "drinks-stall",
+    "coffee-stall",
+    "toilets",
+    "bench",
+    "bin",
+    "first-aid",
+    "park-map"
+  ],
+  "park": {
+    "land": [
+      { "action": "raise", "from": [2, 2], "to": [14, 24] },
+      { "action": "raise", "from": [4, 4], "to": [12, 20] },
+      { "action": "raise", "from": [6, 6], "to": [10, 16] },
+      { "action": "fill", "from": [44, 50], "to": [58, 60] },
+      { "action": "fill", "from": [8, 52], "to": [22, 60] }
+    ],
+    "zones": [],
+    "litter": 0,
+    "staff": [],
+    "isOpen": true,
+    "entryPrice": 500,
+    "seed": 303,
+    "paths": [
+      {
+        "kind": "path",
+        "corners": [
+          [32, 63],
+          [32, 46],
+          [16, 46],
+          [48, 46]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [21, 41],
+          [21, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [19, 41],
+          [20, 41],
+          [20, 42]
+        ]
+      },
+      {
+        "kind": "path",
+        "corners": [
+          [28, 41],
+          [28, 45]
+        ]
+      },
+      {
+        "kind": "queue",
+        "corners": [
+          [27, 41],
+          [27, 42]
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "kind": "ride",
+        "definition": "gallopers",
+        "x": 18,
+        "z": 36,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "ride",
+        "definition": "helter-skelter",
+        "x": 26,
+        "z": 37,
+        "rotation": 0,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "stall",
+        "definition": "ice-cream-stall",
+        "x": 34,
+        "z": 47,
+        "rotation": 2,
+        "isOpen": true,
+        "price": null,
+        "wear": 0
+      },
+      {
+        "kind": "facility",
+        "definition": "toilets",
+        "x": 28,
+        "z": 47,
+        "rotation": 2,
+        "isOpen": false,
+        "price": null,
+        "wear": 0
+      }
+    ]
+  }
+}

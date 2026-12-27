@@ -1,0 +1,75 @@
+{
+  "id": "storm-swinger",
+  "name": "Storm Swinger",
+  "description": "A twister lifts a thundercloud into the sky, then tips it over while you cling on below.",
+  "engine": "swing",
+  "model": "storm-swinger",
+  "size": {
+    "width": 7,
+    "depth": 7
+  },
+  "height": 17.5,
+  "capacity": 24,
+  "duration": 100,
+  "cost": 1240000,
+  "runningCost": 580,
+  "price": 1100,
+  "excitement": 7,
+  "intensity": 6.9,
+  "nausea": 6.4,
+  "entrance": {
+    "x": 2,
+    "z": 7
+  },
+  "exit": {
+    "x": 4,
+    "z": 7
+  },
+  "colour": "#4a5a78",
+  "motion": {
+    "turns": 16,
+    "easeSeconds": 16,
+    "ringHeight": 5.7,
+    "rows": [
+      {
+        "radius": 5,
+        "chairs": 12,
+        "offset": 0,
+        "chain": 4.6
+      }
+    ],
+    "shapes": 2,
+    "chair": {
+      "riders": 2,
+      "width": 1.2,
+      "above": 1.05,
+      "below": 0.45,
+      "ahead": 0.7,
+      "behind": 0.32
+    },
+    "tower": {
+      "radius": 1.9
+    },
+    "floor": 0.35,
+    "climb": {
+      "after": 6,
+      "seconds": 12,
+      "height": 5
+    },
+    "tilt": {
+      "after": 18,
+      "seconds": 13,
+      "degrees": 19,
+      "turns": -3
+    }
+  },
+  "research": {
+    "cost": 170000,
+    "after": ["comet-chains"]
+  },
+  "light": {
+    "colour": "#a9c6ff",
+    "radius": 15
+  },
+  "inRain": 0.7
+}

@@ -1,0 +1,39 @@
+{
+  "id": "balloon-stall",
+  "name": "Balloon Barrow",
+  "description": "Bright balloons on strings, which can be seen all over the park.",
+  "model": "balloon-stall",
+  "size": {
+    "width": 1,
+    "depth": 1
+  },
+  "height": 4.5,
+  "cost": 42000,
+  "runningCost": 45,
+  "colour": "#d8433c",
+  "serviceSeconds": 4,
+  "product": {
+    "kind": "keepsake",
+    "name": "Balloon",
+    "cost": 60,
+    "price": 400,
+    "worth": 480,
+    "model": "balloon",
+    "place": "balloon",
+    "appeal": 0.4,
+    "demand": {
+      "sunny": 1.2,
+      "cloudy": 1,
+      "rainy": 0.4
+    },
+    "stock": 60
+  },
+  "research": {
+    "cost": 12000,
+    "after": ["ice-cream-stall"]
+  },
+  "light": {
+    "colour": "#ffd9a0",
+    "radius": 6
+  }
+}
