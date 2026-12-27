@@ -1,6 +1,8 @@
+import { readFileSync, readdirSync } from 'node:fs';
 import { afterEach, describe, expect, it } from 'vitest';
 import { BLUEPRINTS, RIDES, addRideForTest, rideDefinition } from '../content/catalogue.ts';
 import type { RideDefinition } from '../content/schema.ts';
+import { PLACE_AND_RIDE_PARTS } from './place-and-ride-part.ts';
 import { placeAndRide, rideSubject, subjects } from './place-and-ride.ts';
 
 /** `pnpm run test:rides` does the same in a real browser. */
@@ -12,8 +14,15 @@ describe('place and ride', () => {
     expect(all.length).toBeGreaterThanOrEqual(4);
   });
 
-  it.each(all.map((subject) => [subject.name, subject] as const))('%s', (_, subject) => {
-    placeAndRide(subject);
+  it('shares them between all of its files', () => {
+    const files = readdirSync('src/simulation/testing').filter((name) =>
+      /^place-and-ride-\d+\.test\.ts$/.test(name),
+    );
+    expect(files).toHaveLength(PLACE_AND_RIDE_PARTS);
+    files.forEach((name) => {
+      const part = /\d+/.exec(name)?.[0];
+      expect(readFileSync(`src/simulation/testing/${name}`, 'utf8')).toContain(`(${part})`);
+    });
   });
 });
 

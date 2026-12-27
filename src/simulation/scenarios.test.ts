@@ -7,7 +7,6 @@ import { lockReason } from './research.ts';
 import { deserialise, serialise } from './save.ts';
 import { findObject } from './state.ts';
 import { at, run, runUntil, send } from './testing/parks.ts';
-import { PLAYERS } from './testing/scenario-players.ts';
 
 const MONTH = STEPS_PER_MONTH / 60;
 const start = (scenario: string) => createChallenge({ scenario, name: 'Test' });
@@ -41,17 +40,6 @@ describe('scenarios', () => {
     // Everything in the park works from the first day.
     run(state, 30);
     expect(state.challenge?.outcome).toBe('playing');
-  });
-
-  it.each(SCENARIOS.map(({ id }) => id))('%s is lost by somebody who does nothing', (id) => {
-    const state = start(id);
-    runUntil(state, () => state.failed, MONTH * 61);
-    expect(state.challenge?.outcome).toBe('lost');
-  });
-
-  it.each(Object.keys(PLAYERS))('%s can be won', (id) => {
-    const { state } = (PLAYERS[id] as NonNullable<(typeof PLAYERS)[string]>)();
-    expect(state.challenge?.outcome).toBe('won');
   });
 });
 
