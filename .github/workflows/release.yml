@@ -16,11 +16,6 @@ concurrency:
   group: release
   cancel-in-progress: false
 
-# A stalled download fails after a minute, so that checkout tries again instead of waiting for ever.
-env:
-  GIT_HTTP_LOW_SPEED_LIMIT: 1000 # bytes a second
-  GIT_HTTP_LOW_SPEED_TIME: 60 # seconds
-
 jobs:
   check:
     name: Check
@@ -39,9 +34,19 @@ jobs:
     outputs:
       commit: ${{ steps.commit.outputs.commit }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # Git sometimes hangs here for ever, so stop it and check out again.
+      - id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 2
+        continue-on-error: true
         with:
           # semantic-release needs every commit and tag since the last release.
+          fetch-depth: 0
+          persist-credentials: false
+      - if: steps.checkout.outcome != 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 2
+        with:
           fetch-depth: 0
           persist-credentials: false
       # No package may run a script of its own in a job that can write to the repository.
