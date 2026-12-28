@@ -1,6 +1,6 @@
 {
   "name": "twistopia",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A free 3D theme park game that runs in your browser. Design a park from above, then walk around it and ride what you built.",
   "type": "module",
   "packageManager": "pnpm@12.31.0",
