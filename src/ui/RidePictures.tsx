@@ -1,5 +1,5 @@
 import { clearPictures, saveToDevice, usePictures } from '../stores/album.ts';
-import { Modal } from './Modal.tsx';
+import { Done, Modal } from './Modal.tsx';
 import { useState } from 'react';
 
 /** Says that there are pictures of the ride that has just ended, and shows them if asked. */
@@ -26,7 +26,11 @@ export function RidePictures() {
         </button>
       </div>
       {isOpen && (
-        <Modal title={`You on ${ride ?? 'a Ride'}`} onClose={close} wide className="pictures">
+        <Modal
+          title={`You on ${ride ?? 'a Ride'}`}
+          onClose={close}
+          footer={<Done onClose={close} />}
+        >
           <ul className="album">
             {pictures.map(({ id, url, file, alt }, index) => (
               <li key={id}>
@@ -41,9 +45,6 @@ export function RidePictures() {
             They are only on this device, and go when you close this unless you save them. You can
             turn them off in the settings.
           </p>
-          <button type="button" className="primary" onClick={close}>
-            Done
-          </button>
         </Modal>
       )}
     </>

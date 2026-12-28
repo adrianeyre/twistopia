@@ -83,6 +83,7 @@ export type DialogName =
   | 'news'
   | 'events'
   | 'land'
+  | 'panels'
   | 'game';
 
 /** Interface state, plus the parts of the park that the interface shows. */

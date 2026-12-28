@@ -37,66 +37,77 @@ export function LandDialog({
     tell(`The land is yours: ${plotName(plot).toLowerCase()}.`, 'news');
   };
   return (
-    <Modal title="Buy land" onClose={onClose}>
-      <p>
-        {isAllOwned
-          ? 'You own all the land there is.'
-          : `Choose land next to your own. Each plot is ${PLOT_TILES * TILE} m wide and ${PLOT_TILES * TILE} m deep.`}
-      </p>
-      <dl className="figures">
-        <Figure name="Plots you own" value={`${plots.length} of ${ALL_PLOTS.length}`} />
-        {!isAllOwned && <Figure name="Price of the next plot" value={formatMoney(price)} />}
-      </dl>
-      {/* North is at the top, and the gate is at the bottom. */}
-      <ul className="plots" aria-label="Map of the land">
-        {ALL_PLOTS.map((plot) => {
-          const isOwned = plots.includes(plot);
-          const name = plotName(plot);
-          return (
-            <li key={plot}>
-              {isOwned ? (
-                <span className="plot owned">
-                  <span className="visually-hidden">{name}: </span>Yours
-                </span>
-              ) : (
-                <button
-                  type="button"
-                  className="plot"
-                  disabled={plotProblem(plots, plot) !== undefined}
-                  aria-pressed={plot === chosen}
-                  onClick={() => setChosen(plot)}
-                >
-                  <span className="visually-hidden">{name}: </span>
-                  {plotProblem(plots, plot) ? 'Too far' : 'For sale'}
-                </button>
-              )}
-            </li>
-          );
-        })}
-      </ul>
-      <p className="help plots-gate">↑ North. The gate is on the south side.</p>
-      {!isAllOwned && (
-        <p data-testid="land-cost">
-          {problem ??
-            (chosen === undefined
-              ? 'Choose a plot on the map.'
-              : `${plotName(chosen)} costs ${formatMoney(price)}. Land cannot be sold again.`)}
-        </p>
-      )}
-      <div className="row">
-        {!isAllOwned && (
-          <button
-            type="button"
-            className="primary"
-            disabled={chosen === undefined || problem !== undefined}
-            onClick={() => chosen !== undefined && void buy(chosen)}
-          >
-            Buy for {formatMoney(price)}
+    <Modal
+      title="Buy land"
+      onClose={onClose}
+      footer={
+        <>
+          <button type="button" className={isAllOwned ? 'primary' : undefined} onClick={onClose}>
+            Done
           </button>
-        )}
-        <button type="button" onClick={onClose}>
-          Done
-        </button>
+          {!isAllOwned && (
+            <button
+              type="button"
+              className="primary"
+              disabled={chosen === undefined || problem !== undefined}
+              onClick={() => chosen !== undefined && void buy(chosen)}
+            >
+              Buy for {formatMoney(price)}
+            </button>
+          )}
+        </>
+      }
+    >
+      <div className="two">
+        <div>
+          <p>
+            {isAllOwned
+              ? 'You own all the land there is.'
+              : `Choose land next to your own. Each plot is ${PLOT_TILES * TILE} m wide and ${PLOT_TILES * TILE} m deep.`}
+          </p>
+          <dl className="figures">
+            <Figure name="Plots you own" value={`${plots.length} of ${ALL_PLOTS.length}`} />
+            {!isAllOwned && <Figure name="Price of the next plot" value={formatMoney(price)} />}
+          </dl>
+          {!isAllOwned && (
+            <p data-testid="land-cost">
+              {problem ??
+                (chosen === undefined
+                  ? 'Choose a plot on the map.'
+                  : `${plotName(chosen)} costs ${formatMoney(price)}. Land cannot be sold again.`)}
+            </p>
+          )}
+        </div>
+        <div>
+          {/* North is at the top, and the gate is at the bottom. */}
+          <ul className="plots" aria-label="Map of the land">
+            {ALL_PLOTS.map((plot) => {
+              const isOwned = plots.includes(plot);
+              const name = plotName(plot);
+              return (
+                <li key={plot}>
+                  {isOwned ? (
+                    <span className="plot owned">
+                      <span className="visually-hidden">{name}: </span>Yours
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      className="plot"
+                      disabled={plotProblem(plots, plot) !== undefined}
+                      aria-pressed={plot === chosen}
+                      onClick={() => setChosen(plot)}
+                    >
+                      <span className="visually-hidden">{name}: </span>
+                      {plotProblem(plots, plot) ? 'Too far' : 'For sale'}
+                    </button>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          <p className="help plots-gate">↑ North. The gate is on the south side.</p>
+        </div>
       </div>
     </Modal>
   );

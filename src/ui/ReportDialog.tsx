@@ -2,7 +2,7 @@ import { monthName } from '../simulation/calendar.ts';
 import { CATEGORY_NAMES, INCOME, SPENDING, formatMoney, monthTotal } from '../simulation/money.ts';
 import type { Category } from '../simulation/money.ts';
 import { useGame } from '../stores/game.ts';
-import { Modal } from './Modal.tsx';
+import { Done, Modal } from './Modal.tsx';
 
 const MONTHS_SHOWN = 6;
 
@@ -26,7 +26,7 @@ export function ReportDialog({ onClose }: { readonly onClose: () => void }) {
     </tr>
   );
   return (
-    <Modal title="Income report" onClose={onClose} wide>
+    <Modal title="Income report" onClose={onClose} footer={<Done onClose={onClose} />}>
       <div className="scroll">
         <table>
           <thead>
@@ -62,9 +62,6 @@ export function ReportDialog({ onClose }: { readonly onClose: () => void }) {
           </tfoot>
         </table>
       </div>
-      <button type="button" className="primary" onClick={onClose}>
-        Done
-      </button>
     </Modal>
   );
 }

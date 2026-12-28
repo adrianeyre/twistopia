@@ -186,7 +186,8 @@ test('the title screen and building work by keyboard alone', async ({ page }) =>
   await page.goto('/');
   await expect(button(page, 'New park')).toBeEnabled();
   const focusOn = async (name: string | RegExp) => {
-    for (let press = 0; press < 40; press++) {
+    // Each panel has a handle and a button to hide it.
+    for (let press = 0; press < 60; press++) {
       const target = button(page, name).first();
       if (await target.evaluate((element) => element === document.activeElement)) return;
       await page.keyboard.press('Tab');

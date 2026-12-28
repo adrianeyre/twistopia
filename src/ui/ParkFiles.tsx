@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { loadPark, savePark } from '../storage/parks.ts';
+import { loadPark, savePark } from '../storage/slots.ts';
 import type { ParkSummary } from '../storage/parks.ts';
 import { useBackups } from '../stores/backups.ts';
 import { useSettings } from '../stores/settings.ts';
@@ -29,11 +29,24 @@ export async function importPark(file: File): Promise<string> {
   return summary.name;
 }
 
-export function ImportButton({ onFile }: { readonly onFile: (file: File) => void }) {
+export function ImportButton({
+  isDisabled,
+  onFile,
+}: {
+  /** Set while there is no room for another park. */
+  readonly isDisabled: boolean;
+  readonly onFile: (file: File) => void;
+}) {
   const input = useRef<HTMLInputElement>(null);
   return (
     <>
-      <button type="button" className="large" onClick={() => input.current?.click()}>
+      <button
+        type="button"
+        className="large"
+        disabled={isDisabled}
+        aria-describedby={isDisabled ? 'full' : undefined}
+        onClick={() => input.current?.click()}
+      >
         Import a park
       </button>
       <input

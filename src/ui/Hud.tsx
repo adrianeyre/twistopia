@@ -17,6 +17,8 @@ import { ChallengePanel, WonDialog } from './ChallengeDialogs.tsx';
 import { EventsDialog } from './EventsDialog.tsx';
 import { ExploreHud } from './ExploreHud.tsx';
 import { GameDialog } from './GameDialog.tsx';
+import { MovablePanel } from './MovablePanel.tsx';
+import { PanelsDialog } from './PanelsDialog.tsx';
 import { PhotoPanel } from './PhotoPanel.tsx';
 import { AvatarStart } from './AvatarStart.tsx';
 import { LandDialog } from './LandDialog.tsx';
@@ -111,13 +113,13 @@ export function Hud({ session, park, onLeave, onReturnTo, onRestart }: HudProps)
       {restart && <ChallengePanel onRestart={restart} />}
       <div className="middle">
         {view === 'build' && (
-          <nav className="card manage" aria-label="Run the park">
+          <MovablePanel name="manage" className="card manage" role="navigation">
             {MANAGE.map(({ name, label }) => (
               <button key={name} type="button" onClick={() => useGame.setState({ dialog: name })}>
                 {label}
               </button>
             ))}
-          </nav>
+          </MovablePanel>
         )}
         <GuidePanel />
         {view === 'build' &&
@@ -137,6 +139,7 @@ export function Hud({ session, park, onLeave, onReturnTo, onRestart }: HudProps)
       {view === 'build' ? <BuildPanel session={session} /> : <ExploreHud session={session} />}
       {dialog === 'settings' && <SettingsDialog session={session} onClose={closeDialog} />}
       {dialog === 'game' && <GameDialog session={session} onClose={closeDialog} />}
+      {dialog === 'panels' && <PanelsDialog onClose={closeDialog} />}
       {dialog === 'report' && <ReportDialog onClose={closeDialog} />}
       {MANAGE.map(
         ({ name, Dialog }) =>
@@ -173,16 +176,27 @@ function TopBar({ session, park, onLeave }: Pick<HudProps, 'session' | 'park' | 
   const [panel, setPanel] = useState<'park' | 'leave'>();
   return (
     <header className="top-bar">
-      <div className="card bar-group">
+      <MovablePanel name="park" className="card bar-group">
         <h1>
           <button type="button" className="quiet" onClick={() => setPanel('park')}>
             {name}
           </button>
         </h1>
         <ParkGate session={session} />
-      </div>
+      </MovablePanel>
       <Clock session={session} />
-      <div className="card bar-group">
+      {/* It cannot be hidden, because it brings back what is. */}
+      <div className="card bar-group panels-card">
+        <button
+          type="button"
+          className="panels-button"
+          title="Show, hide and move the buttons"
+          onClick={() => useGame.setState({ dialog: 'panels' })}
+        >
+          Panels
+        </button>
+      </div>
+      <MovablePanel name="figures" className="card bar-group">
         <span className="figure" title="Visitors in the park">
           <span className="help">Visitors</span> <strong data-testid="visitors">{visitors}</strong>
         </span>
@@ -198,8 +212,8 @@ function TopBar({ session, park, onLeave }: Pick<HudProps, 'session' | 'park' | 
           </strong>
         </button>
         <Weather />
-      </div>
-      <div className="card bar-group">
+      </MovablePanel>
+      <MovablePanel name="views" className="card bar-group views">
         {view === 'build' && <AvatarStart session={session} />}
         <button type="button" className="primary" onClick={() => session.switchView()}>
           {view === 'build' ? 'Explore' : 'Build'} <Keys of="switchView" />
@@ -213,7 +227,7 @@ function TopBar({ session, park, onLeave }: Pick<HudProps, 'session' | 'park' | 
         <button type="button" onClick={() => setPanel('leave')}>
           Leave
         </button>
-      </div>
+      </MovablePanel>
       {panel === 'park' && (
         <ParkDialog session={session} park={park} onClose={() => setPanel(undefined)} />
       )}
@@ -247,7 +261,7 @@ function Clock({ session }: { readonly session: ParkSession }) {
   const speed = useGame((state) => state.live?.speed ?? 'normal');
   const keys = useSettings((state) => state.keys);
   return (
-    <div className="card bar-group clock">
+    <MovablePanel name="clock" className="card bar-group clock">
       <time data-testid="date">{date}</time>
       <time title="The sun goes round once a month">{hour}</time>
       <div role="group" aria-label="Game speed" className="segments">
@@ -265,7 +279,7 @@ function Clock({ session }: { readonly session: ParkSession }) {
         ))}
       </div>
       {speed === 'paused' && <span className="sign">Paused</span>}
-    </div>
+    </MovablePanel>
   );
 }
 
@@ -306,6 +320,8 @@ function ParkDialog({
   const mode = useGame((state) => state.layout?.mode ?? 'sandbox');
   const [name, setName] = useState(before);
   const [news, setNews] = useState('');
+  // Parks save themselves, but it is good to be sure.
+  const saveNow = async () => setNews((await session.save()) ?? 'Your park is saved.');
   const exportNow = async () => {
     try {
       const problem = await session.save();
@@ -317,16 +333,28 @@ function ParkDialog({
     }
   };
   return (
-    <Modal title="Your park" onClose={onClose}>
-      <form
-        className="stack"
-        onSubmit={(event) => {
-          event.preventDefault();
-          if (name.trim() === before) onClose();
-          else
-            void session.send({ type: 'renamePark', name }).then((worked) => worked && onClose());
-        }}
-      >
+    <Modal
+      title="Your park"
+      onClose={onClose}
+      onSubmit={() => {
+        if (name.trim() === before) onClose();
+        else void session.send({ type: 'renamePark', name }).then((worked) => worked && onClose());
+      }}
+      footer={
+        <>
+          <button type="button" onClick={() => void saveNow()}>
+            Save now
+          </button>
+          <button type="button" onClick={() => void exportNow()}>
+            Export this park
+          </button>
+          <button type="submit" className="primary">
+            Done
+          </button>
+        </>
+      }
+    >
+      <div className="stack">
         <label>
           Park name
           <input
@@ -361,18 +389,10 @@ function ParkDialog({
             Unlimited money
           </label>
         )}
-        <div className="row">
-          <button type="submit" className="primary">
-            Done
-          </button>
-          <button type="button" onClick={() => void exportNow()}>
-            Export this park
-          </button>
-        </div>
         <p role="status" className="help">
           {news}
         </p>
-      </form>
+      </div>
     </Modal>
   );
 }
@@ -395,18 +415,23 @@ function LeaveDialog({
     };
   }, [session, onLeave]);
   return (
-    <Modal title={problem ? 'The park is not saved' : 'Saving your park…'} onClose={onClose}>
-      <p>{problem ?? 'You will be back at the title screen in a moment.'}</p>
-      <div className="row">
-        <button type="button" className="primary" onClick={onClose}>
-          Keep playing
-        </button>
-        {problem && (
-          <button type="button" className="danger" onClick={onLeave}>
-            Leave without saving
+    <Modal
+      title={problem ? 'The park is not saved' : 'Saving your park…'}
+      onClose={onClose}
+      footer={
+        <>
+          {problem && (
+            <button type="button" className="danger" onClick={onLeave}>
+              Leave without saving
+            </button>
+          )}
+          <button type="button" className="primary" onClick={onClose}>
+            Keep playing
           </button>
-        )}
-      </div>
+        </>
+      }
+    >
+      <p>{problem ?? 'You will be back at the title screen in a moment.'}</p>
     </Modal>
   );
 }

@@ -41,9 +41,10 @@ A commit that starts with none of these makes no release. If you squash a pull r
 - **Models, pictures and sounds have a hash in their built name.** Use `addressOf` in `src/addresses.ts` to find one, so that a tab that is open [outlives a deployment](docs/guides/releasing.md#tabs-that-are-already-open).
 - **No third-party requests.** The built page's security policy blocks them, and a browser test checks. The policy allows WebAssembly only because unpacking compressed models needs it. Do not add analytics.
 
-Two more rules rely on review:
+Three more rules rely on review:
 
 - The page changes park state only by sending a command from `src/simulation/commands.ts`.
+- Every dialog is a `Modal`. `src/ui/Modal.tsx` gives them all the same width, title, cross and row of buttons. Pass the buttons as its `footer`, with the main one last.
 - Do not use SharedArrayBuffer, because GitHub Pages cannot send the headers it needs.
 
 ## Browser tests

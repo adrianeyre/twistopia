@@ -7,7 +7,8 @@ import { formatMoney } from '../simulation/money.ts';
 import { useGame } from '../stores/game.ts';
 import { useProgress } from '../stores/progress.ts';
 import type { Start } from '../worker/client.ts';
-import { Modal } from './Modal.tsx';
+import { MovablePanel } from './MovablePanel.tsx';
+import { Done, Modal } from './Modal.tsx';
 import { Figure } from './fields.tsx';
 
 const DIFFICULTY = { easy: 'Easy', medium: 'Medium', hard: 'Hard' } as const;
@@ -36,44 +37,58 @@ export function ChallengeDialog({
   if (picked) {
     const best = finished[picked.id];
     return (
-      <Modal key={picked.id} title={picked.name} onClose={() => setPicked(undefined)}>
+      <Modal
+        key={picked.id}
+        title={picked.name}
+        onClose={() => setPicked(undefined)}
+        footer={
+          <>
+            <button type="button" onClick={() => setPicked(undefined)}>
+              Back to the list
+            </button>
+            <button
+              type="button"
+              className="primary"
+              onClick={() => onStart(startScenario(picked))}
+            >
+              Start {picked.name}
+            </button>
+          </>
+        }
+      >
         <p>{picked.introduction}</p>
-        <dl className="figures">
-          <Figure name="Difficulty" value={DIFFICULTY[picked.difficulty]} />
-          <Figure name="Time limit" value={plural(picked.months, 'month')} />
-          <Figure name="Money at the start" value={formatMoney(picked.budget)} />
-          {picked.loan > 0 && <Figure name="Owed to the bank" value={formatMoney(picked.loan)} />}
-          {best !== undefined && <Figure name="Your best time" value={monthsText(best)} />}
-        </dl>
-        <h3>Goals</h3>
-        <ul className="goals">
-          {picked.goals.map((goal) => (
-            <li key={goal.kind}>{goalText(goal)}</li>
-          ))}
-        </ul>
+        <div className="two">
+          <dl className="figures">
+            <Figure name="Difficulty" value={DIFFICULTY[picked.difficulty]} />
+            <Figure name="Time limit" value={plural(picked.months, 'month')} />
+            <Figure name="Money at the start" value={formatMoney(picked.budget)} />
+            {picked.loan > 0 && <Figure name="Owed to the bank" value={formatMoney(picked.loan)} />}
+            {best !== undefined && <Figure name="Your best time" value={monthsText(best)} />}
+          </dl>
+          <div>
+            <h3>Goals</h3>
+            <ul className="goals">
+              {picked.goals.map((goal) => (
+                <li key={goal.kind}>{goalText(goal)}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
         <p className="help">
           Meet {picked.goals.length > 1 ? 'all of these at the same time' : 'this'} before the time
           runs out. Three months below zero closes the park. One month takes five minutes at normal
           speed.
         </p>
-        <div className="row">
-          <button
-            type="button"
-            className="primary"
-            autoFocus
-            onClick={() => onStart(startScenario(picked))}
-          >
-            Start {picked.name}
-          </button>
-          <button type="button" onClick={() => setPicked(undefined)}>
-            Back to the list
-          </button>
-        </div>
       </Modal>
     );
   }
   return (
-    <Modal key="list" title="Challenges" onClose={onClose}>
+    <Modal
+      key="list"
+      title="Challenges"
+      onClose={onClose}
+      footer={<Done onClose={onClose}>Close</Done>}
+    >
       <p className="help">Each one is a park with goals, a budget and a time limit.</p>
       <ul className="rows">
         {SCENARIOS.map((scenario) => (
@@ -99,9 +114,6 @@ export function ChallengeDialog({
           </li>
         ))}
       </ul>
-      <button type="button" className="primary" onClick={onClose}>
-        Close
-      </button>
     </Modal>
   );
 }
@@ -122,7 +134,7 @@ export function ChallengePanel({ onRestart }: { readonly onRestart: () => void }
   const { goals, scenario, stepsLeft } = challenge;
   const isLate = stepsLeft < STEPS_PER_MONTH;
   return (
-    <section className="card challenge" aria-label="Goals">
+    <MovablePanel name="goals" className="card challenge" role="region">
       <p className={isLate ? 'refusal' : undefined} data-testid="time-left">
         {isLate && <span aria-hidden="true">! </span>}
         <strong>{timeText(stepsLeft)}</strong> left
@@ -146,22 +158,27 @@ export function ChallengePanel({ onRestart }: { readonly onRestart: () => void }
         Start again
       </button>
       {isRestarting && (
-        <Modal title="Start again?" onClose={() => setRestarting(false)}>
+        <Modal
+          title="Start again?"
+          onClose={() => setRestarting(false)}
+          footer={
+            <>
+              <button type="button" className="danger" onClick={onRestart}>
+                Start again
+              </button>
+              <button type="button" className="primary" onClick={() => setRestarting(false)}>
+                Keep playing
+              </button>
+            </>
+          }
+        >
           <p>
             {scenarioDefinition(scenario).name} goes back to its first day. Everything that you have
             built in it will be gone.
           </p>
-          <div className="row">
-            <button type="button" className="primary" onClick={() => setRestarting(false)}>
-              Keep playing
-            </button>
-            <button type="button" className="danger" onClick={onRestart}>
-              Start again
-            </button>
-          </div>
         </Modal>
       )}
-    </section>
+    </MovablePanel>
   );
 }
 
@@ -179,20 +196,25 @@ export function WonDialog({ onLeave }: { readonly onLeave: () => void }) {
   if (!isWon || !wasPlaying || !scenario) return null;
   const close = () => setWasPlaying(false);
   return (
-    <Modal title="You did it!" onClose={close}>
+    <Modal
+      title="You did it!"
+      onClose={close}
+      footer={
+        <>
+          <button type="button" onClick={onLeave}>
+            Title screen
+          </button>
+          <button type="button" className="primary" onClick={close}>
+            Keep building
+          </button>
+        </>
+      }
+    >
       <p>
         You have finished <strong>{scenarioDefinition(scenario).name}</strong> in{' '}
         {monthsText((endedAt ?? 0) / STEPS_PER_MONTH)}. The time limit is over, so you can stay and
         build for as long as you like.
       </p>
-      <div className="row">
-        <button type="button" className="primary" onClick={close}>
-          Keep building
-        </button>
-        <button type="button" onClick={onLeave}>
-          Title screen
-        </button>
-      </div>
     </Modal>
   );
 }

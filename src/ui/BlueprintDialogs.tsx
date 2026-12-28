@@ -13,58 +13,55 @@ import { Figure } from './fields.tsx';
 export const sizeText = ({ wide, deep }: { readonly wide: number; readonly deep: number }) =>
   `${wide} × ${deep} tiles`;
 
-function NameForm({
-  first,
-  action,
-  onSubmit,
-  onClose,
+function NameField({
+  name,
+  onChange,
 }: {
-  readonly first: string;
-  readonly action: string;
-  readonly onSubmit: (name: string) => void;
-  readonly onClose: () => void;
+  readonly name: string;
+  readonly onChange: (name: string) => void;
 }) {
-  const [name, setName] = useState(first);
   return (
-    <form
-      className="stack"
-      onSubmit={(event) => {
-        event.preventDefault();
-        onSubmit(name);
-      }}
-    >
+    <div className="stack">
       <label>
         Blueprint name
         <input
           maxLength={40}
           required
           value={name}
-          onChange={(event) => setName(event.currentTarget.value)}
+          onChange={(event) => onChange(event.currentTarget.value)}
         />
       </label>
-      <div className="row">
-        <button type="submit" className="primary">
-          {action}
-        </button>
-        <button type="button" onClick={onClose}>
-          Cancel
-        </button>
-      </div>
-    </form>
+    </div>
   );
 }
 
-function Design({ design }: { readonly design: CoasterDesign }) {
-  const figures = designFigures(design);
+function NameButtons({
+  action,
+  onClose,
+}: {
+  readonly action: string;
+  readonly onClose: () => void;
+}) {
   return (
     <>
-      <TrackPicture design={design} colour={blueprint(design.theme).colour} />
-      <dl className="figures">
-        <Figure name="Price" value={formatMoney(figures.cost)} />
-        <Figure name="Size" value={sizeText(figures)} />
-        <Figure name="Height" value={`${Math.round(figures.height)} m`} />
-      </dl>
+      <button type="button" onClick={onClose}>
+        Cancel
+      </button>
+      <button type="submit" className="primary">
+        {action}
+      </button>
     </>
+  );
+}
+
+function DesignSummary({ design }: { readonly design: CoasterDesign }) {
+  const figures = designFigures(design);
+  return (
+    <dl className="figures">
+      <Figure name="Price" value={formatMoney(figures.cost)} />
+      <Figure name="Size" value={sizeText(figures)} />
+      <Figure name="Height" value={`${Math.round(figures.height)} m`} />
+    </dl>
   );
 }
 
@@ -78,23 +75,29 @@ export function SaveBlueprintDialog({
 }) {
   // The copy is made when the dialog opens, so it is what the picture shows.
   const [design] = useState(() => designOf(coaster));
-  const save = async (name: string) => {
+  const [name, setName] = useState(design.name);
+  const save = async () => {
     if (!(await keepBlueprint({ ...design, name }))) return;
     tell(`${name.trim()} is saved. Find it under Coasters in every park.`, 'news');
     onClose();
   };
   return (
-    <Modal title="Save as a Blueprint" onClose={onClose}>
-      <Design design={design} />
-      <p className="help">
-        Later changes to this Coaster will not change the Blueprint, and the other way round.
-      </p>
-      <NameForm
-        first={design.name}
-        action="Save Blueprint"
-        onSubmit={(name) => void save(name)}
-        onClose={onClose}
-      />
+    <Modal
+      title="Save as a Blueprint"
+      onClose={onClose}
+      onSubmit={() => void save()}
+      footer={<NameButtons action="Save Blueprint" onClose={onClose} />}
+    >
+      <div className="two">
+        <TrackPicture design={design} colour={blueprint(design.theme).colour} />
+        <div className="stack">
+          <NameField name={name} onChange={setName} />
+          <DesignSummary design={design} />
+          <p className="help">
+            Later changes to this Coaster will not change the Blueprint, and the other way round.
+          </p>
+        </div>
+      </div>
     </Modal>
   );
 }
@@ -107,17 +110,18 @@ export function RenameBlueprintDialog({
   readonly onClose: () => void;
 }) {
   const { name } = blueprint.design;
-  const rename = async (next: string) => {
+  const [next, setNext] = useState(name);
+  const rename = async () => {
     if (await changeBlueprintName(blueprint, next)) onClose();
   };
   return (
-    <Modal title={`Rename ${name}`} onClose={onClose}>
-      <NameForm
-        first={name}
-        action="Rename"
-        onSubmit={(next) => void rename(next)}
-        onClose={onClose}
-      />
+    <Modal
+      title={`Rename ${name}`}
+      onClose={onClose}
+      onSubmit={() => void rename()}
+      footer={<NameButtons action="Rename" onClose={onClose} />}
+    >
+      <NameField name={next} onChange={setNext} />
     </Modal>
   );
 }
@@ -133,18 +137,23 @@ export function DeleteBlueprintDialog({
     if (await dropBlueprint(blueprint)) onClose();
   };
   return (
-    <Modal title={`Delete ${blueprint.design.name}?`} onClose={onClose}>
+    <Modal
+      title={`Delete ${blueprint.design.name}?`}
+      onClose={onClose}
+      footer={
+        <>
+          <button type="button" className="danger" onClick={() => void remove()}>
+            Delete Blueprint
+          </button>
+          <button type="button" className="primary" onClick={onClose}>
+            Keep it
+          </button>
+        </>
+      }
+    >
       <p>
         The Blueprint will be gone for good. Coasters that were built from it stay where they are.
       </p>
-      <div className="row">
-        <button type="button" className="primary" onClick={onClose}>
-          Keep it
-        </button>
-        <button type="button" className="danger" onClick={() => void remove()}>
-          Delete Blueprint
-        </button>
-      </div>
     </Modal>
   );
 }

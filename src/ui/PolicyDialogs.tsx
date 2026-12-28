@@ -10,26 +10,6 @@ const UPDATED = 'Last updated: December 2026';
 const GITHUB_PRIVACY =
   'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
 
-export function DesignDialog({ onClose }: DialogProps) {
-  return (
-    <DocumentDialog title="Website design" onClose={onClose}>
-      <p>
-        Twistopia, its website, models, sounds and music are designed and built by{' '}
-        <Link to="https://github.com/adrianeyre">Adrian Eyre</Link>.
-      </p>
-      <p>
-        It is made with TypeScript, React and three.js. Every 3D model is drawn by the project’s own
-        code. The <Link to={REPOSITORY}>source is on GitHub</Link> to read, and the credits on the
-        title screen name every library that the game is built with.
-      </p>
-      <p>
-        Have you found a mistake, or thought of something better?{' '}
-        <Link to={ISSUES}>Open an issue on GitHub</Link>.
-      </p>
-    </DocumentDialog>
-  );
-}
-
 export function PrivacyDialog({ onClose }: DialogProps) {
   return (
     <DocumentDialog title="Privacy Policy" onClose={onClose}>
@@ -41,10 +21,10 @@ export function PrivacyDialog({ onClose }: DialogProps) {
       </p>
       <h3>What stays in your browser</h3>
       <p>
-        Your parks, Blueprints and settings are kept in this browser, on this device, and only the
-        game can read them. The Cookie Policy lists each one. A park leaves your browser only if you
-        export it, as a file that you choose what to do with. The same is true of the pictures that
-        you take.
+        Your parks, Blueprints, settings and the places of your panels are kept in this browser, on
+        this device, and only the game can read them. The Cookie Policy lists each one. A park
+        leaves your browser only if you export it, as a file that you choose what to do with. The
+        same is true of the pictures that you take.
       </p>
       <h3>Who else is involved</h3>
       <ul>
@@ -106,9 +86,16 @@ export function TermsDialog({ onClose }: DialogProps) {
 
 const STORED = [
   {
-    name: 'twistopia',
-    kind: 'IndexedDB',
-    purpose: 'Your parks, their saves from earlier months, and your own Blueprints.',
+    name: 'twistopia-park-…',
+    kind: 'Local storage',
+    purpose:
+      'Your parks, up to 10. Each has an entry of its own, which ends in the ID of the park.',
+  },
+  {
+    name: 'twistopia-panels',
+    kind: 'Local storage',
+    purpose:
+      'Where you have put the panels of buttons in the game, and which ones you have hidden.',
   },
   {
     name: 'twistopia-settings',
@@ -135,6 +122,12 @@ const STORED = [
     kind: 'Local storage',
     purpose: 'When to remind you to export a park.',
   },
+  {
+    name: 'twistopia',
+    kind: 'IndexedDB',
+    purpose:
+      'The saves of your parks from earlier months, your own Blueprints, and any park that does not fit in local storage.',
+  },
 ] as const;
 
 export function CookieDialog({ onClose }: DialogProps) {
@@ -155,7 +148,10 @@ export function CookieDialog({ onClose }: DialogProps) {
           </li>
         ))}
       </ul>
-      <p>Each stays until you clear it.</p>
+      <p>
+        Each stays until you clear it. Deleting a park on the title screen also deletes its entry
+        and its earlier months.
+      </p>
       <h3>Removing it</h3>
       <p>
         Clear this site’s data in your browser’s settings. This deletes your parks too, so export

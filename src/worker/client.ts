@@ -2,6 +2,7 @@ import type { Command } from '../simulation/commands.ts';
 import type { LayoutSnapshot, ReportSnapshot, Snapshot } from '../simulation/snapshot.ts';
 import type { NewPark } from '../simulation/state.ts';
 import type { ThoughtCount } from '../simulation/visitors/thoughts.ts';
+import { keepPark, loadPark } from '../storage/slots.ts';
 import type { MessageToPage, MessageToWorker } from './messages.ts';
 import { Playback } from './playback.ts';
 
@@ -22,12 +23,15 @@ export interface ClientEvents {
   onFailed(reason: string): void;
 }
 
+const wordsOf = (error: unknown) => (error instanceof Error ? error.message : String(error));
+
 /** The page's only link to the simulation: commands go in, and snapshots come out. */
 export class SimulationClient {
   readonly playback = new Playback();
   readonly #worker: Worker;
   readonly #waiting = new Map<number, (answer: string | undefined) => void>();
   #reference = 0;
+  #isStopped = false;
 
   constructor(start: Start, events: ClientEvents) {
     this.#worker = new Worker(new URL('./simulation.worker.ts', import.meta.url), {
@@ -48,6 +52,14 @@ export class SimulationClient {
         case 'answer':
           this.#settle(data.reference, data.refusal);
           break;
+        case 'keep':
+          // A park that is being deleted must not come back.
+          if (this.#isStopped) break;
+          void keepPark(data.park, data.summary).then(
+            () => this.#post({ type: 'kept', problem: undefined }),
+            (error: unknown) => this.#post({ type: 'kept', problem: wordsOf(error) }),
+          );
+          break;
         case 'saved':
           events.onSaved(data.savedAt, data.problem);
           if (data.reference !== undefined) this.#settle(data.reference, data.problem);
@@ -59,7 +71,16 @@ export class SimulationClient {
     };
     this.#worker.onerror = () => events.onFailed('The game stopped unexpectedly. Reload the page.');
     const { id, park, from } = start;
-    this.#post(park ? { type: 'new', id, park } : { type: 'load', id, from });
+    if (park) this.#post({ type: 'new', id, park });
+    else if (from !== undefined) this.#post({ type: 'return', id, from });
+    else {
+      loadPark(id).then(
+        (saved) => this.#post({ type: 'open', id, saved }),
+        (error: unknown) => {
+          if (!this.#isStopped) events.onFailed(wordsOf(error));
+        },
+      );
+    }
   }
 
   /** Resolves with the reason if the simulation refuses, or undefined once it has worked. */
@@ -78,6 +99,7 @@ export class SimulationClient {
   }
 
   stop(): void {
+    this.#isStopped = true;
     this.#worker.terminate();
     for (const settle of this.#waiting.values()) settle(undefined);
     this.#waiting.clear();

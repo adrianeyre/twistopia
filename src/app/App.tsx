@@ -6,7 +6,7 @@ import { useGuide } from '../stores/guide.ts';
 import { useGame } from '../stores/game.ts';
 import { followDeviceMotion, followTextSize } from '../stores/settings.ts';
 import { followSound } from '../sound/follow.ts';
-import { deletePark } from '../storage/parks.ts';
+import { deletePark } from '../storage/slots.ts';
 import { scenarioDefinition } from '../simulation/content/catalogue.ts';
 import { startScenario } from '../ui/ChallengeDialogs.tsx';
 import { GraphicsLost } from '../ui/GraphicsLost.tsx';

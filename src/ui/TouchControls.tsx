@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { PointerEvent } from 'react';
 import { letThumbGo, thumb } from '../input/thumb.ts';
 import type { ParkSession } from '../session/park-session.ts';
+import { MovablePanel } from './MovablePanel.tsx';
 import { useInput } from '../stores/input.ts';
 
 /** How far the knob goes from the middle, in pixels. */
@@ -69,12 +70,12 @@ export function TouchCamera({ session }: { readonly session: ParkSession }) {
     ['Zoom out', '−', () => build.camera.zoom(260)],
   ] as const;
   return (
-    <div role="group" aria-label="Camera" className="card touch-camera">
+    <MovablePanel name="camera" className="card touch-camera" role="region">
       {buttons.map(([label, sign, press]) => (
         <button key={label} type="button" aria-label={label} onClick={press}>
           <span aria-hidden="true">{sign}</span>
         </button>
       ))}
-    </div>
+    </MovablePanel>
   );
 }

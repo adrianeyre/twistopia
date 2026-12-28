@@ -34,6 +34,8 @@ Then look after it. The buttons on the left of build view show what Visitors thi
 - **Fireworks** go up each night at nine from any firework battery that you build. They make Visitors happier, and each display costs money.
 - **Fast passes** let Visitors pay to go to the front of queues. They earn money, but annoy the people who are passed.
 
+**Panels** hides groups of buttons that you do not need, and you can drag any of them to where you want it. [Controls](controls.md#panels) explains how.
+
 **Photo** hides the menus and lets you fly a camera round the park. Pictures are saved to your device, and nothing is ever uploaded.
 
 In Career, a park whose balance stays below zero for three months in a row closes for good. The game keeps a save from the start of each of the last six months, so you can go back and try again.

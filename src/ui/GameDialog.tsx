@@ -54,22 +54,46 @@ export function GameDialog({
 
   if (round > 0 && !result) {
     return (
-      <Modal title={rules.title} onClose={onClose} wide>
-        <Round
-          key={round}
-          name={playing.game}
-          isGentle={isGentle}
-          onOver={(game) =>
-            setResult({ game, isBest: useScores.getState().finish(playing.game, game.score) })
-          }
-        />
-      </Modal>
+      <Round
+        key={round}
+        name={playing.game}
+        isGentle={isGentle}
+        onClose={onClose}
+        onOver={(game) =>
+          setResult({ game, isBest: useScores.getState().finish(playing.game, game.score) })
+        }
+      />
     );
   }
   if (result) {
     const isWon = hasWon(result.game);
     return (
-      <Modal title={rules.title} onClose={onClose}>
+      <Modal
+        title={rules.title}
+        onClose={onClose}
+        footer={
+          <>
+            <button type="button" onClick={onClose}>
+              Leave
+            </button>
+            <button type="button" className={isWon ? undefined : 'primary'} onClick={again}>
+              Play again
+            </button>
+            {isWon && (
+              <button
+                type="button"
+                className="primary"
+                onClick={() => {
+                  void session.send({ type: 'takeItem', id: playing.id });
+                  onClose();
+                }}
+              >
+                Take your prize
+              </button>
+            )}
+          </>
+        }
+      >
         <p role="status" data-testid="result">
           You scored <strong>{result.game.score}</strong>.{' '}
           {result.isBest ? 'That is your best so far!' : best ? `Your best is ${best}.` : ''}{' '}
@@ -79,31 +103,24 @@ export function GameDialog({
               ? 'Any catch wins a prize, so try again.'
               : `You need ${rules.prizeAt} points for a prize.`}
         </p>
-        <div className="row">
-          {isWon && (
-            <button
-              type="button"
-              className="primary"
-              onClick={() => {
-                void session.send({ type: 'takeItem', id: playing.id });
-                onClose();
-              }}
-            >
-              Take your prize
-            </button>
-          )}
-          <button type="button" onClick={again}>
-            Play again
-          </button>
-          <button type="button" onClick={onClose}>
-            Leave
-          </button>
-        </div>
       </Modal>
     );
   }
   return (
-    <Modal title={rules.title} onClose={onClose}>
+    <Modal
+      title={rules.title}
+      onClose={onClose}
+      footer={
+        <>
+          <button type="button" onClick={onClose}>
+            Leave
+          </button>
+          <button type="button" className="primary" onClick={again}>
+            Play
+          </button>
+        </>
+      }
+    >
       <ul>
         {rules.rules.map((rule) => (
           <li key={rule}>{rule}</li>
@@ -120,14 +137,6 @@ export function GameDialog({
       </label>
       <p className="help">No clock, slower targets, and any catch wins a prize.</p>
       {best !== undefined && <p>Your best score is {best}.</p>}
-      <div className="row">
-        <button type="button" className="primary" onClick={again}>
-          Play
-        </button>
-        <button type="button" onClick={onClose}>
-          Leave
-        </button>
-      </div>
     </Modal>
   );
 }
@@ -158,10 +167,11 @@ const WAYS: Readonly<Record<string, readonly [number, number]>> = {
 interface RoundProps {
   readonly name: AimGameName;
   readonly isGentle: boolean;
+  readonly onClose: () => void;
   readonly onOver: (game: AimGame) => void;
 }
 
-function Round({ name, isGentle, onOver }: RoundProps) {
+function Round({ name, isGentle, onClose, onOver }: RoundProps) {
   const rules = AIM_GAMES[name];
   const isStill = useSettings(isMotionReduced);
   const [game, setGame] = useState(() => beginAim(name, Math.floor(Math.random() * 1e9), isGentle));
@@ -214,6 +224,7 @@ function Round({ name, isGentle, onOver }: RoundProps) {
   const said = last ? (last.points ? `${last.points} points!` : 'Missed.') : '';
   return (
     <div
+      className="game-round"
       onKeyDown={(event) => {
         const way = WAYS[event.code];
         if (!way) return;
@@ -224,64 +235,74 @@ function Round({ name, isGentle, onOver }: RoundProps) {
       onKeyUp={(event) => held.current.delete(event.code)}
       onBlur={() => held.current.clear()}
     >
-      <dl className="game-figures">
-        <div>
-          <dt>Score</dt>
-          <dd data-testid="score">{game.score}</dd>
-        </div>
-        <div>
-          <dt>{rules.tries}</dt>
-          <dd>{game.left}</dd>
-        </div>
-        {!isGentle && (
-          <div>
-            <dt>Seconds</dt>
-            <dd>{Math.max(0, Math.ceil(rules.seconds - game.seconds))}</dd>
-          </div>
-        )}
-      </dl>
-      <svg
-        className="game-field"
-        viewBox={`0 0 ${FIELD.width} ${FIELD.height}`}
-        role="img"
-        aria-label={`${rules.title}. Aim with the arrow keys.`}
-        data-testid="field"
-        onPointerMove={pointAt}
-        onPointerDown={(event) => {
-          event.preventDefault();
-          const { x, y } = pointAt(event);
-          setGame((before) => tryAt(before, x, y));
-        }}
+      <Modal
+        title={rules.title}
+        onClose={onClose}
+        footer={
+          <>
+            <button type="button" onClick={onClose}>
+              Leave
+            </button>
+            <button
+              ref={button}
+              type="button"
+              className="primary large"
+              disabled={isFinished}
+              onClick={() => setGame((before) => tryAt(before, aim.x, aim.y))}
+            >
+              {rules.verb}
+            </button>
+          </>
+        }
       >
-        {name === 'hook-a-duck' ? <Pond /> : <Shelves />}
-        {game.targets.map((target) => (
-          <TargetPicture key={target.id} game={game} target={target} />
-        ))}
-        {last && isFresh && (
-          <text
-            x={last.x}
-            y={Math.max(6, last.y - 5 - (isStill ? 0 : (game.seconds - last.at) * 4))}
-            className="game-points"
-          >
-            {last.points ? `+${last.points}` : 'Miss'}
-          </text>
-        )}
-        <Aim name={name} {...aim} />
-      </svg>
-      <p role="status" className="visually-hidden">
-        {isFresh ? said : ''}
-      </p>
-      <div className="row">
-        <button
-          ref={button}
-          type="button"
-          className="primary large"
-          disabled={isFinished}
-          onClick={() => setGame((before) => tryAt(before, aim.x, aim.y))}
+        <dl className="game-figures">
+          <div>
+            <dt>Score</dt>
+            <dd data-testid="score">{game.score}</dd>
+          </div>
+          <div>
+            <dt>{rules.tries}</dt>
+            <dd>{game.left}</dd>
+          </div>
+          {!isGentle && (
+            <div>
+              <dt>Seconds</dt>
+              <dd>{Math.max(0, Math.ceil(rules.seconds - game.seconds))}</dd>
+            </div>
+          )}
+        </dl>
+        <svg
+          className="game-field"
+          viewBox={`0 0 ${FIELD.width} ${FIELD.height}`}
+          role="img"
+          aria-label={`${rules.title}. Aim with the arrow keys.`}
+          data-testid="field"
+          onPointerMove={pointAt}
+          onPointerDown={(event) => {
+            event.preventDefault();
+            const { x, y } = pointAt(event);
+            setGame((before) => tryAt(before, x, y));
+          }}
         >
-          {rules.verb}
-        </button>
-      </div>
+          {name === 'hook-a-duck' ? <Pond /> : <Shelves />}
+          {game.targets.map((target) => (
+            <TargetPicture key={target.id} game={game} target={target} />
+          ))}
+          {last && isFresh && (
+            <text
+              x={last.x}
+              y={Math.max(6, last.y - 5 - (isStill ? 0 : (game.seconds - last.at) * 4))}
+              className="game-points"
+            >
+              {last.points ? `+${last.points}` : 'Miss'}
+            </text>
+          )}
+          <Aim name={name} {...aim} />
+        </svg>
+        <p role="status" className="visually-hidden">
+          {isFresh ? said : ''}
+        </p>
+      </Modal>
     </div>
   );
 }

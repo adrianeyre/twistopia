@@ -88,7 +88,6 @@ const dialog = (page: Page) => page.locator('dialog[open]');
 
 /** What the footer of the title screen opens, by the title of each dialog. */
 const FOOTER = [
-  ['Website design', 'Website design'],
   [/^Version: \d+\.\d+\.\d+, changelog$/, 'Changelog'],
   ['Privacy Policy', 'Privacy Policy'],
   ['Terms and Conditions', 'Terms and Conditions'],
@@ -155,6 +154,9 @@ test('each item in the footer opens a dialog, and the footer is only on the titl
   test.setTimeout(240_000);
   await page.goto('/');
   await expect(footer(page).getByRole('button')).toHaveCount(FOOTER.length);
+  const design = footer(page).getByRole('link', { name: /^Website design/ });
+  await expect(design).toHaveAttribute('href', 'https://github.com/adrianeyre/twistopia');
+  await expect(design).toHaveAttribute('target', '_blank');
   for (const [item, title] of FOOTER) {
     const opener = footer(page).getByRole('button', { name: item, exact: true });
     await opener.focus();
@@ -165,7 +167,8 @@ test('each item in the footer opens a dialog, and the footer is only on the titl
     await expect(opened.getByRole('region')).toBeFocused();
     if (title === 'Changelog') await expect(opened).toContainText('0.1.0 (2026-12-27)');
     await check(page, title);
-    await opened.getByRole('button', { name: 'Close', exact: true }).click();
+    // The cross does the same.
+    await opened.getByRole('button', { name: 'Close', exact: true }).last().click();
     await expect(opened).toHaveCount(0);
     await expect(opener).toBeFocused();
   }
@@ -251,6 +254,7 @@ test('the menus and dialogs of build view', async ({ page }) => {
     'Loans',
     'Events',
     'News',
+    'Panels',
     'Settings',
     /^Money:/,
   ]) {
@@ -416,7 +420,16 @@ test('text at twice the size loses nothing', async ({ page }) => {
     await checkReach(page, name);
   }
   await button(page, 'Close coasters').click();
-  for (const name of ['Visitors', 'Staff', 'Research', 'Loans', 'Events', 'News', /^Money:/]) {
+  for (const name of [
+    'Visitors',
+    'Staff',
+    'Research',
+    'Loans',
+    'Events',
+    'News',
+    'Panels',
+    /^Money:/,
+  ]) {
     await button(page, name).click();
     await expect(dialog(page)).toBeVisible();
     await checkReach(page, String(name));

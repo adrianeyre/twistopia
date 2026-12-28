@@ -91,7 +91,7 @@ test('the person can be placed from the keyboard, or put back', async ({ page })
   if (!from) throw new Error('There is no person to drag.');
   await page.mouse.move(from.x + 10, from.y + 10);
   await page.mouse.down();
-  await page.mouse.move(from.x - 60, from.y + 12, { steps: 4 });
+  await page.mouse.move(from.x + 80, from.y + 12, { steps: 4 });
   await page.mouse.up();
   await expect(person(page)).toHaveAttribute('aria-pressed', 'false');
   expect(await avatar(page)).toEqual({ x: (22.5 - 32) * 3, z: (48.5 - 32) * 3 });

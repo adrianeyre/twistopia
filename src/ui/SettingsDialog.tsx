@@ -14,7 +14,7 @@ import {
 import { ControlSettings } from './ControlSettings.tsx';
 import { Choice, Slider } from './fields.tsx';
 import { Keys } from './Keys.tsx';
-import { Modal } from './Modal.tsx';
+import { Done, Modal } from './Modal.tsx';
 
 interface SettingsDialogProps {
   /** Left out on the title screen. */
@@ -38,107 +38,106 @@ export function SettingsDialog({ session, onClose }: SettingsDialogProps) {
   } = useSettings();
 
   return (
-    <Modal title="Settings" onClose={onClose}>
-      <fieldset>
-        <legend>Comfort</legend>
-        <Option
-          label="Reduce camera shake"
-          help="Softens the rattle of a fast ride."
-          checked={reducedShake}
-          onChange={setReducedShake}
-        />
-        <Option
-          label="Reduce camera motion"
-          help="Keeps the horizon steadier on slopes and curves, with no shake and no change to the field of view."
-          checked={reducedMotion}
-          onChange={setReducedMotion}
-        />
-        <Option
-          label="Gentle games"
-          help="Mini-games have no clock, slower targets and nothing to lose."
-          checked={gentleGames}
-          onChange={(value) => change({ gentleGames: value })}
-        />
-        <Choice label="Text size">
-          {TEXT_SIZES.map((size) => (
+    <Modal title="Settings" onClose={onClose} footer={<Done onClose={onClose} />}>
+      <div className="columns">
+        <fieldset>
+          <legend>Comfort</legend>
+          <Option
+            label="Reduce camera shake"
+            help="Softens the rattle of a fast ride."
+            checked={reducedShake}
+            onChange={setReducedShake}
+          />
+          <Option
+            label="Reduce camera motion"
+            help="Keeps the horizon steadier on slopes and curves, with no shake and no change to the field of view."
+            checked={reducedMotion}
+            onChange={setReducedMotion}
+          />
+          <Option
+            label="Gentle games"
+            help="Mini-games have no clock, slower targets and nothing to lose."
+            checked={gentleGames}
+            onChange={(value) => change({ gentleGames: value })}
+          />
+          <Choice label="Text size">
+            {TEXT_SIZES.map((size) => (
+              <button
+                key={size}
+                type="button"
+                aria-pressed={textSize === size}
+                onClick={() => change({ textSize: size })}
+              >
+                {size}%
+              </button>
+            ))}
+          </Choice>
+          {deviceReducesMotion && (
+            <p className="help">Your device asks for reduced motion, so these start switched on.</p>
+          )}
+        </fieldset>
+        <AppearanceSettings />
+        <SoundSettings />
+        <fieldset>
+          <legend>Pictures</legend>
+          <Option
+            label="Take pictures on Rides"
+            help="Offers you pictures of your ride when it ends. They stay on this device."
+            checked={ridePictures}
+            onChange={(value) => change({ ridePictures: value })}
+          />
+        </fieldset>
+        <GraphicsSettings />
+        {session && (
+          <fieldset>
+            <legend>Ride</legend>
             <button
-              key={size}
               type="button"
-              aria-pressed={textSize === size}
-              onClick={() => change({ textSize: size })}
+              disabled={!isRiding}
+              onClick={() => {
+                session.skipRide();
+                onClose();
+              }}
             >
-              {size}%
+              Skip ride
             </button>
-          ))}
-        </Choice>
-        {deviceReducesMotion && (
-          <p className="help">Your device asks for reduced motion, so these start switched on.</p>
+            <p className="help">
+              Takes you straight to the exit, at any point in a ride. You can also press{' '}
+              <Keys of="skip" /> while riding.
+            </p>
+          </fieldset>
         )}
-      </fieldset>
-      <AppearanceSettings />
-      <SoundSettings />
-      <fieldset>
-        <legend>Pictures</legend>
-        <Option
-          label="Take pictures on Rides"
-          help="Offers you pictures of your ride when it ends. They stay on this device."
-          checked={ridePictures}
-          onChange={(value) => change({ ridePictures: value })}
-        />
-      </fieldset>
-      <GraphicsSettings />
-      {session && (
+        {session && (
+          <fieldset>
+            <legend>Guide</legend>
+            <button
+              type="button"
+              onClick={() => {
+                useGuide.getState().begin();
+                onClose();
+              }}
+            >
+              Start the guide
+            </button>
+            <p className="help">
+              Shows you how to build, open and ride, one step at a time. It works in any park.
+            </p>
+          </fieldset>
+        )}
         <fieldset>
-          <legend>Ride</legend>
-          <button
-            type="button"
-            disabled={!isRiding}
-            onClick={() => {
-              session.skipRide();
-              onClose();
-            }}
-          >
-            Skip ride
-          </button>
-          <p className="help">
-            Takes you straight to the exit, at any point in a ride. You can also press{' '}
-            <Keys of="skip" /> while riding.
-          </p>
+          <legend>Your parks</legend>
+          <Option
+            label="Remind me to export"
+            help="Asks from time to time on the title screen, because clearing the browser's data deletes your parks."
+            checked={remindToExport}
+            onChange={(value) => change({ remindToExport: value })}
+          />
         </fieldset>
-      )}
-      {session && (
-        <fieldset>
-          <legend>Guide</legend>
-          <button
-            type="button"
-            onClick={() => {
-              useGuide.getState().begin();
-              onClose();
-            }}
-          >
-            Start the guide
-          </button>
-          <p className="help">
-            Shows you how to build, open and ride, one step at a time. It works in any park.
-          </p>
-        </fieldset>
-      )}
-      <fieldset>
-        <legend>Your parks</legend>
-        <Option
-          label="Remind me to export"
-          help="Asks from time to time on the title screen, because clearing the browser's data deletes your parks."
-          checked={remindToExport}
-          onChange={(value) => change({ remindToExport: value })}
-        />
-      </fieldset>
+      </div>
       <fieldset>
         <legend>Controls</legend>
         <ControlSettings />
       </fieldset>
-      <button type="button" className="primary" onClick={onClose}>
-        Done
-      </button>
     </Modal>
   );
 }
