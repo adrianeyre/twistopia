@@ -5,7 +5,7 @@ import { formatMoney } from '../simulation/money.ts';
 import { EVENT_CHOICES, EVENT_NAMES } from '../simulation/seasons.ts';
 import type { EventChoice } from '../simulation/seasons.ts';
 import { useGame } from '../stores/game.ts';
-import { Modal } from './Modal.tsx';
+import { Done, Modal } from './Modal.tsx';
 import { PriceField } from './PriceField.tsx';
 import { Choice, Figure } from './fields.tsx';
 
@@ -28,13 +28,12 @@ export function EventsDialog({
   readonly onClose: () => void;
 }) {
   return (
-    <Modal title="Events and passes" onClose={onClose}>
-      <FastPassFields session={session} />
-      <SeasonFields session={session} />
-      <FireworkFields session={session} />
-      <button type="button" className="primary" onClick={onClose}>
-        Done
-      </button>
+    <Modal title="Events and passes" onClose={onClose} footer={<Done onClose={onClose} />}>
+      <div className="columns">
+        <FastPassFields session={session} />
+        <SeasonFields session={session} />
+        <FireworkFields session={session} />
+      </div>
     </Modal>
   );
 }

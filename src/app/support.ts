@@ -5,7 +5,10 @@ export function findMissing(): string[] {
   const needs: readonly (readonly [name: string, has: boolean])[] = [
     ['WebGL 2, which draws the park', findRenderer() !== undefined],
     ['web workers, which run the park', typeof Worker === 'function'],
-    ['IndexedDB, which saves your parks', typeof indexedDB === 'object' && indexedDB !== null],
+    [
+      'IndexedDB, which saves your Blueprints and earlier months',
+      typeof indexedDB === 'object' && indexedDB !== null,
+    ],
     ['WebAssembly, which unpacks the models', typeof WebAssembly === 'object'],
     ['dialogs', typeof HTMLDialogElement === 'function'],
     // Browsers only give this to pages that came over a safe connection.

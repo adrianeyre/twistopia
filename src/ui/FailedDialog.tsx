@@ -14,7 +14,10 @@ interface FailedDialogProps {
   readonly onLeave: () => void;
 }
 
-/** Shown once a park has closed for good, or a scenario has run out of time. It cannot be put away. */
+/**
+ * Shown once a park has closed for good, or a scenario has run out of time. Closing it goes to the
+ * title screen, because there is no park left to go back to.
+ */
 export function FailedDialog({ park, onReturnTo, onRestart, onLeave }: FailedDialogProps) {
   // Out of time, as opposed to out of money.
   const isLate = useGame(({ live }) => live?.challenge != null && live.challenge.stepsLeft === 0);
@@ -29,7 +32,22 @@ export function FailedDialog({ park, onReturnTo, onRestart, onLeave }: FailedDia
     };
   }, [park]);
   return (
-    <Modal title={isLate ? 'Time has run out' : 'Your park has closed'} onClose={() => undefined}>
+    <Modal
+      title={isLate ? 'Time has run out' : 'Your park has closed'}
+      onClose={onLeave}
+      footer={
+        <>
+          <button type="button" className={onRestart ? undefined : 'primary'} onClick={onLeave}>
+            Title screen
+          </button>
+          {onRestart && (
+            <button type="button" className="primary" onClick={onRestart}>
+              Start again
+            </button>
+          )}
+        </>
+      }
+    >
       <p>
         {isLate
           ? 'The goals were not all met in time.'
@@ -49,16 +67,6 @@ export function FailedDialog({ park, onReturnTo, onRestart, onLeave }: FailedDia
           ))}
         </ul>
       )}
-      <div className="row">
-        {onRestart && (
-          <button type="button" className="primary" onClick={onRestart}>
-            Start again
-          </button>
-        )}
-        <button type="button" className={onRestart ? undefined : 'primary'} onClick={onLeave}>
-          Title screen
-        </button>
-      </div>
     </Modal>
   );
 }

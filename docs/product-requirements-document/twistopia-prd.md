@@ -172,7 +172,7 @@ The Avatar is in the live park. It joins real queues, and a breakdown can affect
 | X2 | Export and import a park file that others can explore | P1 |
 | X5 | From 1.0, every newer version opens older parks, upgrading them step by step. Saves made before 1.0 may break | P1 |
 | X6 | Imported files are treated as untrusted: checked against a schema, limited in size and never able to run code | P1 |
-| X7 | Title screen with a list of parks: new, load, rename and delete | P0 |
+| X7 | Title screen with a list of up to 10 parks: new, load, rename and delete | P0 |
 | X8 | Autosave | P0 |
 
 ### 6.8 Extras
@@ -283,7 +283,7 @@ See [ADR 0007](../architectural-decision-record/0007-redistributable-assets-only
 | Language and UI | TypeScript (strict), React, Vite | |
 | 3D | three.js with React Three Fiber | |
 | UI state | Zustand | |
-| Storage | IndexedDB, with a version number in every save | |
+| Storage | Local storage for parks, and IndexedDB for earlier months and Blueprints, with a version number in every save | [ADR 0011](../architectural-decision-record/0011-parks-in-local-storage.md) |
 | Models | Built by code into compressed glTF. See the [models guide](../guides/models-and-materials.md) | |
 | Sounds | Built by code into WAV files, and played with the Web Audio API | |
 | Testing | Vitest for the simulation, Playwright for key flows in Chromium, Firefox and WebKit, axe for accessibility | |

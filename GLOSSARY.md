@@ -202,6 +202,10 @@ _Avoid_: Joystick
 **Subtitle**:
 Words on the screen for an important sound.
 
+**Panel**:
+A group of buttons on the screen during the game, which the Player can move and hide.
+_Avoid_: Toolbar, widget
+
 **Park file**:
 An exported copy of a park that can be backed up or given to another Player.
 _Avoid_: Save (which means the copy kept in the browser)

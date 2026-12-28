@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Credits } from '../../scripts/credits.ts';
 import { CreditsList } from './CreditsList.tsx';
-import { Modal } from './Modal.tsx';
+import { Done, Modal } from './Modal.tsx';
 
 export function CreditsDialog({ onClose }: { readonly onClose: () => void }) {
   const [credits, setCredits] = useState<Credits | 'failed'>();
@@ -13,15 +13,12 @@ export function CreditsDialog({ onClose }: { readonly onClose: () => void }) {
     );
   }, []);
   return (
-    <Modal title="Credits" onClose={onClose} wide>
+    <Modal title="Credits" onClose={onClose} footer={<Done onClose={onClose}>Close</Done>}>
       {credits === undefined && <p role="status">Opening the credits…</p>}
       {credits === 'failed' && (
         <p role="alert">The credits could not be loaded. Check your connection, then try again.</p>
       )}
       {typeof credits === 'object' && <CreditsList {...credits} />}
-      <button type="button" className="primary" onClick={onClose}>
-        Close
-      </button>
     </Modal>
   );
 }

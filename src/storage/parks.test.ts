@@ -12,7 +12,6 @@ import {
   listCheckpoints,
   listParks,
   loadPark,
-  renamePark,
   savePark,
 } from './parks.ts';
 import type { ParkSummary } from './parks.ts';
@@ -67,21 +66,6 @@ describe('saved parks', () => {
     expect((await listCheckpoints('a')).map(({ savedAt }) => savedAt)).toEqual([7, 6, 5, 4, 3, 2]);
     await deletePark('a');
     expect(await listCheckpoints('a')).toEqual([]);
-  });
-
-  it('can be renamed, in the list and in the park itself', async () => {
-    await savePark({ id: 'a', ...serialise(busyPark()) }, summary('a'));
-    await renamePark(summary('a'), '  Sunny Sands ');
-    expect((await listParks())[0]?.name).toBe('Sunny Sands');
-    const saved = await loadPark('a');
-    expect(saved && deserialise(saved).name).toBe('Sunny Sands');
-  });
-
-  it('are left alone if a damaged one is renamed', async () => {
-    const damaged = { id: 'a', ...serialise(busyPark()), state: '{"name":' };
-    await savePark(damaged, summary('a'));
-    await expect(renamePark(summary('a'), 'New')).rejects.toThrow(/damaged/);
-    expect(await loadPark('a')).toEqual(damaged);
   });
 
   it('survive a later save that is interrupted', async () => {

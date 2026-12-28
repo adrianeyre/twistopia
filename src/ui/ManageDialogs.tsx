@@ -20,7 +20,7 @@ import type { ActId } from '../simulation/staff/acts.ts';
 import { STAFF_SETTINGS, staffName } from '../simulation/staff/staff.ts';
 import type { Role } from '../simulation/staff/staff.ts';
 import { useGame } from '../stores/game.ts';
-import { Modal } from './Modal.tsx';
+import { Done, Modal } from './Modal.tsx';
 import { Mood } from './PersonPanel.tsx';
 import { Picture } from './Picture.tsx';
 import { Figure, Meter, Slider } from './fields.tsx';
@@ -30,41 +30,40 @@ interface DialogProps {
   readonly onClose: () => void;
 }
 
-const Done = ({ onClose }: Pick<DialogProps, 'onClose'>) => (
-  <button type="button" className="primary" onClick={onClose}>
-    Done
-  </button>
-);
-
 /** What the whole crowd feels and thinks most. */
 export function VisitorsDialog({ onClose }: DialogProps) {
   const thoughts = useGame((state) => state.thoughts);
   const count = useGame((state) => state.live?.visitorCount ?? 0);
   const happiness = useGame((state) => state.live?.happiness ?? 0);
   return (
-    <Modal title="Visitors" onClose={onClose}>
-      <dl className="figures">
-        <Figure name="In the park" value={count} />
-      </dl>
-      {count > 0 && (
-        <div className="meters">
-          <Meter label="Average happiness" value={happiness} isBad={happiness < 40} />
+    <Modal title="Visitors" onClose={onClose} footer={<Done onClose={onClose} />}>
+      <div className="two">
+        <div>
+          <dl className="figures">
+            <Figure name="In the park" value={count} />
+          </dl>
+          {count > 0 && (
+            <div className="meters">
+              <Meter label="Average happiness" value={happiness} isBad={happiness < 40} />
+            </div>
+          )}
+          <p className="help">Click on a Visitor in the park to see what they need.</p>
         </div>
-      )}
-      <h3>What they think most</h3>
-      {thoughts.length === 0 ? (
-        <p className="help">Nobody has anything to say yet.</p>
-      ) : (
-        <ul className="thoughts">
-          {thoughts.map(({ text, good, count: people }) => (
-            <li key={text}>
-              <Mood good={good} /> {text} <strong className="count">{people}</strong>
-            </li>
-          ))}
-        </ul>
-      )}
-      <p className="help">Click on a Visitor in the park to see what they need.</p>
-      <Done onClose={onClose} />
+        <div>
+          <h3>What they think most</h3>
+          {thoughts.length === 0 ? (
+            <p className="help">Nobody has anything to say yet.</p>
+          ) : (
+            <ul className="thoughts">
+              {thoughts.map(({ text, good, count: people }) => (
+                <li key={text}>
+                  <Mood good={good} /> {text} <strong className="count">{people}</strong>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </div>
     </Modal>
   );
 }
@@ -87,7 +86,7 @@ export function StaffDialog({ session, onClose }: DialogProps) {
   const staff = useGame((state) => state.live?.staff ?? []);
   const wages = staff.reduce((sum, { role }) => sum + STAFF_SETTINGS[role].wage, 0);
   return (
-    <Modal title="Staff" onClose={onClose} wide>
+    <Modal title="Staff" onClose={onClose} footer={<Done onClose={onClose} />}>
       <p className="help">
         Wages are paid at the end of each month. They come to{' '}
         <strong>{formatMoney(wages)} a month</strong> now.
@@ -163,7 +162,6 @@ export function StaffDialog({ session, onClose }: DialogProps) {
           })}
         </ul>
       </section>
-      <Done onClose={onClose} />
     </Modal>
   );
 }
@@ -176,13 +174,12 @@ export function ResearchDialog({ session, onClose }: DialogProps) {
   if (!research) return null;
   if (!rulesOf({ mode }).hasResearch) {
     return (
-      <Modal title="Research" onClose={onClose}>
+      <Modal title="Research" onClose={onClose} footer={<Done onClose={onClose} />}>
         <p>
           {rulesOf({ mode }).isLimited
             ? 'A scenario decides what you can build. Start a Career park to research new Rides.'
             : 'Everything is unlocked in a Sandbox park. Start a Career park to research new Rides.'}
         </p>
-        <Done onClose={onClose} />
       </Modal>
     );
   }
@@ -225,7 +222,7 @@ export function ResearchDialog({ session, onClose }: DialogProps) {
     );
   };
   return (
-    <Modal title="Research" onClose={onClose}>
+    <Modal title="Research" onClose={onClose} footer={<Done onClose={onClose} />}>
       <Slider
         label="Monthly budget"
         text={budget === 0 ? 'Nothing' : `${formatMoney(budget)} a month`}
@@ -249,11 +246,18 @@ export function ResearchDialog({ session, onClose }: DialogProps) {
       {item && budget === 0 && (
         <p className="warning">Research needs a budget before it can start.</p>
       )}
-      <h3>Ready to research</h3>
-      <ul className="rows">{locked.filter(({ id }) => isWithinReach(unlocks, id)).map(row)}</ul>
-      <h3>Later</h3>
-      <ul className="rows">{locked.filter(({ id }) => !isWithinReach(unlocks, id)).map(row)}</ul>
-      <Done onClose={onClose} />
+      <div className="two">
+        <div>
+          <h3>Ready to research</h3>
+          <ul className="rows">{locked.filter(({ id }) => isWithinReach(unlocks, id)).map(row)}</ul>
+        </div>
+        <div>
+          <h3>Later</h3>
+          <ul className="rows">
+            {locked.filter(({ id }) => !isWithinReach(unlocks, id)).map(row)}
+          </ul>
+        </div>
+      </div>
     </Modal>
   );
 }
@@ -268,46 +272,57 @@ export function LoansDialog({ session, onClose }: DialogProps) {
   // The last of a loan can always be repaid in one go.
   const repayment = Math.min(amount, owed);
   return (
-    <Modal title="Loans" onClose={onClose}>
-      <dl className="figures">
-        <Figure name="You owe" value={formatMoney(owed)} />
-        <Figure name="The most you can owe" value={formatMoney(limit)} />
-        <Figure name="Interest" value={`${monthlyRate * 100}% a month`} />
-        <Figure name="Interest each month now" value={cost(owed)} />
-      </dl>
-      <Slider
-        label="Amount"
-        text={formatMoney(amount)}
-        value={amount}
-        min={step}
-        max={limit}
-        step={step}
-        onChange={setAmount}
-      />
-      <p data-testid="loan-cost">
-        {amount > canBorrow
-          ? `You can borrow ${formatMoney(canBorrow)} more at most.`
-          : `If you borrow ${formatMoney(amount)}, you will owe ${formatMoney(owed + amount)} and pay ${cost(owed + amount)} interest each month.`}
-      </p>
-      <div className="row">
-        <button
-          type="button"
-          className="primary"
-          disabled={amount > canBorrow}
-          onClick={() => void session.send({ type: 'borrow', pennies: amount })}
-        >
-          Borrow {formatMoney(amount)}
-        </button>
-        <button
-          type="button"
-          disabled={owed === 0}
-          onClick={() => void session.send({ type: 'repay', pennies: repayment })}
-        >
-          Repay {formatMoney(owed === 0 ? amount : repayment)}
-        </button>
+    <Modal
+      title="Loans"
+      onClose={onClose}
+      footer={
+        <>
+          <button type="button" onClick={onClose}>
+            Done
+          </button>
+          <button
+            type="button"
+            disabled={owed === 0}
+            onClick={() => void session.send({ type: 'repay', pennies: repayment })}
+          >
+            Repay {formatMoney(owed === 0 ? amount : repayment)}
+          </button>
+          <button
+            type="button"
+            className="primary"
+            disabled={amount > canBorrow}
+            onClick={() => void session.send({ type: 'borrow', pennies: amount })}
+          >
+            Borrow {formatMoney(amount)}
+          </button>
+        </>
+      }
+    >
+      <div className="two">
+        <dl className="figures">
+          <Figure name="You owe" value={formatMoney(owed)} />
+          <Figure name="The most you can owe" value={formatMoney(limit)} />
+          <Figure name="Interest" value={`${monthlyRate * 100}% a month`} />
+          <Figure name="Interest each month now" value={cost(owed)} />
+        </dl>
+        <div>
+          <Slider
+            label="Amount"
+            text={formatMoney(amount)}
+            value={amount}
+            min={step}
+            max={limit}
+            step={step}
+            onChange={setAmount}
+          />
+          <p data-testid="loan-cost">
+            {amount > canBorrow
+              ? `You can borrow ${formatMoney(canBorrow)} more at most.`
+              : `If you borrow ${formatMoney(amount)}, you will owe ${formatMoney(owed + amount)} and pay ${cost(owed + amount)} interest each month.`}
+          </p>
+          <p className="help">You can repay early at any time. It costs nothing extra.</p>
+        </div>
       </div>
-      <p className="help">You can repay early at any time. It costs nothing extra.</p>
-      <Done onClose={onClose} />
     </Modal>
   );
 }
@@ -316,7 +331,7 @@ export function NewsDialog({ session, onClose }: DialogProps) {
   const news = useGame((state) => state.live?.news ?? []);
   const objects = useGame((state) => state.layout?.objects ?? []);
   return (
-    <Modal title="News" onClose={onClose}>
+    <Modal title="News" onClose={onClose} footer={<Done onClose={onClose} />}>
       {news.length === 0 ? (
         <p>Nothing has happened yet.</p>
       ) : (
@@ -346,7 +361,6 @@ export function NewsDialog({ session, onClose }: DialogProps) {
           ))}
         </ul>
       )}
-      <Done onClose={onClose} />
     </Modal>
   );
 }

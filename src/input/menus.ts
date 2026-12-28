@@ -81,6 +81,6 @@ export function stepValue(step: 1 | -1): boolean {
 
 export function scrollMenu(pixels: number): void {
   const menu = openMenu();
-  // A long document scrolls inside its dialog.
-  (menu?.querySelector('.words') ?? menu)?.scrollBy({ top: pixels });
+  // The title and the buttons of a dialog stay where they are.
+  menu?.querySelector('.modal-body')?.scrollBy({ top: pixels });
 }

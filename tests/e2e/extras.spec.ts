@@ -151,6 +151,13 @@ test.describe('touch', () => {
     test.setTimeout(240_000);
     const problems = watchForProblems(page);
     const ids = await openFunfair(page);
+    // A phone is laid out for touch from the start, but opening the park here used the mouse.
+    await page.evaluate(() =>
+      document.body.dispatchEvent(
+        new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }),
+      ),
+    );
+    await expect(page.locator('html')).toHaveAttribute('data-device', 'touch');
     await button(page, 'Rides').tap();
     await button(page, /^Balloon Wheel/).tap();
     const count = () => page.evaluate(() => window.measured?.session.layout?.objects.length ?? 0);

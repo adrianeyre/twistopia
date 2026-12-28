@@ -1,10 +1,12 @@
-import { SAVE_VERSION, deserialise, serialise } from '../simulation/save.ts';
 import type { SavedState } from '../simulation/save.ts';
+import { MODES } from '../simulation/modes.ts';
 import type { Mode } from '../simulation/modes.ts';
 
 /**
- * Parks kept in the browser's own database. Each write happens in one transaction, which either
- * finishes completely or changes nothing, so an interrupted save leaves the last one intact.
+ * The browser's own database. It keeps the earlier months of every park, and whole parks that have
+ * no room in local storage. `slots.ts` decides which, so the page asks there. Each write happens in
+ * one transaction, which either finishes completely or changes nothing, so an interrupted save
+ * leaves the last one intact.
  */
 
 const DATABASE = 'twistopia';
@@ -122,21 +124,22 @@ export async function loadPark(id: string): Promise<SavedPark | undefined> {
   return transact<SavedPark>('readonly', (parks) => parks.get(id));
 }
 
+/** Fills in whatever is missing or makes no sense. */
+export const readSummary = (summary: Partial<ParkSummary>): ParkSummary => ({
+  id: String(summary.id),
+  name: typeof summary.name === 'string' ? summary.name : 'Unknown park',
+  date: typeof summary.date === 'string' ? summary.date : 'Unknown date',
+  savedAt: typeof summary.savedAt === 'number' ? summary.savedAt : 0,
+  version: typeof summary.version === 'number' ? summary.version : 0,
+  ...(summary.mode && Object.hasOwn(MODES, summary.mode) && { mode: summary.mode }),
+  ...(summary.of !== undefined && { of: summary.of }),
+});
+
 async function allSummaries(): Promise<ParkSummary[]> {
   const found =
     (await transact<Partial<ParkSummary>[]>('readonly', (_, summaries) => summaries.getAll())) ??
     [];
-  return found
-    .map((summary) => ({
-      id: String(summary.id),
-      name: typeof summary.name === 'string' ? summary.name : 'Unknown park',
-      date: typeof summary.date === 'string' ? summary.date : 'Unknown date',
-      savedAt: typeof summary.savedAt === 'number' ? summary.savedAt : 0,
-      version: typeof summary.version === 'number' ? summary.version : 0,
-      ...(summary.mode && { mode: summary.mode }),
-      ...(summary.of !== undefined && { of: summary.of }),
-    }))
-    .sort((a, b) => b.savedAt - a.savedAt);
+  return found.map(readSummary).sort((a, b) => b.savedAt - a.savedAt);
 }
 
 /** Newest first. An entry that makes no sense is still listed, so that it can be deleted. */
@@ -147,16 +150,13 @@ export const listParks = async (): Promise<ParkSummary[]> =>
 export const listCheckpoints = async (park: string): Promise<ParkSummary[]> =>
   (await allSummaries()).filter(({ of }) => of === park);
 
-/** Throws `DamagedSave` if the park cannot be read, and leaves it as it was. */
-export async function renamePark(summary: ParkSummary, name: string): Promise<void> {
-  const saved = await loadPark(summary.id);
-  if (!saved) throw new StorageProblem('This park could not be found.');
-  const state = deserialise(saved);
-  state.name = name.trim().slice(0, 40) || state.name;
-  await savePark(
-    { id: summary.id, ...serialise(state) },
-    { ...summary, name: state.name, version: SAVE_VERSION },
-  );
+/** Leaves the earlier months of the park where they are. */
+export async function forgetPark(id: string): Promise<void> {
+  await transact('readwrite', (parks, summaries) => {
+    parks.delete(id);
+    summaries.delete(id);
+    return undefined;
+  });
 }
 
 export async function deletePark(id: string): Promise<void> {

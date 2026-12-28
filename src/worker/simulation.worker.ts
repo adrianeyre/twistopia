@@ -6,7 +6,9 @@ import { DamagedSave, SAVE_VERSION, deserialise, serialise } from '../simulation
 import { takeLayout, takeSnapshot } from '../simulation/snapshot.ts';
 import type { ParkState } from '../simulation/state.ts';
 import { commonThoughts } from '../simulation/visitors/thoughts.ts';
+import { pack } from '../storage/packing.ts';
 import { checkpointId, loadPark, savePark } from '../storage/parks.ts';
+import type { SavedState } from '../simulation/save.ts';
 import type { MessageToPage, MessageToWorker } from './messages.ts';
 
 const TICKS_PER_SECOND = 60;
@@ -28,6 +30,8 @@ let runner: SimulationRunner | undefined;
 let sent: { objects: unknown; version: number; name: string } | undefined;
 let lastSaved = '';
 let watched: number | null = null;
+/** Settles the save that the page is putting away, with the problem if there was one. */
+let kept: ((problem: string | undefined) => void) | undefined;
 /** One save at a time, so that an older one can never land on top of a newer one. */
 let saving: Promise<unknown> = Promise.resolve();
 
@@ -63,7 +67,17 @@ function keepCheckpoint(state: ParkState): void {
   saving = saving.then(() => savePark(park, summary)).catch(() => undefined);
 }
 
-/** Saves happen here, not on the page, so that drawing never stops for one. */
+/** Only the page can write to local storage, so it puts away what is ready here. */
+const keep = async (saved: SavedState, state: ParkState, savedAt: number) => {
+  const park = { id: parkId, ...(await pack(saved)) };
+  const summary = summaryOf(state, parkId, savedAt);
+  return new Promise<string | undefined>((resolve) => {
+    kept = resolve;
+    worker.postMessage({ type: 'keep', park, summary });
+  });
+};
+
+/** The slow parts of a save happen here, not on the page, so that drawing never stops for one. */
 function save(reference?: number): void {
   saving = saving.then(async () => {
     if (!runner) return;
@@ -73,8 +87,8 @@ function save(reference?: number): void {
     try {
       const saved = serialise(state);
       if (saved.state !== lastSaved) {
-        await savePark({ id: parkId, ...saved }, summaryOf(state, parkId, savedAt));
-        lastSaved = saved.state;
+        problem = await keep(saved, state, savedAt);
+        if (problem === undefined) lastSaved = saved.state;
       }
     } catch (error) {
       problem = error instanceof Error ? error.message : String(error);
@@ -119,9 +133,10 @@ function begin(state: ParkState): void {
   }, 1000 / TICKS_PER_SECOND);
 }
 
-async function load(id: string): Promise<void> {
+/** Opens what the page has found, or an earlier month from the database. */
+async function load(find: () => Promise<SavedState | undefined>): Promise<void> {
   try {
-    const saved = await loadPark(id);
+    const saved = await find();
     if (!saved) throw new DamagedSave('This park could not be found.');
     const state = deserialise(saved);
     lastSaved = saved.state;
@@ -141,9 +156,18 @@ worker.onmessage = ({ data }) => {
       begin(startPark(data.park));
       save();
       break;
-    case 'load':
+    case 'open':
       parkId = data.id;
-      void load(data.from ?? data.id);
+      void load(() => Promise.resolve(data.saved));
+      break;
+    case 'return': {
+      const { from } = data;
+      parkId = data.id;
+      void load(() => loadPark(from));
+      break;
+    }
+    case 'kept':
+      kept?.(data.problem);
       break;
     case 'command': {
       const refusal = runner?.send(data.command);

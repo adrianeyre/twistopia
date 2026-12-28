@@ -25,6 +25,7 @@ import type { Tool } from '../stores/game.ts';
 import { DeleteBlueprintDialog, RenameBlueprintDialog, sizeText } from './BlueprintDialogs.tsx';
 import { useInput } from '../stores/input.ts';
 import { DesignPicture, Picture } from './Picture.tsx';
+import { MovablePanel } from './MovablePanel.tsx';
 import { Keys } from './Keys.tsx';
 
 /** What a menu can choose. Each of these has a picture. */
@@ -292,83 +293,85 @@ export function BuildPanel({ session }: { readonly session: ParkSession }) {
       )}
       <CursorPlace />
       <Preview session={session} />
-      <div className="card toolbar">
-        <div role="group" aria-label="Tools" className="segments">
-          <button
-            type="button"
-            aria-pressed={tool.kind === 'select' && editing === undefined}
-            onClick={() => choose({ kind: 'select' })}
-          >
-            Select
-          </button>
-          <button
-            type="button"
-            aria-pressed={isPath('path')}
-            onClick={() => choose({ kind: 'path', path: 'path' })}
-          >
-            Path
-          </button>
-          <button
-            type="button"
-            aria-pressed={isPath('queue')}
-            onClick={() => choose({ kind: 'path', path: 'queue' })}
-          >
-            Queue line
-          </button>
-          {(['bridge', 'underpass'] as const).map((over) => (
+      <MovablePanel name="build" className="card toolbar">
+        <div className="tool-groups">
+          <div role="group" aria-label="Tools" className="segments">
             <button
-              key={over}
               type="button"
-              aria-pressed={tool.kind === 'crossing' && tool.over === over}
-              onClick={() => choose({ kind: 'crossing', over })}
+              aria-pressed={tool.kind === 'select' && editing === undefined}
+              onClick={() => choose({ kind: 'select' })}
             >
-              {over === 'bridge' ? 'Bridge' : 'Underpass'}
+              Select
             </button>
-          ))}
-          <button
-            type="button"
-            aria-pressed={tool.kind === 'erase'}
-            onClick={() => choose({ kind: 'erase' })}
-          >
-            Remove path
-          </button>
-        </div>
-        <div role="group" aria-label="Things to build" className="segments">
-          {(Object.keys(MENUS) as Menu[]).map((name) => (
             <button
-              key={name}
               type="button"
-              aria-expanded={menu === name}
-              aria-controls="catalogue"
-              onClick={() => {
-                if (name === 'Coasters') void readBlueprints();
-                setSearch('');
-                setMenu(menu === name ? undefined : name);
-              }}
+              aria-pressed={isPath('path')}
+              onClick={() => choose({ kind: 'path', path: 'path' })}
             >
-              {name}
+              Path
             </button>
-          ))}
+            <button
+              type="button"
+              aria-pressed={isPath('queue')}
+              onClick={() => choose({ kind: 'path', path: 'queue' })}
+            >
+              Queue line
+            </button>
+            {(['bridge', 'underpass'] as const).map((over) => (
+              <button
+                key={over}
+                type="button"
+                aria-pressed={tool.kind === 'crossing' && tool.over === over}
+                onClick={() => choose({ kind: 'crossing', over })}
+              >
+                {over === 'bridge' ? 'Bridge' : 'Underpass'}
+              </button>
+            ))}
+            <button
+              type="button"
+              aria-pressed={tool.kind === 'erase'}
+              onClick={() => choose({ kind: 'erase' })}
+            >
+              Remove path
+            </button>
+          </div>
+          <div role="group" aria-label="Things to build" className="segments">
+            {(Object.keys(MENUS) as Menu[]).map((name) => (
+              <button
+                key={name}
+                type="button"
+                aria-expanded={menu === name}
+                aria-controls="catalogue"
+                onClick={() => {
+                  if (name === 'Coasters') void readBlueprints();
+                  setSearch('');
+                  setMenu(menu === name ? undefined : name);
+                }}
+              >
+                {name}
+              </button>
+            ))}
+          </div>
+          <div role="group" aria-label="Changes" className="segments">
+            <button
+              type="button"
+              disabled={!canUndo}
+              title="Ctrl+Z"
+              onClick={() => void session.send({ type: 'undo' })}
+            >
+              Undo
+            </button>
+            <button
+              type="button"
+              disabled={!canRedo}
+              title="Ctrl+Y"
+              onClick={() => void session.send({ type: 'redo' })}
+            >
+              Redo
+            </button>
+          </div>
         </div>
-        <div role="group" aria-label="Changes" className="segments">
-          <button
-            type="button"
-            disabled={!canUndo}
-            title="Ctrl+Z"
-            onClick={() => void session.send({ type: 'undo' })}
-          >
-            Undo
-          </button>
-          <button
-            type="button"
-            disabled={!canRedo}
-            title="Ctrl+Y"
-            onClick={() => void session.send({ type: 'redo' })}
-          >
-            Redo
-          </button>
-        </div>
-      </div>
+      </MovablePanel>
     </section>
   );
 }

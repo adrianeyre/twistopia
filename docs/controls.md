@@ -7,6 +7,16 @@ On a phone or tablet, everything works by touch:
 - **Building:** drag to move, and use two fingers to zoom and turn. Choose something to build, tap or drag to aim it, then press **Build here**. Paths, land and rows of scenery are drawn with one finger.
 - **Exploring and driving:** use the stick to move, and drag anywhere else to look round.
 
+## Panels
+
+Each group of buttons in the game is a panel, which you can move and hide:
+
+- **Move:** drag it by its dots. With the keyboard, go to the dots with <kbd>Tab</kbd> and press the arrow keys.
+- **Hide:** press the line under or beside the dots.
+- **Bring back:** **Panels** at the top lists them all. It can also put each one in a corner or at an edge, without dragging, and **Put everything back** undoes it all.
+
+The browser remembers this for every park.
+
 ## Keyboard, mouse and gamepad
 
 All the keys and gamepad buttons can be changed in the settings, where a warning tells you about any clash. The game shows the buttons of a gamepad while you use one. A gamepad works in explore mode and its menus, but not for building.

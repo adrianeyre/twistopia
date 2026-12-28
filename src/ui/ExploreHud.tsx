@@ -7,6 +7,7 @@ import { useGame } from '../stores/game.ts';
 import { useInput } from '../stores/input.ts';
 import { DODGEMS_RULES } from '../games/dodgems.ts';
 import { useScores } from '../stores/scores.ts';
+import { MovablePanel } from './MovablePanel.tsx';
 import { Keys } from './Keys.tsx';
 
 export function ExploreHud({ session }: { readonly session: ParkSession }) {
@@ -17,7 +18,7 @@ export function ExploreHud({ session }: { readonly session: ParkSession }) {
       <Readout />
       <Bumps />
       <Carried session={session} />
-      <div className="bottom-bar">
+      <MovablePanel name="explore" className="bottom-bar">
         {/* Screen readers say this whenever it changes. */}
         <div role="status">
           <Prompt session={session} />
@@ -32,7 +33,7 @@ export function ExploreHud({ session }: { readonly session: ParkSession }) {
             </button>
           </>
         )}
-      </div>
+      </MovablePanel>
     </>
   );
 }

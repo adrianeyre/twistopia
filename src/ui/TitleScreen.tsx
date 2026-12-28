@@ -2,8 +2,9 @@ import { useCallback, useEffect, useState } from 'react';
 import { MODES } from '../simulation/modes.ts';
 import type { Mode } from '../simulation/modes.ts';
 import { formatMoney } from '../simulation/money.ts';
-import { askToKeepParks, deletePark, listParks, renamePark } from '../storage/parks.ts';
+import { askToKeepParks } from '../storage/parks.ts';
 import type { ParkSummary } from '../storage/parks.ts';
+import { MOST_PARKS, deletePark, listParks, renamePark } from '../storage/slots.ts';
 import { useBackups } from '../stores/backups.ts';
 import { useGuide } from '../stores/guide.ts';
 import type { Start } from '../worker/client.ts';
@@ -69,68 +70,94 @@ export function TitleScreen({ onStart, problem }: TitleScreenProps) {
       setNews(`${park.name} is exported. Keep the file somewhere safe.`);
     });
   const latest = parks?.[0];
+  const isFull = parks !== undefined && parks.length >= MOST_PARKS;
   return (
     <div className="title">
       <Skyline />
       <main className="title-main">
-        <div className="title-card card">
-          <h1>Twistopia</h1>
-          <p className="help">
-            Build a 3D theme park in your browser, then walk in and ride everything.
-          </p>
-          {(problem ?? trouble) && (
-            <p className="warning" role="alert">
-              <span aria-hidden="true">!</span> {problem ?? trouble}
+        <div className={parks?.length ? 'title-card card with-parks' : 'title-card card'}>
+          <div className="title-start">
+            <h1>Twistopia</h1>
+            <p className="help">
+              Build a 3D theme park in your browser, then walk in and ride everything.
             </p>
-          )}
-          <p role="status" className="help">
-            {news}
-          </p>
-          {latest && <ExportReminder park={latest} onExport={() => exportOne(latest)} />}
-          <div className="stack">
-            {latest && (
+            {(problem ?? trouble) && (
+              <p className="warning" role="alert">
+                <span aria-hidden="true">!</span> {problem ?? trouble}
+              </p>
+            )}
+            <p role="status" className="help">
+              {news}
+            </p>
+            {latest && <ExportReminder park={latest} onExport={() => exportOne(latest)} />}
+            <div className="stack">
+              {latest && (
+                <button
+                  type="button"
+                  className="primary large"
+                  onClick={() => onStart({ id: latest.id })}
+                >
+                  Continue {latest.name}
+                </button>
+              )}
               <button
                 type="button"
-                className="primary large"
-                onClick={() => onStart({ id: latest.id })}
+                className={latest ? 'large' : 'primary large'}
+                disabled={!parks || isFull}
+                aria-describedby={isFull ? 'full' : undefined}
+                onClick={() => setPanel({ kind: 'new' })}
               >
-                Continue {latest.name}
+                New park
               </button>
-            )}
-            <button
-              type="button"
-              className={latest ? 'large' : 'primary large'}
-              disabled={!parks}
-              onClick={() => setPanel({ kind: 'new' })}
-            >
-              New park
-            </button>
-            <button
-              type="button"
-              className="large"
-              disabled={!parks}
-              onClick={() => setPanel({ kind: 'challenge' })}
-            >
-              Challenges
-            </button>
-            <ImportButton
-              onFile={(file) =>
-                void change(async () => {
-                  setNews('Checking the file…');
-                  setNews(`${await importPark(file)} is in your list of parks.`);
-                })
-              }
-            />
-            <button type="button" className="large" onClick={() => setPanel({ kind: 'settings' })}>
-              Settings
-            </button>
-            <button type="button" className="large" onClick={() => setPanel({ kind: 'credits' })}>
-              Credits
-            </button>
+              <button
+                type="button"
+                className="large"
+                disabled={!parks || isFull}
+                aria-describedby={isFull ? 'full' : undefined}
+                onClick={() => setPanel({ kind: 'challenge' })}
+              >
+                Challenges
+              </button>
+              <ImportButton
+                isDisabled={isFull}
+                onFile={(file) =>
+                  void change(async () => {
+                    setNews('Checking the file…');
+                    setNews(`${await importPark(file)} is in your list of parks.`);
+                  })
+                }
+              />
+              <button
+                type="button"
+                className="large"
+                onClick={() => setPanel({ kind: 'settings' })}
+              >
+                Settings
+              </button>
+              <button type="button" className="large" onClick={() => setPanel({ kind: 'credits' })}>
+                Credits
+              </button>
+            </div>
           </div>
           {parks && parks.length > 0 && (
             <section aria-labelledby="saved-parks">
-              <h2 id="saved-parks">Your parks</h2>
+              <div className="row spread">
+                <h2 id="saved-parks">Your parks</h2>
+                <span className="help" data-testid="slots">
+                  {parks.length} of {MOST_PARKS} saved
+                </span>
+              </div>
+              <div className="slots" aria-hidden="true">
+                {Array.from({ length: Math.max(MOST_PARKS, parks.length) }, (_, slot) => (
+                  <span key={slot} className={slot < parks.length ? 'used' : undefined} />
+                ))}
+              </div>
+              {isFull && (
+                <p id="full" className="warning">
+                  All {MOST_PARKS} places are full. To start or import another park, delete one.
+                  Export it first if you want to keep it.
+                </p>
+              )}
               <ul className="parks">
                 {parks.map((park) => (
                   <li key={park.id}>
@@ -199,20 +226,25 @@ export function TitleScreen({ onStart, problem }: TitleScreenProps) {
           />
         )}
         {panel?.kind === 'delete' && (
-          <Modal title={`Delete ${panel.park.name}?`} onClose={close}>
+          <Modal
+            title={`Delete ${panel.park.name}?`}
+            onClose={close}
+            footer={
+              <>
+                <button
+                  type="button"
+                  className="danger"
+                  onClick={() => void change(() => deletePark(panel.park.id))}
+                >
+                  Delete park
+                </button>
+                <button type="button" className="primary" onClick={close}>
+                  Keep it
+                </button>
+              </>
+            }
+          >
             <p>The park will be gone for good. You cannot undo this.</p>
-            <div className="row">
-              <button type="button" className="primary" onClick={close}>
-                Keep it
-              </button>
-              <button
-                type="button"
-                className="danger"
-                onClick={() => void change(() => deletePark(panel.park.id))}
-              >
-                Delete park
-              </button>
-            </div>
           </Modal>
         )}
       </main>
@@ -238,26 +270,36 @@ function NewParkDialog({
   const [unlimitedMoney, setUnlimitedMoney] = useState(false);
   const [isGuided, setGuided] = useState(() => !useGuide.getState().isKnown);
   return (
-    <Modal title="New park" onClose={onClose}>
-      <form
-        className="stack"
-        onSubmit={(event) => {
-          event.preventDefault();
-          // Browsers may ask the Player about this, so it waits until there is a park to keep.
-          void askToKeepParks();
-          if (isGuided) useGuide.getState().begin();
-          const [seed = 1] = crypto.getRandomValues(new Uint32Array(1));
-          onStart({
-            id: crypto.randomUUID(),
-            park: {
-              mode,
-              seed,
-              name: name.trim() || 'My park',
-              unlimitedMoney: mode === 'sandbox' && unlimitedMoney,
-            },
-          });
-        }}
-      >
+    <Modal
+      title="New park"
+      onClose={onClose}
+      footer={
+        <>
+          <button type="button" onClick={onClose}>
+            Cancel
+          </button>
+          <button type="submit" className="primary">
+            Start building
+          </button>
+        </>
+      }
+      onSubmit={() => {
+        // Browsers may ask the Player about this, so it waits until there is a park to keep.
+        void askToKeepParks();
+        if (isGuided) useGuide.getState().begin();
+        const [seed = 1] = crypto.getRandomValues(new Uint32Array(1));
+        onStart({
+          id: crypto.randomUUID(),
+          park: {
+            mode,
+            seed,
+            name: name.trim() || 'My park',
+            unlimitedMoney: mode === 'sandbox' && unlimitedMoney,
+          },
+        });
+      }}
+    >
+      <div className="stack">
         <label>
           Park name
           <input
@@ -302,15 +344,7 @@ function NewParkDialog({
           />
           Show me how to play
         </label>
-        <div className="row">
-          <button type="submit" className="primary">
-            Start building
-          </button>
-          <button type="button" onClick={onClose}>
-            Cancel
-          </button>
-        </div>
-      </form>
+      </div>
     </Modal>
   );
 }
@@ -324,14 +358,22 @@ interface RenameDialogProps {
 function RenameDialog({ park, onRename, onClose }: RenameDialogProps) {
   const [name, setName] = useState(park.name);
   return (
-    <Modal title={`Rename ${park.name}`} onClose={onClose}>
-      <form
-        className="stack"
-        onSubmit={(event) => {
-          event.preventDefault();
-          onRename(name);
-        }}
-      >
+    <Modal
+      title={`Rename ${park.name}`}
+      onClose={onClose}
+      onSubmit={() => onRename(name)}
+      footer={
+        <>
+          <button type="button" onClick={onClose}>
+            Cancel
+          </button>
+          <button type="submit" className="primary">
+            Rename
+          </button>
+        </>
+      }
+    >
+      <div className="stack">
         <label>
           Park name
           <input
@@ -341,15 +383,7 @@ function RenameDialog({ park, onRename, onClose }: RenameDialogProps) {
             onChange={(event) => setName(event.currentTarget.value)}
           />
         </label>
-        <div className="row">
-          <button type="submit" className="primary">
-            Rename
-          </button>
-          <button type="button" onClick={onClose}>
-            Cancel
-          </button>
-        </div>
-      </form>
+      </div>
     </Modal>
   );
 }
