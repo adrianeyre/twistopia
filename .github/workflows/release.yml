@@ -16,6 +16,11 @@ concurrency:
   group: release
   cancel-in-progress: false
 
+# A stalled download fails after a minute, so that checkout tries again instead of waiting for ever.
+env:
+  GIT_HTTP_LOW_SPEED_LIMIT: 1000 # bytes a second
+  GIT_HTTP_LOW_SPEED_TIME: 60 # seconds
+
 jobs:
   check:
     name: Check
