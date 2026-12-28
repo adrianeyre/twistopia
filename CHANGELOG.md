@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.0](https://github.com/adrianeyre/twistopia/compare/v1.0.0...v1.1.0) (2026-12-28)
+
+### Features
+
+* one kind of dialog, panels that move and hide, and ten saved parks ([f033dcc](https://github.com/adrianeyre/twistopia/commit/f033dcc0d35d61ba4acd97ffc2d359d9d154d147))
+
 ## 1.0.0 (2026-12-28)
 
 ### Features
